@@ -1,5 +1,7 @@
 # Tutorial daVinci Resolve 21
 
+Placeholder pour le tutoriel de création d'une animation vidéo avec le logiciel DaVinci Resolve 21.
+
 
 ## Create Title Animation
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
@@ -12,6 +14,9 @@ du dimanche 9 au 23 août 2026
 
 Hambourg - Tromso - Molde- Longyearbyen -
 Honningsvag - Olden - Stavanger- Hambourg
+
+
+
 
 ```
 ### Création de la Composition Fusion
