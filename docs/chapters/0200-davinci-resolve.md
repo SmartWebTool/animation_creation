@@ -2,6 +2,9 @@
 
 Placeholder pour le tutoriel de création d'une animation vidéo avec le logiciel DaVinci Resolve 21.
 
+!!! note
+
+    Placeholder pour le tutoriel de création d'une animation vidéo avec le logiciel DaVinci Resolve 21.
 
 ## Create Title Animation
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
