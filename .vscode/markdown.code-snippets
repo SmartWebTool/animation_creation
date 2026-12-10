@@ -1,0 +1,53 @@
+
+{
+  "Zensical - Admonition": {
+    "prefix": "z-admonition",
+    "body": [
+      "!!! ${1|note,abstract,info,tip,success,question,warning,failure,danger,bug,example,quote|} \"${2:Title}\"",
+      "",
+      "    ${3:Write your text here.}",
+      "$0"
+    ],
+    "description": "Insert a Zensical admonition"
+  },
+
+  "Zensical - Admonition without title": {
+    "prefix": "z-admonition-no-title",
+    "body": [
+      "!!! ${1|note,abstract,info,tip,success,question,warning,failure,danger,bug,example,quote|} \"\"",
+      "",
+      "    ${2:Write your text here.}",
+      "$0"
+    ],
+    "description": "Insert an admonition without title"
+  },
+
+  "Zensical - Collapsible admonition": {
+    "prefix": "z-details",
+    "body": [
+      "??? ${1|note,abstract,info,tip,success,question,warning,failure,danger,bug,example,quote|} \"${2:Title}\"",
+      "",
+      "    ${3:Write your text here.}",
+      "$0"
+    ],
+    "description": "Insert a collapsible admonition"
+  },
+
+  "Zensical - Primary button": {
+    "prefix": "z-button-primary",
+    "body": [
+      "[${1:Button text}](${2:#}){ .md-button .md-button--primary }",
+      "$0"
+    ],
+    "description": "Insert a primary Zensical button"
+  },
+
+  "Zensical - Secondary button": {
+    "prefix": "z-button",
+    "body": [
+      "[${1:Button text}](${2:#}){ .md-button }",
+      "$0"
+    ],
+    "description": "Insert a secondary Zensical button"
+  }
+}
