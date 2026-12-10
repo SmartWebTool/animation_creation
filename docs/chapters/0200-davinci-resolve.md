@@ -1,10 +1,14 @@
 # Tutorial daVinci Resolve 21
 
-Placeholder pour le tutoriel de création d'une animation vidéo avec le logiciel DaVinci Resolve 21.
 
-!!! note
+!!! note "Note"
 
-    Placeholder pour le tutoriel de création d'une animation vidéo avec le logiciel DaVinci Resolve 21.
+    Ce tutoriel daVinci Resolve 21 est spécifique à la création d'animations multimédias d'événements tels que voyage, croisière, mariage, vacances, randonnées, anniversaires en utilisant le logiciel daVinci Resolve.
+    Il n'a pour but de présenter toutes les fonctionalités de daVinci Resolve, mais uniquement celles nécessaires à la création d'animations vidéo pour des événements.
+    Il est donc recommandé de suivre un cours complet sur daVinci Resolve pour comprendre toutes les fonctionnalités du logiciel.
+
+
+
 
 ## Create Title Animation
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
