@@ -8,12 +8,29 @@
     Il est donc recommandé de suivre un cours complet sur daVinci Resolve pour comprendre toutes les fonctionnalités du logiciel.
 
 
+## Résumé
+
+Ce tutoriel présente la création d’animations multimédias avec **DaVinci Resolve 21** dans Fusion. Il explique notamment la réalisation de titres séquentiels, de titres thématiques animés, de trajets dynamiques sur carte satellite et de génériques de fin défilants.
+
+Le document détaille l’utilisation des nœuds Fusion (`Background`, `Text+`, `Transform`, `Merge`, `Ellipse`, `BSpline`, `Loader`, `Switch`), des connecteurs, des images clés et des courbes d’interpolation. Les animations reposent sur des paramètres temporels tels que `Blend`, `Size`, `Length`, `Displacement` et `Center`, afin de contrôler apparitions, zooms, tracés, déplacements d’icônes et défilement du texte.
+
+Pour les trajets, chaque tronçon est traité comme une composition Fusion indépendante, composée d’un lieu, d’un nom, d’une courbe de déplacement et d’une icône représentant le moyen de transport. Cette approche facilite les modifications et permet de superposer progressivement plusieurs tronçons sur une carte satellite. Enfin, le générique de fin utilise un nœud `Text+` associé à un `Transform` pour assurer un défilement vertical constant grâce à une courbe linéaire dans le Spline Editor.
+
+## Création de la bibliothèque multimédia
+
+Texte
+
+## Création des Bins
+
+Texte
 
 
-## Create Title Animation
+
+## Creation du titre de l'animation multimédia
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
 
 ### Contenu du titre séquentiel
+
 ```console
 Notre croisière en Norvège 2026
 
@@ -349,7 +366,7 @@ Objectifs:
 - La ligne entre les deux points est une droite correspondant à une interpolation linéaire dans le temps de la valeur du contrôle Blend (le texte va apparaître graduellement à l'écran)
 
 
-## Create Thema Title
+## Creation d'un titre de thème animé
 Pour présenter un nouveau thème dans une animation (ex. Nouvelle escale dans une croisière), il est intéressant de trouver une image sybolisant le thème et de superposer un titre qui apparaît 2 secondes après l'apparition de l'image, puis grandit, se stabilise, puis disparaît 2 secondes avant la fin de la séquence. L'aspect dynamique du titre qui grandit attire l'attention du spectateur sur le nouveau thème qui sera visionné.
 
 ### Pistes pour créer un titre de thème
@@ -485,7 +502,7 @@ Utiliser l'enregistreur de transition (losange) du contrôle `Blend` pour créer
 |288|8|1.0|Text full opaque at the beginning of second transition|
 |336|10|0.0|Text full transparent at the end of second transition|
 
-## Créer un trajet dynamique sur une carte satellite
+## Créer un trajet progressif sur une carte satellite
 Créer un trajet qui s'affiche dynamiquement sur une carte satellite et qui représente le parcours effectué par un moyen de transport tel que voiture, avion, bateau, train, vélo, moto ou à pied. Les noms et lieux de passage sont affichés dynamiquement le long du trajet. Une icône correspondant au moyen de transport est également affichée et suit le trajet sur la carte.
 
 Il existe plusieurs outils pour créer des trajets dynamiques, tels que:
@@ -496,7 +513,7 @@ Il existe plusieurs outils pour créer des trajets dynamiques, tels que:
 
 Pour ce document consacré à daVinci Resolve, seul l'outil Fusion Composition sera présenté. Les autres outils seront présentés dans des documents correspondants.
 
-### Principes de base pour la création de trajets dynamiques
+### Principes de base pour la création de trajets progressifs
 - Un trajet est décomposé en tronçons successifs correspondant aux étapes du parcours (ex: un tronçon correspond à la route entre deux lieux pour un trajet en voiture ou au trajet d'une navire entre deux escales)
 - Chaque tronçon contient 4 groupes de nodes:
   - une figure géométrique (ellipse) pour afficher le lieu de départ, de passage ou d'arrivée
@@ -924,7 +941,7 @@ Le Node Merge sert à superposer l'icône sur le tracé de l'animation.
 </figure>
 
 
-## Create End Credits Animation
+## Creation d'un générique de fin
 Créer un texte déroulant contenant le générique de fin pour une animation.
 
 ### 1. Préparation du nœud de texte
