@@ -16,6 +16,84 @@ Le document détaille l’utilisation des nœuds Fusion (`Background`, `Text+`, 
 
 Pour les trajets, chaque tronçon est traité comme une composition Fusion indépendante, composée d’un lieu, d’un nom, d’une courbe de déplacement et d’une icône représentant le moyen de transport. Cette approche facilite les modifications et permet de superposer progressivement plusieurs tronçons sur une carte satellite. Enfin, le générique de fin utilise un nœud `Text+` associé à un `Transform` pour assurer un défilement vertical constant grâce à une courbe linéaire dans le Spline Editor.
 
+
+## The eight pages in DaVinci Resolve
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/HomePage_MenuBarBottom.png" alt="HomePage_MenuBarBottom" style="display: block; width: 75%; height: auto;"><br><span>HomePage_MenuBarBottom</span></span>
+|Page|Use|
+|---|---|
+|Media|Import, organize, and tag your footage|
+|Cut|Fast, simplified editing for quick turnarounds|
+|Edit|Full-featured editing for longer, complex projects|
+|Fusion|Node-based visual effects and motion graphics|
+|Color|Correct and grade your footage with nodes|
+|Fairlight|Mix and clean up audio|
+|Home|Home Page daVinci Resolve|
+|Deliver|Render and export your finished project|
+
+## Marche à suivre pour créer une animation multimédia
+### 1. Créer un projet dans la page `Home`
+
+1. Lancez DaVinci Resolve 21 et vérifiez que la page `Home` est active. La page `Home` affiche les banques de projets, les projets enregistrés et la liste des projets récents.
+
+2. Dans le panneau `Projects`, cliquez sur `New Project`.
+
+   Saisissez un nom explicite, puis validez. Pour l'exemple de l'animation, utilisez par exemple `Croisiere_Norvege_2026_UHD`.
+
+3. Double-cliquez sur le nouveau projet pour l'ouvrir.
+
+4. Ouvrez les paramètres du projet avant d'importer les médias ou de créer une timeline :
+
+   - cliquez sur l'icône d'engrenage `Project Settings` dans le coin inférieur droit de l'interface, ou
+   - utilisez le menu `File > Project Settings`.
+
+   Le panneau `Master Settings` s'affiche.
+
+#### Paramètres UHD recommandés
+
+Configurez les paramètres de résolution et de cadence dans `Master Settings > Timeline Format`.
+
+| Paramètre | Valeur recommandée | Remarque |
+|---|---:|---|
+| Timeline Resolution | `3840 x 2160 UHD` | Résolution UHD 16:9 |
+| Timeline Frame Rate | `25` ou `29.97` | 25 pour les standards européens, 29.97 pour les standards nord-américains |
+| Playback Frame Rate | Même valeur que la timeline | Évite les conversions à la lecture |
+| Pixel Aspect Ratio | `Square` | Format carré |
+| Timeline Interlace Processing | `Progressive` | Adapté aux animations et vidéos numériques |
+| Video Monitoring Format | `UHD 3840 x 2160` | Active la surveillance à la bonne résolution |
+
+Si le logiciel propose les fréquences sous une dénomination différente, utilisez la valeur correspondant à l'origine de la vidéo :
+
+- `23.976 fps` pour un contenu cinématographique,
+- `25 fps` pour le standard européen,
+- `29.97 fps` pour la vidéo américaine ou canadienne,
+- `30 fps` pour un contenu 30p,
+- `50 fps` ou `59.94 fps` pour une lecture plus fluide ou une diffusion à fréquence élevée.
+
+Une résolution UHD correspond à `3840 x 2160`. Ne pas la confondre avec la résolution DCI `4096 x 2160`, qui n'utilise pas exactement le même format d'image.
+
+#### Paramètres optionnels du projet
+
+Dans les autres sections de `Project Settings`, vérifiez également :
+
+- `Master Settings > Working Format` : sélectionnez UHD comme format de travail lorsque le matériel le permet.
+- `Master Settings > Color Science` : utilisez le paramètre proposé par le projet ou la caméra seulement après avoir vérifié les fichiers sources.
+- `Color Management > Color Space` : conservez une gestion cohérente des espaces colorimétriques entre les images sources, les nœuds Fusion et le rendu.
+- `Image Scaling > Mismatch Resolution Files` : utilisez `Scale full frame with crop` ou `Scale entire frame to fit` selon que la composition doit remplir l'écran ou conserver toute l'image.
+- `Capture and Playback > Video Capture and Playback` : configurez le périphérique de monitoring, s'il existe, avec le format UHD.
+
+Cliquez sur `Save` pour enregistrer les paramètres.
+
+#### Vérifications avant de continuer
+
+- Dans l'angle supérieur droit du moniteur, vérifiez que la résolution affiche `3840 x 2160`.
+- Vérifiez que la Timeline est progressive et que sa cadence correspond aux choix effectués.
+- Évitez de modifier la résolution ou le FrameRate après la création de plusieurs compositions : une modification tardive peut redimensionner les éléments Fusion ou modifier leur durée.
+- Conservez le même FrameRate pour tout le projet, notamment pour les rushes, les compositions Fusion et le rendu final.
+
+La création du projet UHD est maintenant terminée. Passez à la création de la bibliothèque multimédia et des bins avant d'importer les fichiers.
+
+
 ## Création de la bibliothèque multimédia
 
 Texte
