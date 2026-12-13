@@ -32,9 +32,13 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 |Deliver|Render and export your finished project|
 
 ## Marche à suivre pour créer une animation multimédia
+
 ### 1. Créer un projet dans la page `Home`
 
 1. Lancez DaVinci Resolve 21 et vérifiez que la page `Home` est active. La page `Home` affiche les banques de projets, les projets enregistrés et la liste des projets récents.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/HomePage.png" alt="HomePage" style="display: block; width: 75%; height: auto;"><br><span>HomePage</span></span>
+
 
 2. Dans le panneau `Projects`, cliquez sur `New Project`.
 
@@ -44,10 +48,21 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 
 4. Ouvrez les paramètres du projet avant d'importer les médias ou de créer une timeline :
 
-   - cliquez sur l'icône d'engrenage `Project Settings` dans le coin inférieur droit de l'interface, ou
-   - utilisez le menu `File > Project Settings`.
+   - cliquez sur l'icône d'engrenage `Project Settings` dans le coin inférieur droit de l'interface:
+    
+      <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettingsButton.png" alt="ProjectSettingsButton" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettingsButton</span></span>
+   
+   - ou utilisez le menu `File > Project Settings`.
+    <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettingsMenuBar.png" alt="ProjectSettingsMenuBar" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettingsMenuBar</span></span>
 
-   Le panneau `Master Settings` s'affiche.
+
+
+   Le panneau `Master Settings` s'affiche avec les sections `Timeline Format` et `Video Format`.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettings_MasterSetting.png" alt="ProjectSettings_MasterSetting" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettings_MasterSetting</span></span>
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettings_MasterSetting_VideoFormat.png" alt="ProjectSettings_MasterSetting_VideoFormat" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettings_MasterSetting_VideoFormat</span></span>
+
 
 #### Paramètres UHD recommandés
 
@@ -96,13 +111,162 @@ La création du projet UHD est maintenant terminée. Passez à la création de l
 
 ## Création de la bibliothèque multimédia
 
-Texte
+Avant d’importer les documents dans la timeline, préparez une structure commune pour les fichiers sources et la bibliothèque multimédia de DaVinci Resolve.
 
-## Création des Bins
+Dans cet exemple, les images, vidéos, sons, textes lus par synthèse vocale (TTS) et sous-titres sont rangés dans un dossier projet structuré par escale. Par exemple :
 
-Texte
+```text
+Croisiere_Norvege_2026/
+├── 01_Hambourg/
+│   ├── Images/
+│   ├── Videos/
+│   ├── Sons/
+│   └── TTS/
+├── 02_Tromso/
+│   ├── Images/
+│   ├── Videos/
+│   ├── Sons/
+│   └── TTS/
+├── 03_Molde/
+│   ├── Images/
+│   ├── Videos/
+│   ├── Sons/
+│   └── TTS/
+└── 99_Generiques/
+    ├── Images/
+    ├── Videos/
+    ├── Sons/
+    └── TTS/
+```
 
+Cette organisation facilite les sauvegardes, les échanges de fichiers et la recherche sur le disque. Elle doit être créée une première fois sur l’ordinateur, avant l’importation dans DaVinci Resolve.
 
+### Choisir entre dossier source complet et bibliothèque à plat
+
+DaVinci Resolve propose des dossiers virtuels appelés **Bins** dans son Media Pool. Les Bins organisent les fichiers dans le projet, mais ne modifient pas leur emplacement sur le disque. Les modifications effectuées dans les Bins ne déplacent, ne copient et ne renomme donc pas les fichiers sources.
+
+Vous pouvez suivre deux méthodes :
+
+| Méthode | Avantages | Inconvénients | Recommandation |
+|---|---|---|---|
+| Importer toute l’arborescence | La structure des escales reste visible immédiatement | Les dossiers peuvent devenir nombreux et mélanger les types de médias | Adaptée aux projets dont chaque escale possède une organisation complexe |
+| Importer tous les documents dans une même bibliothèque, puis créer des Bins | Une vue centrale à plat, facile à filtrer et à rechercher | La correspondance avec les dossiers physiques doit être maintenue | Recommandée pour les petits projets ou lorsque les fichiers sont nombreux |
+
+Pour une animation organisée par escales, la première option est généralement la plus claire : conservez dans le Media Pool une structure reprenant les escales, puis créez à l’intérieur des sous-Bins `Images`, `Vidéos`, `Sons` et `TTS` si nécessaire.
+
+Si vous choisissez l’import à plat, n’utilisez pas uniquement les noms de fichiers. Renommez les éléments importants avec un préfixe explicite, par exemple `02_Tromso_Panorama01`, `02_Tromso_TTS_Accueil` ou `02_Tromso_AmbianceMer`, puis créez des Bins correspondant aux escales. Cette méthode permet notamment de retrouver rapidement les documents depuis la barre de recherche du Media Pool.
+
+!!! tip "Conseil"
+
+    Pour cet tutoriel, nous recommandons de conserver les dossiers physiques par escale. Dans DaVinci Resolve, nous reproduirons ensuite cette même organisation avec des Bins afin que les chemins sur le disque et la présentation dans le projet restent faciles à comparer.
+
+### Ouvrir la bibliothèque multimédia
+
+1. Lancez le projet créé à l’étape précédente.
+2. Cliquez sur la page `Media` dans la barre de pages située en bas de l’écran.
+3. Dans le panneau supérieur gauche, vérifiez que la section `Media Storage` affiche les emplacements contenant les médias.
+4. Si le dossier racine du projet n’apparaît pas, cliquez avec le bouton droit dans `Media Storage`, puis utilisez `Add Folder` pour ajouter son dossier parent.
+
+Le panneau central affiche les documents détectés sur les disques. Le Media Pool, situé généralement à droite, représente la bibliothèque multimédia du projet DaVinci Resolve. Ce sont les éléments présents dans le Media Pool, et non tous les fichiers visibles dans `Media Storage`, qui peuvent être utilisés dans les timelines.
+
+### Importer les médias par glisser-déposer
+
+1. Dans `Media Storage`, sélectionnez le dossier racine de l’animation, par exemple `Croisiere_Norvege_2026`.
+2. Faites glisser chaque dossier d’escale vers le panneau `Media Pool`.
+3. Choisissez `Add Folders and Clips` si cette option est proposée afin d’importer également les sous-dossiers.
+
+Une autre méthode consiste à sélectionner les dossiers ou les fichiers dans `Media Storage`, puis à utiliser `Open` ou à les faire glisser directement dans le Media Pool.
+
+Les documents sont alors référencés dans DaVinci Resolve. Ils ne sont pas dupliqués automatiquement. Ne déplacez pas les fichiers sur le disque après l’importation : un média déplacé ou renommé dans l’explorateur Windows devra être lié à nouveau dans DaVinci Resolve.
+
+### Créer une structure avec des Bins
+
+Pour créer un dossier virtuel dans le Media Pool :
+
+1. Faites un clic droit dans une zone vide du Media Pool.
+2. Sélectionnez `Add Bin`.
+3. Nommez le Bin avec un nom explicite, par exemple `01 - Hambourg`.
+4. Ajoutez les sous-Bins `Images`, `Vidéos`, `Sons`, `TTS` et `Composition` si vous souhaitez séparer les types de documents.
+5. Faites glisser les clips importés depuis le Media Pool ou les sous-dossiers vers les Bins correspondants.
+
+Une structure recommandée pour l’exemple serait :
+
+```text
+Media Pool
+├── 00 - Commun
+│   ├── Images
+│   ├── Sons
+│   ├── TTS
+│   └── Compositions
+├── 01 - Hambourg
+│   ├── Images
+│   ├── Vidéos
+│   ├── Sons
+│   └── TTS
+├── 02 - Tromso
+│   ├── Images
+│   ├── Vidéos
+│   ├── Sons
+│   └── TTS
+└── 99 - Generiques
+    ├── Images
+    ├── Sons
+    └── TTS
+```
+
+Les noms doivent rester courts, identiques à ceux du dossier physique et numérotés dans l’ordre de l’animation. Cette numérotation garantit que les escales restent dans l’ordre chronologique même si elles sont triées ou affichées dans des listes différentes.
+
+### Définir les informations utiles des médias
+
+Dans le Media Pool, ouvrez au besoin la vue en liste à l’aide du bouton correspondant dans la barre d’outils. Vous pouvez afficher ou masquer des colonnes telles que `Clip Name`, `Duration`, `Frame Rate`, `Resolution`, `Audio`, `Start TC` et `Comments`.
+
+Avant de commencer le montage :
+
+- vérifiez la résolution des images et des vidéos ;
+- vérifiez la cadence des vidéos, par exemple `25 fps` ou `29.97 fps` ;
+- vérifiez que les fichiers son sont présents en stéréo ou en mono ;
+- vérifiez la durée des fichiers TTS ;
+- ajoutez les fichiers modifiés dans les formats originaux lorsque plusieurs versions d’une même voix ou d’un même son existent ;
+- utilisez une convention de nommage stable : `escale_type_numéro_description`.
+
+Exemple :
+
+```text
+02_Tromso_Image_01_Port.tiff
+02_Tromso_Video_01_BateauVersQuai.mp4
+02_Tromso_Son_01_AmbiancePort.wav
+02_Tromso_TTS_01_ArriveeAuPort.wav
+```
+
+La même convention peut être utilisée dans les noms des dossiers physiques et des Bins. Elle évite les doublons tels que `final`, `final2` ou `vraifinal`.
+
+### Utiliser les propriétés des clips
+
+Sélectionnez un clip dans le Media Pool, puis cliquez avec le bouton droit et choisissez `Clip Attributes` pour consulter ou modifier :
+
+- la cadence du clip ;
+- les pistes audio ;
+- le type d’espace colorimétrique ;
+- les informations de flux audio ;
+- les métadonnées disponibles.
+
+Pour les fichiers TTS, vérifiez notamment que les pistes et la durée sont correctes. Pour les vidéos, vérifiez que les dimensions correspondent à la résolution du projet ou que le redimensionnement du fichier est accepté.
+
+Modifiez les paramètres uniquement lorsque la source nécessite cette correction. Le format du projet UHD reste géré séparément dans `Project Settings`.
+
+### Vérifier la bibliothèque avant le montage
+
+Avant de créer les timelines, vérifiez les points suivants :
+
+- tous les fichiers nécessaires sont présents dans le Media Pool ;
+- les fichiers utilisés apparaissent dans le bon Bin ;
+- les noms de fichiers permettent de reconnaître leur escale et leur rôle ;
+- aucune erreur de lien n’est signalée ;
+- les vidéos et les sons portent des noms sans espaces ambigus lorsque cela est possible ;
+- les fichiers TTS sont enregistrés dans un format compatible, par exemple WAV ou AIFF ;
+- les modifications ultérieures sont effectuées sur une copie ou dans un dossier contrôlé, afin de ne pas perdre la source originale.
+
+Une bibliothèque bien structurée permet de retrouver les médias rapidement, sans modifier le contenu du disque. Une fois les Bins vérifiés, passez à la création des timelines et à l’import des clips dans les pistes vidéo et audio.
 
 ## Creation du titre de l'animation multimédia
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
