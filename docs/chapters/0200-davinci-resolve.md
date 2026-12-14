@@ -52,7 +52,7 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
     
       <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettingsButton.png" alt="ProjectSettingsButton" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettingsButton</span></span>
    
-   - ou utilisez le menu `File > Project Settings`.
+   - ou utilisez le menu `File / Project Settings`.
     <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettingsMenuBar.png" alt="ProjectSettingsMenuBar" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettingsMenuBar</span></span>
 
 
@@ -66,7 +66,7 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 
 #### Paramètres UHD recommandés
 
-Configurez les paramètres de résolution et de cadence dans `Master Settings > Timeline Format`.
+Configurez les paramètres de résolution et de cadence dans `Master Settings / Timeline Format`.
 
 | Paramètre | Valeur recommandée | Remarque |
 |---|---:|---|
