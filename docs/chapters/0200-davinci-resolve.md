@@ -165,51 +165,27 @@ les autres projets.
 
 ##### 1.2. Les notions à connaître
 
-  -----------------------------------------------------------------------
-  Terme de l'interface                Signification
-  ----------------------------------- -----------------------------------
-  **Media Pool**                      Bibliothèque des médias référencés
-                                      par le projet.
+|Terme de l'interface|Signification|
+|:---|:---|
+|**Media Pool**|Bibliothèque des médias référencés par le projet.|
+|**Bin**|Dossier logique créé dans le *MediaPool* pour classer les médias.|
+|**Sub-Bin**|*Bin* placé à l'intérieur d'un autre *Bin*.|
+|**Master**|*Bin* racine du projet. Il existe par défaut et contient l'ensemble de l'arborescence des *Bins*.|
+|**Media Storage**|Panneau permettant de parcourir les lecteurs et dossiers du système de fichiers depuis DaVinci Resolve.|
+|**File Browser**|Zone d'affichage du contenu du dossier sélectionné dans *MediaStorage*.|
+ 
 
-  **Bin**                             Dossier logique créé dans le *Media
-                                      Pool* pour classer les médias.
-
-  **Sub-Bin**                         *Bin* placé à l'intérieur d'un
-                                      autre *Bin*.
-
-  **Master**                          *Bin* racine du projet. Il existe
-                                      par défaut et contient l'ensemble
-                                      de l'arborescence des *Bins*.
-
-  **Media Storage**                   Panneau permettant de parcourir les
-                                      lecteurs et dossiers du système de
-                                      fichiers depuis DaVinci Resolve.
-
-  **File Browser**                    Zone d'affichage du contenu du
-                                      dossier sélectionné dans *Media
-                                      Storage*.
-  -----------------------------------------------------------------------
-
-Un *Bin* ressemble à un dossier Windows, mais il faut distinguer les
-deux :
-
+Un *Bin* ressemble à un dossier Windows, mais il faut distinguer les deux :
 -   un dossier Windows contient réellement les fichiers sur le disque ;
--   un *Bin* organise dans DaVinci Resolve les références vers ces
-    fichiers.
+-   un *Bin* organise dans DaVinci Resolve les références vers ces fichiers.
 
-La structure des *Bins* peut reproduire automatiquement la structure des
-dossiers Windows. C'est cette possibilité que nous allons utiliser.
+La structure des *Bins* peut reproduire automatiquement la structure des dossiers Windows. C'est cette possibilité que nous allons utiliser.
 
 ##### 1.3. Pourquoi organiser les médias par escale et par type ?
 
-Dans un projet de voyage ou de croisière, les médias sont généralement
-associés à des lieux ou à des étapes du parcours. Les classer d'abord
-par escale permet de retrouver rapidement tout ce qui concerne un lieu
-donné.
+Dans un projet de voyage ou de croisière, les médias sont généralement associés à des lieux ou à des étapes du parcours. Les classer d'abord par escale permet de retrouver rapidement tout ce qui concerne un lieu donné.
 
-À l'intérieur de chaque escale, le classement par type de média facilite
-ensuite la recherche d'une photographie, d'une vidéo, d'un son ou d'une
-narration.
+À l'intérieur de chaque escale, le classement par type de média facilite ensuite la recherche d'une photographie, d'une vidéo, d'un son ou d'une narration.
 
 Nous retenons donc l'organisation suivante :
 
@@ -217,34 +193,144 @@ Nous retenons donc l'organisation suivante :
 2.  un sous-dossier pour chaque escale ou étape ;
 3.  dans chaque escale, des sous-dossiers par type de média.
 
-Cette organisation est simple, lisible et suffisamment évolutive pour le
-projet.
+Cette organisation est simple, lisible et suffisamment évolutive pour le projet.
 
-------------------------------------------------------------------------
 
 #### 2. Présentation de la démarche --- Que va-t-on faire et quel résultat souhaite-t-on obtenir ?
 
 ##### 2.1. Le processus général
 
-Nous allons préparer les dossiers dans Windows, puis demander à DaVinci
-Resolve de les importer en créant automatiquement les *Bins*
-correspondants.
+Nous allons préparer les dossiers dans Windows, puis demander à DaVinci Resolve de les importer en créant automatiquement les *Bins* correspondants.
 
 Le processus se déroule dans cet ordre :
 
 ``` mermaid
+---
+config:
+  flowchart:
+    wrappingWidth: 800
+---
 flowchart TD
-    A["Dossiers multimédias dans Windows"] --> B["Vérifier et organiser les fichiers"]
-    B --> C["Ouvrir DaVinci Resolve et le projet"]
-    C --> D["Afficher la page Media"]
-    D --> E["Retrouver le dossier du projet dans Media Storage"]
-    E --> F["Importer avec Add Folder and SubFolders into Media Pool (Create Bins)"]
-    F --> G["DaVinci Resolve crée les Bins et Sub-Bins"]
-    G --> H["Contrôler la présence et l'accessibilité des médias"]
-    H --> I["Bibliothèque multimédia prête à être utilisée"]
+    A["Dossiers multimédias dans Windows"]
+    --> B["Vérifier et organiser les fichiers"]
+    --> C["Ouvrir DaVinci Resolve et le projet"]
+    --> D["Afficher la page Media"]
+    --> E["Retrouver le dossier du projet dans Media Storage"]
+    --> F["Importer avec Add Folder and SubFolders into Media Pool (Create Bins)"]
+    --> G["DaVinci Resolve crée les Bins et Sub-Bins"]
+    --> H["Contrôler la présence et l'accessibilité des médias"]
+    --> I["Bibliothèque multimédia prête à être utilisée"]
 ```
 
-##### 2.2. Structure Windows retenue
+##### 2.2 Structure Windows optimale (Windows & Bins DaVinci Resolve) {: #structure-generique }
+
+Cette structure utilise une numérotation à deux chiffres (`01_`, `02_`, etc.) pour forcer le tri chronologique et logique, aussi bien dans l'Explorateur Windows que dans le *Media Pool* de DaVinci Resolve (qui trie par défaut par ordre alphabétique).
+
+```text
+NOM_DU_PROJET/ (ex: 2026_Croisiere_Norvege_UHD)
+│
+├── 00_ADMIN_ET_PROJET/              <-- (Ne pas importer dans Resolve)
+│   ├── 01_Documents_Scripts/        <-- Textes des voix off, synopsis, notes
+│   ├── 02_Sauvegardes_DRP/          <-- Exports réguliers du projet (.drp)
+│   └── 03_Exports_Rendus/           <-- Versions intermédiaires et finales (MP4/MOV)
+│
+├── 01_SOURCES_PREPROD/              <-- Éléments bruts à nettoyer/préparer avant montage
+│   ├── 01_Rushs_Bruts_A_Derusher/   <-- Longues vidéos d'origine à découper
+│   ├── 02_Cartes_GPX_Donnees/       <-- Fichiers bruts d'itinéraires, données GPS
+│   └── 03_Audio_Brut_A_Nettoyer/    <-- Prises de son brutes à traiter (Fairlight/Audacity)
+│
+├── 02_COMMUN_GLOBAL/                <-- Éléments transverses à tout le film
+│   ├── 01_Habillage_Titres/         <-- Génériques début/fin, modèles Fusion, logos
+│   ├── 02_Cartographie_Globale/     <-- Carte d'ensemble du voyage/parcours
+│   ├── 03_Audio_Global/
+│   │   ├── 01_Musiques_Themes/      <-- Thème principal, générique
+│   │   └── 02_SFX_Transitions/      <-- Bruitages récurrents (whoosh, clics, ambiances)
+│   └── 04_Overlays_Textures/        <-- Grains film, fuites de lumière, cadres
+│
+└── 03_CHAPITRES_SEQUENCES/          <-- Le cœur narratif (Escales, Étapes, Moments clés)
+    │
+    ├── 01_Chapitre_01_[Nom]/        <-- Ex: 01_Introduction_Depart ou 01_Escale_Bergen
+    │   ├── 01_Video/                <-- Plans retenus, drones, timelapses
+    │   ├── 02_Photos/               <-- Images fixes haute résolution
+    │   ├── 03_Animations_Cartes/    <-- Rendus d'itinéraires animés spécifiques à l'étape
+    │   └── 04_Audio/
+    │       ├── 01_Voix_Off_TTS/     <-- Fichiers MP3/WAV de narration (voix synthétique ou micro)
+    │       ├── 02_Musique/          <-- Fond sonore spécifique à ce chapitre
+    │       └── 03_SFX_Ambiances/    <-- Sons locaux (vagues, cloches, foule, vent)
+    │
+    ├── 02_Chapitre_02_[Nom]/        <-- Ex: 02_Jour_En_Mer ou 02_Ceremonie_Mairie
+    │   ├── 01_Video/
+    │   ├── 02_Photos/
+    │   ├── 03_Animations_Cartes/
+    │   └── 04_Audio/
+    │       ├── 01_Voix_Off_TTS/
+    │       ├── 02_Musique/
+    │       └── 03_SFX_Ambiances/
+    │
+    └── 03_Chapitre_03_[Nom]/        <-- Etc.
+```
+
+##### 2.3 Adaptation à différents types de projets {: #adaptation-projets }
+
+L'avantage de la section `03_CHAPITRES_SEQUENCES` est sa modularité totale :
+
+| Type de projet | Exemple de découpage pour `03_CHAPITRES_SEQUENCES` |
+| :--- | :--- |
+| Croisière / Voyage | `01_Depart`, `02_Escale_1_VilleA`, `03_Navigation`, `04_Escale_2_VilleB`, `05_Retour` |
+| Mariage / Anniversaire | `01_Preparatifs`, `02_Ceremonie`, `03_Photos_Groupe`, `04_Vin_Honneur`, `05_Soiree_Gateau` |
+| Randonnée / Sport | `01_Briefing_Depart`, `02_Montee_Refuge`, `03_Sommet_Panorama`, `04_Descente_Arrivee` |
+| Tutoriel / Documentaire | `01_Introduction_Problematique`, `02_Etape_1_Configuration`, `03_Etape_2_Execution`, `04_Conclusion` |
+
+##### 2.4 Bonnes pratiques professionnelles dans DaVinci Resolve 21 {: #bonnes-pratiques }
+
+Pour tirer pleinement parti de cette arborescence une fois dans DaVinci Resolve, voici les réflexes utilisés par les monteurs :
+
+###### A. Importation automatique de l'arborescence
+
+Ne créez pas les Bins à la main. Dans DaVinci Resolve :
+
+1. Ouvrez l'espace de travail **Media** (Média).
+2. Dans l'Explorateur de stockage en haut à gauche, naviguez jusqu'à votre dossier projet.
+3. Sélectionnez uniquement les dossiers `02_COMMUN_GLOBAL` et `03_CHAPITRES_SEQUENCES` (ignorez `00_ADMIN` et éventuellement `01_SOURCES_PREPROD` si vous ne voulez pas encombrer le projet).
+4. Faites un clic droit > **Add Folder and SubFolders into Media Pool (Create Bins)** *(Ajouter le dossier et ses sous-dossiers dans la bibliothèque de médias en créant des chutiers)*.
+
+!!! note "Gestion des dossiers vides" DaVinci Resolve ignore automatiquement les dossiers vides lors de cette opération. Si vous préparez un modèle vierge sur Windows, placez un petit fichier texte factice ou n'importez les chapitres qu'au fur et à mesure de leur remplissage.
+
+###### B. Création d'un Bin virtuel dédié aux Timelines
+
+Windows ne contient pas vos timelines, mais votre *Media Pool* en aura besoin. Créez manuellement un Bin racine nommé **`00_TIMELINES`** directement dans Resolve, avec deux sous-bins :
+
+* `01_Timelines_Chapitres` : une timeline de montage par escale/chapitre, plus légère et plus fluide à monter.
+* `02_Master_Assemblage` : la timeline finale qui imbrique ou rassemble bout à bout toutes vos timelines de chapitres.
+
+###### C. Gestion de la pré-production (`01_SOURCES_PREPROD`) sans perte de qualité
+
+Si vous avez un rush vidéo de 20 minutes dont vous voulez extraire 5 séquences de 10 secondes :
+
+1. Importez le rush brut dans un Bin temporaire `01_SOURCES_PREPROD`.
+2. Ouvrez-le dans le moniteur source, définissez un point d'entrée (`I`) et un point de sortie (`O`).
+3. Appuyez sur `Alt + B` (ou clic droit > *Create Subclip*).
+4. Nommez le sous-plan et glissez-le directement dans le Bin `01_Video` de l'escale correspondante.
+
+!!! tip "Avantage des sous-plans (Subclips)" Vous n'avez pas créé de nouveaux fichiers lourds sur votre disque dur, et vous conservez la possibilité d'allonger le plan plus tard au montage si nécessaire (poignées / *handles*).
+
+###### D. Convention de nommage des fichiers (crucial pour les TTS et animations)
+
+Pour éviter toute confusion lors du montage, adoptez une règle de nommage simple avant même d'importer dans Resolve, en particulier pour les voix générées (TTS) :
+
+* `C01_TTS_001_Arrivee_Port.wav` *(Chapitre 01, Voix Off, Séquence 001, sujet)*
+* `C01_MAP_001_Trajet_Bateau.mp4` *(Chapitre 01, Animation carte, Séquence 001)*
+* `C01_VID_001_Panorama.mp4` *(Chapitre 01, Vidéo, Séquence 001)*
+
+!!! info "Traçabilité des médias" Ainsi, même si un fichier est déplacé par erreur, son nom indique immédiatement à quel chapitre et à quel ordre chronologique il appartient.
+
+###### E. Création d'un "Modèle de projet" (Template)
+
+Une fois que vous avez créé cette arborescence vierge sur Windows :
+
+1. Sauvegardez une copie de ce dossier Windows sous le nom `_MODELE_PROJET_VIDEO`. À chaque nouveau projet, il vous suffira de le copier-coller et de le renommer.
+2. Dans DaVinci Resolve 21, configurez vos pistes audio par défaut (ex: Piste 1 = Voix Off/TTS, Piste 2 = Ambiances/SFX, Piste 3 = Musique) avec leurs réglages Fairlight (compresseur, égaliseur, ducking), puis exportez ce projet vierge en tant que modèle (`.drp`) dans votre dossier `_MODELE_PROJET_VIDEO`.
+
 
 L'exemple ci-dessous reprend une croisière comportant plusieurs escales.
 Adaptez les noms des escales à votre propre projet.
