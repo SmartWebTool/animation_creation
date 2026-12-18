@@ -17,7 +17,7 @@ Le document détaille l’utilisation des nœuds Fusion (`Background`, `Text+`, 
 Pour les trajets, chaque tronçon est traité comme une composition Fusion indépendante, composée d’un lieu, d’un nom, d’une courbe de déplacement et d’une icône représentant le moyen de transport. Cette approche facilite les modifications et permet de superposer progressivement plusieurs tronçons sur une carte satellite. Enfin, le générique de fin utilise un nœud `Text+` associé à un `Transform` pour assurer un défilement vertical constant grâce à une courbe linéaire dans le Spline Editor.
 
 
-## The eight pages in DaVinci Resolve
+## Les 8 pages de DaVinci Resolve
 
 <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/HomePage_MenuBarBottom.png" alt="HomePage_MenuBarBottom" style="display: block; width: 75%; height: auto;"><br><span>HomePage_MenuBarBottom</span></span>
 |Page|Use|
@@ -33,7 +33,7 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 
 ## Marche à suivre pour créer une animation multimédia
 
-### 1. Créer un projet dans la page `Home`
+## 1. Créer un projet dans la page `Home`
 
 1. Lancez DaVinci Resolve 21 et vérifiez que la page `Home` est active. La page `Home` affiche les banques de projets, les projets enregistrés et la liste des projets récents.
 
@@ -64,7 +64,7 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettings_MasterSetting_VideoFormat.png" alt="ProjectSettings_MasterSetting_VideoFormat" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettings_MasterSetting_VideoFormat</span></span>
 
 
-#### Paramètres UHD recommandés
+### Paramètres UHD recommandés
 
 Configurez les paramètres de résolution et de cadence dans `Master Settings / Timeline Format`.
 
@@ -87,7 +87,7 @@ Si le logiciel propose les fréquences sous une dénomination différente, utili
 
 Une résolution UHD correspond à `3840 x 2160`. Ne pas la confondre avec la résolution DCI `4096 x 2160`, qui n'utilise pas exactement le même format d'image.
 
-#### Paramètres optionnels du projet
+### Paramètres optionnels du projet
 
 Dans les autres sections de `Project Settings`, vérifiez également :
 
@@ -99,7 +99,7 @@ Dans les autres sections de `Project Settings`, vérifiez également :
 
 Cliquez sur `Save` pour enregistrer les paramètres.
 
-#### Vérifications avant de continuer
+### Vérifications avant de continuer
 
 - Dans l'angle supérieur droit du moniteur, vérifiez que la résolution affiche `3840 x 2160`.
 - Vérifiez que la Timeline est progressive et que sa cadence correspond aux choix effectués.
@@ -115,9 +115,9 @@ subtitle: DaVinci Resolve 21 --- Tutoriel pour débutants
 title: Création de la bibliothèque multimédia
 ---
 
-### 2. Création de la bibliothèque multimédia (*Media Pool*)
+## 2. Créer la bibliothèque multimédia (*Media Pool*)
 
-#### Objectifs du chapitre
+### Objectifs
 
 À la fin de ce chapitre, vous saurez :
 
@@ -142,9 +142,9 @@ celle des dossiers Windows.
 
 ------------------------------------------------------------------------
 
-#### 1. Présentation de la bibliothèque multimédia --- De quoi s'agit-il ?
+### Présentation de la bibliothèque multimédia
 
-##### 1.1. Le rôle du *Media Pool*
+#### Le rôle du *Media Pool*
 
 Le *Media Pool* est la bibliothèque des médias associés au projet
 DaVinci Resolve en cours. Il référence notamment :
@@ -163,7 +163,7 @@ Le *Media Pool* est propre au projet : importer un fichier dans un
 projet ne signifie pas qu'il sera automatiquement disponible dans tous
 les autres projets.
 
-##### 1.2. Les notions à connaître
+#### Les notions à connaître
 
 |Terme de l'interface|Signification|
 |:---|:---|
@@ -181,7 +181,7 @@ Un *Bin* ressemble à un dossier Windows, mais il faut distinguer les deux :
 
 La structure des *Bins* peut reproduire automatiquement la structure des dossiers Windows. C'est cette possibilité que nous allons utiliser.
 
-##### 1.3. Pourquoi organiser les médias par escale et par type ?
+#### Pourquoi organiser les médias par escale et par type ?
 
 Dans un projet de voyage ou de croisière, les médias sont généralement associés à des lieux ou à des étapes du parcours. Les classer d'abord par escale permet de retrouver rapidement tout ce qui concerne un lieu donné.
 
@@ -196,9 +196,9 @@ Nous retenons donc l'organisation suivante :
 Cette organisation est simple, lisible et suffisamment évolutive pour le projet.
 
 
-#### 2. Présentation de la démarche --- Que va-t-on faire et quel résultat souhaite-t-on obtenir ?
+### Présentation de la démarche
 
-##### 2.1. Le processus général
+#### Le processus général
 
 Nous allons préparer les dossiers dans Windows, puis demander à DaVinci Resolve de les importer en créant automatiquement les *Bins* correspondants.
 
@@ -222,7 +222,7 @@ flowchart TD
     --> I["Bibliothèque multimédia prête à être utilisée"]
 ```
 
-##### 2.2 Structure Windows optimale (Windows & Bins DaVinci Resolve) {: #structure-generique }
+#### Structure optimale (Windows & Bins DaVinci Resolve)
 
 Cette structure utilise une numérotation à deux chiffres (`01_`, `02_`, etc.) pour forcer le tri chronologique et logique, aussi bien dans l'Explorateur Windows que dans le *Media Pool* de DaVinci Resolve (qui trie par défaut par ordre alphabétique).
 
@@ -270,7 +270,11 @@ NOM_DU_PROJET/ (ex: 2026_Croisiere_Norvege_UHD)
     └── 03_Chapitre_03_[Nom]/        <-- Etc.
 ```
 
-##### 2.3 Adaptation à différents types de projets {: #adaptation-projets }
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/Multimedia_StructureDossiersWindows.png" alt="Multimedia_StructureDossiersWindows" style="display: block; width: 40%; height: auto;"><br><span>Multimedia_StructureDossiersWindows</span></span>
+
+
+
+#### Adaptation à différents types de projets
 
 L'avantage de la section `03_CHAPITRES_SEQUENCES` est sa modularité totale :
 
@@ -281,29 +285,52 @@ L'avantage de la section `03_CHAPITRES_SEQUENCES` est sa modularité totale :
 | Randonnée / Sport | `01_Briefing_Depart`, `02_Montee_Refuge`, `03_Sommet_Panorama`, `04_Descente_Arrivee` |
 | Tutoriel / Documentaire | `01_Introduction_Problematique`, `02_Etape_1_Configuration`, `03_Etape_2_Execution`, `04_Conclusion` |
 
-##### 2.4 Bonnes pratiques professionnelles dans DaVinci Resolve 21 {: #bonnes-pratiques }
+#### Bonnes pratiques professionnelles
 
 Pour tirer pleinement parti de cette arborescence une fois dans DaVinci Resolve, voici les réflexes utilisés par les monteurs :
 
-###### A. Importation automatique de l'arborescence
+##### A. Importation automatique de l'arborescence
 
 Ne créez pas les Bins à la main. Dans DaVinci Resolve :
 
-1. Ouvrez l'espace de travail **Media** (Média).
-2. Dans l'Explorateur de stockage en haut à gauche, naviguez jusqu'à votre dossier projet.
-3. Sélectionnez uniquement les dossiers `02_COMMUN_GLOBAL` et `03_CHAPITRES_SEQUENCES` (ignorez `00_ADMIN` et éventuellement `01_SOURCES_PREPROD` si vous ne voulez pas encombrer le projet).
-4. Faites un clic droit > **Add Folder and SubFolders into Media Pool (Create Bins)** *(Ajouter le dossier et ses sous-dossiers dans la bibliothèque de médias en créant des chutiers)*.
+A. Ouvrez l'espace de travail **Media** (Média).
+B. Dans l'Explorateur de stockage en haut à gauche, naviguez jusqu'à votre dossier projet.
+C. Sélectionnez uniquement les dossiers `02_COMMUN_GLOBAL` et `03_CHAPITRES_SEQUENCES` (ignorez `00_ADMIN` et éventuellement `01_SOURCES_PREPROD` si vous ne voulez pas encombrer le projet).
+D. Faites un clic droit > **Add Folder and SubFolders into Media Pool (Create Bins)** *(Ajouter le dossier et ses sous-dossiers dans la bibliothèque de médias en créant des chutiers)*.
+
+Marche à suivre détaillée:
+1.  Dans le panneau **Media Storage**, repérez le dossier principal du projet (ex. daVinciResolveTutorial).
+2. Cliquer sur le champ File Name avec le bouton gauche de la souris pour trier les dossiers par ordre alphabétique descendant.
+3. Sélectionnez les dossiers `02_COMMUN_GLOBAL` et `03_CHAPITRES_SEQUENCES` en maintenant la touche `Ctrl` (Windows) enfoncée.
+4. Cliquez avec le bouton droit de la souris sur l'un des dossiers sélectionnés pour ouvrir le menu contextuel et sélectionnez **Add Folder and SubFolders into Media Pool (Create Bins)**.
+5. Cliquez sur le champ Master avec le bouton gauche de la souris pour trier les Bins par ordre alphabétique descendant.
+
+ 
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/MediaPool_CreateBinsAutomatically.png" alt="MediaPool_CreateBinsAutomatically" style="display: block; width: 75%; height: auto;"><br><span>MediaPool_CreateBinsAutomatically</span></span>
+
+
+Marche à suivre détaillée pour trier les Bins par ordre alphabétique descendant :
+1. Cliquer avec le bouton droit de la souris sur le champ `Master` pour afficher le menu contextuel.
+2. Cliquer `Sort By`
+3. Cliquer `Name`
+4. Cliquer `Ascending` 
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/MediaPool_SortBins.png" alt="MediaPool_SortBins" style="display: block; width: 75%; height: auto;"><br><span>MediaPool_SortBins</span></span>
+
 
 !!! note "Gestion des dossiers vides" DaVinci Resolve ignore automatiquement les dossiers vides lors de cette opération. Si vous préparez un modèle vierge sur Windows, placez un petit fichier texte factice ou n'importez les chapitres qu'au fur et à mesure de leur remplissage.
 
-###### B. Création d'un Bin virtuel dédié aux Timelines
+##### B. Création d'un Bin virtuel dédié aux Timelines
 
 Windows ne contient pas vos timelines, mais votre *Media Pool* en aura besoin. Créez manuellement un Bin racine nommé **`00_TIMELINES`** directement dans Resolve, avec deux sous-bins :
 
 * `01_Timelines_Chapitres` : une timeline de montage par escale/chapitre, plus légère et plus fluide à monter.
 * `02_Master_Assemblage` : la timeline finale qui imbrique ou rassemble bout à bout toutes vos timelines de chapitres.
 
-###### C. Gestion de la pré-production (`01_SOURCES_PREPROD`) sans perte de qualité
+ <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/MediaPool_TimelinesBins.png" alt="MediaPool_TimelinesBins" style="display: block; width: 75%; height: auto;"><br><span>MediaPool_TimelinesBins</span></span>
+
+
+##### C. Gestion de la pré-production sans perte de qualité
 
 Si vous avez un rush vidéo de 20 minutes dont vous voulez extraire 5 séquences de 10 secondes :
 
@@ -314,7 +341,7 @@ Si vous avez un rush vidéo de 20 minutes dont vous voulez extraire 5 séquences
 
 !!! tip "Avantage des sous-plans (Subclips)" Vous n'avez pas créé de nouveaux fichiers lourds sur votre disque dur, et vous conservez la possibilité d'allonger le plan plus tard au montage si nécessaire (poignées / *handles*).
 
-###### D. Convention de nommage des fichiers (crucial pour les TTS et animations)
+##### D. Convention de nommage des fichiers
 
 Pour éviter toute confusion lors du montage, adoptez une règle de nommage simple avant même d'importer dans Resolve, en particulier pour les voix générées (TTS) :
 
@@ -324,7 +351,7 @@ Pour éviter toute confusion lors du montage, adoptez une règle de nommage simp
 
 !!! info "Traçabilité des médias" Ainsi, même si un fichier est déplacé par erreur, son nom indique immédiatement à quel chapitre et à quel ordre chronologique il appartient.
 
-###### E. Création d'un "Modèle de projet" (Template)
+##### E. Création d'un "Modèle de projet"
 
 Une fois que vous avez créé cette arborescence vierge sur Windows :
 
@@ -332,802 +359,10 @@ Une fois que vous avez créé cette arborescence vierge sur Windows :
 2. Dans DaVinci Resolve 21, configurez vos pistes audio par défaut (ex: Piste 1 = Voix Off/TTS, Piste 2 = Ambiances/SFX, Piste 3 = Musique) avec leurs réglages Fairlight (compresseur, égaliseur, ducking), puis exportez ce projet vierge en tant que modèle (`.drp`) dans votre dossier `_MODELE_PROJET_VIDEO`.
 
 
-L'exemple ci-dessous reprend une croisière comportant plusieurs escales.
-Adaptez les noms des escales à votre propre projet.
 
-``` text
-Croisiere_Norvege/
-│
-├── 01_Hamburg/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Audio/
-│   └── TTS/
-│
-├── 02_Molde/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Audio/
-│   └── TTS/
-│
-├── 03_Tromso/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Audio/
-│   └── TTS/
-│
-├── 04_Longyearbyen/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Audio/
-│   └── TTS/
-│
-├── 05_Honningsvag/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Audio/
-│   └── TTS/
-│
-├── 06_Olden/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Audio/
-│   └── TTS/
-│
-├── 07_Stavanger/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Audio/
-│   └── TTS/
-│
-└── 08_Hamburg_Retour/
-    ├── Images/
-    ├── Videos/
-    ├── Audio/
-    └── TTS/
-```
 
-Les préfixes numériques permettent de conserver l'ordre chronologique
-des escales, même si les noms ne sont pas classés alphabétiquement.
 
-**À propos des catégories :**
-
--   `Images` : photographies, cartes fixes, illustrations et autres
-    images.
--   `Videos` : clips vidéo, qu'ils contiennent ou non du son.
--   `Audio` : musiques de fond, ambiances et effets sonores.
--   `TTS` : fichiers audio produits à partir des textes de narration.
-
-Il n'est pas nécessaire de créer un dossier par extension de fichier. Le
-classement par usage est plus simple à maintenir.
-
-##### 2.3. Résultat attendu dans DaVinci Resolve
-
-Après l'importation, l'arborescence des *Bins* doit reprendre celle des
-dossiers Windows :
-
-``` text
-Master
-└── Croisiere_Norvege
-    ├── 01_Hamburg
-    │   ├── Images
-    │   ├── Videos
-    │   ├── Audio
-    │   └── TTS
-    ├── 02_Molde
-    │   ├── Images
-    │   ├── Videos
-    │   ├── Audio
-    │   └── TTS
-    ├── 03_Tromso
-    │   ├── Images
-    │   ├── Videos
-    │   ├── Audio
-    │   └── TTS
-    └── ...
-```
-
-Les noms des fichiers et les médias affichés dans chaque *Bin* doivent
-correspondre aux fichiers présents dans le dossier Windows associé.
-
-> **Capture d'écran à insérer --- résultat attendu :** page *Media* de
-> DaVinci Resolve, avec l'arborescence des *Bins* visible à gauche et le
-> contenu d'un *Bin* `Images` affiché à droite. Annoter le *Bin*
-> sélectionné et quelques vignettes de médias.
-
-------------------------------------------------------------------------
-
-#### 3. Réalisation --- Comment procéder concrètement ?
-
-##### 3.1. Étape 1 --- Préparer les dossiers et les fichiers dans Windows
-
-###### Objectif
-
-Disposer d'une arborescence complète et stable avant de lancer
-l'importation dans DaVinci Resolve.
-
-###### Opérations
-
-1.  Ouvrir l'Explorateur de fichiers Windows.
-2.  Créer, sur le disque choisi pour le projet, un dossier principal,
-    par exemple `Croisiere_Norvege`.
-3.  À l'intérieur de ce dossier, créer un sous-dossier pour chaque
-    escale.
-4.  Dans chaque dossier d'escale, créer les quatre sous-dossiers :
-    -   `Images`
-    -   `Videos`
-    -   `Audio`
-    -   `TTS`
-5.  Copier ou déplacer les médias dans le sous-dossier correspondant.
-6.  Vérifier que les fichiers sont présents et que les noms sont
-    suffisamment explicites.
-
-Exemple de chemin complet :
-
-``` text
-D:\Projets\Croisiere_Norvege\02_Molde\Images\Vue_fjord_01.jpg
-```
-
-Le chemin réel dépend de l'emplacement choisi sur votre ordinateur.
-L'exemple `D:\Projets\...` n'est pas une valeur obligatoire.
-
-###### Conseils de classement
-
--   Utiliser des noms de dossiers courts, explicites et cohérents.
--   Numéroter les escales dans l'ordre du voyage.
--   Éviter de multiplier les niveaux de sous-dossiers sans nécessité.
--   Éviter les doublons portant des noms ambigus tels que `image.jpg`,
-    `image_finale.jpg` ou `image_finale2.jpg`.
--   Conserver une copie de sauvegarde des médias originaux.
-
-###### Contrôle de l'étape 1
-
-Avant d'ouvrir DaVinci Resolve, vérifier dans l'Explorateur Windows :
-
-  -----------------------------------------------------------------------
-  Point à contrôler                   Résultat attendu
-  ----------------------------------- -----------------------------------
-  Le dossier principal du projet      `Croisiere_Norvege` est présent à
-  existe                              l'emplacement prévu.
-
-  Les dossiers d'escale existent      Chaque escale du projet possède son
-                                      dossier.
-
-  Les sous-dossiers de médias         `Images`, `Videos`, `Audio` et
-  existent                            `TTS` sont présents selon les
-                                      besoins.
-
-  Les fichiers sont classés           Chaque fichier se trouve dans le
-                                      dossier correspondant à son usage
-                                      et à son escale.
-
-  Les fichiers sont lisibles          Un échantillon de photos, vidéos et
-                                      fichiers audio peut être ouvert
-                                      depuis Windows.
-  -----------------------------------------------------------------------
-
-**Ne pas poursuivre si cette vérification révèle des erreurs de
-classement ou des fichiers absents.** Il est plus facile de corriger
-l'arborescence avant l'importation.
-
-##### 3.2. Étape 2 --- Ouvrir le projet DaVinci Resolve
-
-###### Objectif
-
-Ouvrir le projet dans lequel la bibliothèque multimédia doit être créée.
-
-###### Opérations
-
-1.  Démarrer DaVinci Resolve 21.
-2.  Dans le *Project Manager*, ouvrir le projet concerné en
-    double-cliquant sur sa vignette.
-3.  Attendre que le projet soit complètement chargé.
-
-Si le projet n'a pas encore été créé, il faut d'abord le créer et
-l'enregistrer. La création et le paramétrage du projet relèvent du
-chapitre consacré à la préparation du projet ; ils ne sont pas détaillés
-ici.
-
-###### Contrôle de l'étape 2
-
--   Le nom du projet attendu apparaît dans l'interface.
--   Le projet est ouvert et aucune fenêtre de chargement n'est encore
-    affichée.
--   Le projet n'est pas un autre projet déjà ouvert par erreur.
-
-**Résultat intermédiaire attendu :** le projet DaVinci Resolve dans
-lequel les médias seront référencés est ouvert.
-
-##### 3.3. Étape 3 --- Afficher la page *Media*
-
-###### Objectif
-
-Accéder à l'espace de travail conçu pour parcourir les fichiers et gérer
-leur importation.
-
-###### Opérations
-
-1.  Repérer la barre de navigation des pages en bas de la fenêtre
-    DaVinci Resolve.
-2.  Cliquer sur **Media**.
-3.  Attendre l'affichage de la page.
-
-La page *Media* présente plusieurs zones. Pour cette opération, les deux
-zones essentielles sont :
-
--   **Media Storage** : permet de parcourir les lecteurs et dossiers
-    Windows ;
--   **Media Pool** : affiche les médias importés et leur classement dans
-    les *Bins*.
-
-Selon la disposition de l'interface et la taille de la fenêtre, les
-panneaux peuvent être plus ou moins larges. Si un panneau n'est pas
-visible, vérifier les commandes d'affichage des panneaux de la page
-*Media* avant de poursuivre.
-
-> **Capture d'écran à insérer --- page Media :** annoter la zone
-> `Media Storage`, la zone de navigation des dossiers, le `Media Pool`,
-> la liste des `Bins` et la zone d'affichage des médias importés.
-
-###### Contrôle de l'étape 3
-
-Vérifier que :
-
--   la page **Media** est sélectionnée ;
--   le panneau **Media Storage** est visible ;
--   le panneau **Media Pool** est visible ;
--   la liste des *Bins* du projet est accessible.
-
-Le *Media Pool* contient normalement au minimum le *Bin* `Master`.
-
-**Résultat intermédiaire attendu :** l'espace de travail permettant de
-parcourir les dossiers Windows et d'importer les médias est prêt.
-
-##### 3.4. Étape 4 --- Retrouver le dossier principal dans *Media Storage*
-
-###### Objectif
-
-Afficher dans DaVinci Resolve le dossier Windows qui contient toute
-l'arborescence multimédia du projet.
-
-###### Opérations
-
-1.  Dans le panneau **Media Storage**, parcourir l'arborescence des
-    lecteurs et dossiers.
-2.  Développer le lecteur sur lequel le dossier du projet est
-    enregistré.
-3.  Parcourir les dossiers jusqu'à retrouver `Croisiere_Norvege`.
-4.  Sélectionner le dossier principal afin de vérifier son contenu dans
-    la zone de navigation associée.
-
-Selon la disposition de la page, la navigation peut se faire dans une
-arborescence ou dans une zone de navigation affichant le contenu du
-dossier sélectionné.
-
-###### Contrôle de l'étape 4
-
--   Le bon lecteur Windows est affiché.
--   Le dossier `Croisiere_Norvege` est visible.
--   Son contenu correspond à l'arborescence préparée à l'étape 1.
--   Les dossiers d'escale sont accessibles.
-
-**Attention :** voir un dossier dans *Media Storage* ne signifie pas que
-ses fichiers sont déjà importés dans le *Media Pool*. À ce stade, nous
-avons seulement localisé les fichiers sources.
-
-##### 3.5. Étape 5 --- Importer l'arborescence en créant automatiquement les *Bins*
-
-###### Objectif
-
-Importer les médias et reproduire dans le *Media Pool* la hiérarchie des
-dossiers Windows.
-
-###### Commande à utiliser
-
-La commande à utiliser est :
-
-**`Add Folder and SubFolders into Media Pool (Create Bins)`**
-
-Elle ajoute les médias trouvés dans le dossier sélectionné et ses
-sous-dossiers, en créant des *Bins* qui reprennent la structure des
-dossiers.
-
-###### Opérations
-
-1.  Dans **Media Storage**, repérer le dossier principal
-    `Croisiere_Norvege`.
-2.  Faire un clic droit sur ce dossier.
-3.  Dans le menu contextuel, sélectionner **Add Folder and SubFolders
-    into Media Pool (Create Bins)**.
-4.  Laisser DaVinci Resolve effectuer l'importation. Le temps nécessaire
-    dépend du nombre de fichiers, de leur taille et de leur emplacement.
-5.  Une fois l'opération terminée, examiner la liste des *Bins* dans le
-    *Media Pool*.
-
-> **Capture d'écran à insérer --- commande d'importation :** montrer le
-> clic droit sur le dossier principal dans `Media Storage`, avec la
-> commande `Add Folder and SubFolders into Media Pool (Create Bins)`
-> encadrée.
-
-###### Pourquoi cette commande plutôt qu'une autre ?
-
-Les commandes d'importation proches par leur nom n'ont pas le même
-résultat :
-
-  -----------------------------------------------------------------------
-  Commande                            Résultat
-  ----------------------------------- -----------------------------------
-  **Add Folder into Media Pool**      Ajoute les médias du dossier
-                                      sélectionné. Les sous-dossiers ne
-                                      sont pas parcourus.
-
-  **Add Folder and SubFolders into    Ajoute les médias du dossier et de
-  Media Pool**                        ses sous-dossiers, mais les médias
-                                      sont regroupés dans le *Bin*
-                                      sélectionné : la hiérarchie n'est
-                                      pas reproduite sous forme de
-                                      *Bins*.
-
-  **Add Folder and SubFolders into    Ajoute les médias et crée des
-  Media Pool (Create Bins)**          *Bins* correspondant à la
-                                      hiérarchie des dossiers.
-  -----------------------------------------------------------------------
-
-C'est la troisième commande qui correspond à notre objectif.
-
-###### Contrôle de l'étape 5
-
-Dans le *Media Pool* :
-
-1.  Développer le *Bin* racine créé pour le dossier du projet.
-2.  Vérifier que les dossiers d'escale apparaissent comme des *Bins*.
-3.  Développer un *Bin* d'escale.
-4.  Vérifier que ses sous-*Bins* `Images`, `Videos`, `Audio` et `TTS`
-    apparaissent.
-5.  Sélectionner un *Bin* contenant des médias et vérifier que les
-    vignettes ou les noms de fichiers apparaissent dans la zone de
-    contenu.
-
-**Résultat intermédiaire attendu :** l'arborescence du *Media Pool*
-reproduit celle des dossiers Windows et les médias sont visibles dans
-les *Bins* correspondants.
-
-> **Point de vigilance :** si la commande est lancée sur un dossier
-> d'escale plutôt que sur le dossier principal, seule cette partie de
-> l'arborescence sera importée. Pour obtenir une bibliothèque complète,
-> lancer l'importation sur le dossier racine qui contient toutes les
-> escales.
-
-##### 3.6. Étape 6 --- Vérifier les médias dans les *Bins*
-
-###### Objectif
-
-S'assurer que l'importation ne s'est pas limitée à la création des
-*Bins* et que les fichiers sont bien référencés dans le *Media Pool*.
-
-###### Opérations
-
-Effectuer les contrôles suivants sur plusieurs escales et plusieurs
-types de médias.
-
-1.  Dans la liste des *Bins*, sélectionner `Images` d'une escale.
-2.  Vérifier que les photographies attendues apparaissent dans la zone
-    de contenu.
-3.  Sélectionner `Videos` et vérifier la présence des clips vidéo.
-4.  Sélectionner `Audio` et vérifier la présence des musiques et effets
-    sonores.
-5.  Sélectionner `TTS` et vérifier la présence des fichiers de
-    narration.
-6.  Répéter ces contrôles sur les autres escales.
-
-Pour les dossiers contenant de nombreux fichiers, comparer quelques noms
-de fichiers représentatifs avec ceux visibles dans l'Explorateur
-Windows. Pour un contrôle exhaustif, comparer le contenu de chaque
-dossier source avec le contenu du *Bin* correspondant.
-
-###### Contrôle de l'étape 6
-
-  -----------------------------------------------------------------------
-  Type de média           Contrôle à effectuer    Résultat attendu
-  ----------------------- ----------------------- -----------------------
-  Images                  Sélectionner le *Bin*   Les vignettes des
-                          `Images`                photographies sont
-                                                  visibles.
-
-  Vidéos                  Sélectionner le *Bin*   Les clips vidéo sont
-                          `Videos`                visibles.
-
-  Audio                   Sélectionner le *Bin*   Les fichiers audio sont
-                          `Audio`                 visibles.
-
-  TTS                     Sélectionner le *Bin*   Les fichiers de
-                          `TTS`                   narration sont
-                                                  visibles.
-  -----------------------------------------------------------------------
-
-**Ne pas confondre deux situations :**
-
--   le dossier existe dans l'arborescence des *Bins* ;
--   le dossier contient effectivement les médias attendus.
-
-Un *Bin* peut être visible tout en étant vide. La seule présence de son
-nom ne suffit donc pas à valider l'importation.
-
-##### 3.7. Étape 7 --- Tester l'accès à quelques médias
-
-###### Objectif
-
-Vérifier que les médias ne sont pas seulement listés, mais qu'ils sont
-effectivement accessibles depuis DaVinci Resolve.
-
-###### Opérations
-
-Effectuer un test représentatif :
-
-1.  Dans un *Bin* `Images`, double-cliquer sur une photographie ou la
-    sélectionner pour l'afficher dans le visualiseur disponible.
-2.  Dans un *Bin* `Videos`, sélectionner un clip et vérifier qu'une
-    image s'affiche dans le visualiseur. Si nécessaire, lancer sa
-    lecture.
-3.  Dans un *Bin* `Audio`, sélectionner un fichier audio et vérifier que
-    DaVinci Resolve le reconnaît comme un média audio.
-4.  Dans un *Bin* `TTS`, sélectionner un fichier de narration et
-    vérifier qu'il est reconnu et accessible.
-
-Les possibilités d'aperçu varient selon le type de média et la zone de
-l'interface utilisée. Le but de ce test n'est pas encore de monter les
-médias dans une *Timeline*, mais de vérifier qu'ils sont lisibles depuis
-le projet.
-
-###### Contrôle de l'étape 7
-
--   Une photographie s'affiche correctement.
--   Un clip vidéo peut être prévisualisé.
--   Les fichiers audio et TTS sont reconnus comme des médias audio.
--   Aucun média testé n'est signalé comme manquant ou hors ligne (*Media
-    Offline*).
-
-Si un média ne peut pas être lu, ne pas considérer la bibliothèque comme
-validée avant d'avoir identifié la cause.
-
-------------------------------------------------------------------------
-
-#### 4. Contrôle et validation --- Comment vérifier que le résultat final est correct ?
-
-Cette dernière phase permet de vérifier l'ensemble de la bibliothèque
-avant de passer au chapitre suivant, consacré à l'utilisation des médias
-dans le montage et l'animation.
-
-##### 4.1. Liste de contrôle finale
-
-Cocher chaque point après vérification.
-
--   [ ] Le dossier principal du projet existe dans Windows à
-    l'emplacement prévu.
--   [ ] Les dossiers des différentes escales sont présents.
--   [ ] Les sous-dossiers de catégories (`Images`, `Videos`, `Audio`,
-    `TTS`) sont organisés correctement.
--   [ ] Les fichiers sources sont présents dans les dossiers Windows
-    attendus.
--   [ ] Le bon projet DaVinci Resolve est ouvert.
--   [ ] La page `Media` est accessible.
--   [ ] Le dossier principal a été importé avec
-    `Add Folder and SubFolders into Media Pool (Create Bins)`.
--   [ ] Les *Bins* des escales apparaissent dans le *Media Pool*.
--   [ ] Les sous-*Bins* de catégories apparaissent sous les escales
-    correspondantes.
--   [ ] Les photographies sont visibles dans les *Bins* `Images`.
--   [ ] Les clips vidéo sont visibles dans les *Bins* `Videos`.
--   [ ] Les fichiers audio sont visibles dans les *Bins* `Audio`.
--   [ ] Les fichiers de narration sont visibles dans les *Bins* `TTS`.
--   [ ] Des médias représentatifs de chaque catégorie ont été
-    prévisualisés ou testés.
--   [ ] Aucun média testé n'est signalé comme `Media Offline`.
-
-##### 4.2. Anomalies possibles et corrections
-
-  ----------------------------------------------------------------------------------------------------------------------------------
-  Anomalie constatée      Cause possible                                Vérification ou correction
-  ----------------------- --------------------------------------------- ------------------------------------------------------------
-  Le dossier Windows est  L'importation n'a pas été effectuée ou la     Refaire l'importation avec
-  visible dans            mauvaise commande a été utilisée.             `Add Folder and SubFolders into Media Pool (Create Bins)`.
-  `Media Storage`, mais                                                 
-  aucun média n'apparaît                                                
-  dans le *Media Pool*.                                                 
-
-  Les médias apparaissent La commande                                   Vérifier la commande utilisée. Pour reproduire
-  tous dans un seul       `Add Folder and SubFolders into Media Pool` a l'arborescence, importer le dossier racine avec l'option
-  *Bin*.                  été utilisée sans l'option `Create Bins`.     `Create Bins`.
-
-  Certains *Bins* sont    Le dossier Windows correspondant est vide ou  Comparer le contenu du dossier Windows et celui du *Bin*.
-  présents, mais ne       les fichiers n'ont pas été importés.          
-  contiennent aucun                                                     
-  média.                                                                
-
-  Une escale ou une       Le dossier correspondant n'existait pas au    Vérifier l'arborescence Windows et relancer l'importation
-  catégorie est absente.  moment de l'importation, ou l'importation a   depuis le dossier racine approprié.
-                          été lancée à partir d'un niveau trop bas.     
-
-  Un média est signalé    Le fichier a été déplacé, renommé, supprimé   Vérifier le chemin du fichier dans Windows, reconnecter le
-  `Media Offline` ou ne   ou le lecteur qui le contient n'est plus      lecteur si nécessaire, puis rétablir le lien vers le média
-  peut pas être lu.       accessible.                                   dans DaVinci Resolve.
-
-  Les médias d'une        Les fichiers étaient mal classés dans Windows Corriger d'abord le classement source et vérifier ensuite
-  catégorie sont classés  avant l'importation.                          les références dans le *Media Pool*.
-  dans le mauvais *Bin*.                                                
-  ----------------------------------------------------------------------------------------------------------------------------------
-
-###### Attention aux déplacements et renommages après importation
-
-DaVinci Resolve référence les fichiers à leur emplacement sur le disque.
-Si un fichier est déplacé, renommé ou supprimé dans Windows après son
-importation, le projet peut ne plus le retrouver.
-
-Pour éviter ce problème :
-
--   finaliser autant que possible l'arborescence Windows avant
-    l'importation ;
--   conserver les dossiers et fichiers à leur emplacement après
-    importation ;
--   éviter de renommer les dossiers d'escale ou les fichiers sans raison
-    ;
--   si une réorganisation est indispensable, vérifier ensuite les liens
-    des médias dans DaVinci Resolve.
-
-##### 4.3. Enregistrer le projet et prévoir une sauvegarde
-
-L'importation des médias modifie le contenu du projet. Il faut donc
-enregistrer le projet après cette opération.
-
-1.  Utiliser `File > Save Project` ou le raccourci `Ctrl + S`.
-2.  Vérifier que le projet est enregistré.
-3.  Conserver une sauvegarde des dossiers multimédias Windows.
-4.  Prévoir également une sauvegarde du projet DaVinci Resolve selon la
-    méthode de sauvegarde retenue pour le projet.
-
-**Important :** enregistrer le projet DaVinci Resolve ne réalise pas une
-copie de sauvegarde de tous les fichiers multimédias sources. Le projet
-et les médias doivent être sauvegardés séparément.
-
-##### 4.4. Critère de validation du chapitre
-
-Le chapitre est terminé lorsque les quatre conditions suivantes sont
-remplies :
-
-1.  **Structure Windows correcte :** les fichiers sources sont classés
-    par escale et par type de média.
-2.  **Structure DaVinci Resolve correcte :** les *Bins* et sous-*Bins*
-    reproduisent cette organisation.
-3.  **Médias accessibles :** les fichiers apparaissent dans les *Bins*
-    correspondants et des médias représentatifs peuvent être
-    prévisualisés.
-4.  **Projet sauvegardé :** le projet DaVinci Resolve est enregistré et
-    les médias sources disposent d'une sauvegarde.
-
-Si l'une de ces conditions n'est pas remplie, corriger l'anomalie avant
-de passer à la suite du tutoriel.
-
-------------------------------------------------------------------------
-
-#### 5. Conseils pratiques pour la suite du projet
-
--   Continuer à classer les nouveaux médias dans le dossier Windows de
-    l'escale et de la catégorie correspondantes.
--   Après l'ajout de nouveaux fichiers, vérifier qu'ils sont également
-    présents dans le *Media Pool*. La présence d'un nouveau fichier dans
-    Windows ne signifie pas qu'il est automatiquement référencé dans le
-    projet.
--   Garder une structure simple : escale, puis type de média. Éviter de
-    créer des niveaux de *Bins* supplémentaires sans besoin concret.
--   Ne pas commencer le montage tant que les médias indispensables au
-    chapitre concerné ne sont pas accessibles dans le *Media Pool*.
-
-------------------------------------------------------------------------
-
-#### 6. Références et remarques de réalisation du tutoriel
-
-La procédure d'importation et les distinctions entre les commandes
-`Add Folder into Media Pool`,
-`Add Folder and SubFolders into Media Pool` et
-`Add Folder and SubFolders into Media Pool (Create Bins)` sont conformes
-à la documentation de référence DaVinci Resolve 21.
-
--   [DaVinci Resolve 21 Reference Manual --- Adding and Organizing Media
-    with the Media
-    Pool](https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReferenceManual.pdf)
--   [DaVinci Resolve 21 --- Adding and Organizing Media with the Media
-    Pool](https://docs.imaster.org/davinci-resolve-21-manual/part-3-ingest-and-organize-media/ch.-17-adding-and-organizing-media-with-the-media-pool)
-
-##### Captures d'écran à réaliser pour la version publiée
-
-Les captures suivantes sont à réaliser dans l'environnement DaVinci
-Resolve 21 utilisé pour le tutoriel. Les emplacements ci-dessous sont
-des indications de production éditoriale ; ils ne représentent pas des
-captures déjà intégrées.
-
-1.  **Arborescence Windows** : dossier principal, escales et
-    sous-dossiers de catégories.
-2.  **Page Media** : repérage des panneaux `Media Storage` et
-    `Media Pool`.
-3.  **Navigation dans Media Storage** : dossier principal du projet
-    sélectionné.
-4.  **Menu contextuel d'importation** : commande
-    `Add Folder and SubFolders into Media Pool (Create Bins)` mise en
-    évidence.
-5.  **Résultat de l'importation** : arborescence des *Bins* et
-    sous-*Bins*.
-6.  **Contenu d'un Bin Images** : vignettes des photographies importées.
-7.  **Contenu d'un Bin Videos** : vignettes des clips vidéo importés.
-8.  **Contrôle des médias** : exemple de prévisualisation d'une image et
-    d'un clip vidéo.
-
-Chaque capture devra comporter des annotations discrètes et lisibles :
-numéro de l'étape, zone de l'interface concernée et commande à utiliser.
-
-
-
-
-
-## ____________Création de la bibliothèque multimédia___________________________________________________
-
-Avant d’importer les documents dans la timeline, préparez une structure commune pour les fichiers sources et la bibliothèque multimédia de DaVinci Resolve.
-
-Dans cet exemple, les images, vidéos, sons, textes lus par synthèse vocale (TTS) et sous-titres sont rangés dans un dossier projet structuré par escale. Par exemple :
-
-```text
-Croisiere_Norvege_2026/
-├── 01_Hambourg/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Sons/
-│   └── TTS/
-├── 02_Tromso/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Sons/
-│   └── TTS/
-├── 03_Molde/
-│   ├── Images/
-│   ├── Videos/
-│   ├── Sons/
-│   └── TTS/
-└── 99_Generiques/
-    ├── Images/
-    ├── Videos/
-    ├── Sons/
-    └── TTS/
-```
-
-Cette organisation facilite les sauvegardes, les échanges de fichiers et la recherche sur le disque. Elle doit être créée une première fois sur l’ordinateur, avant l’importation dans DaVinci Resolve.
-
-### Choisir entre dossier source complet et bibliothèque à plat
-
-DaVinci Resolve propose des dossiers virtuels appelés **Bins** dans son Media Pool. Les Bins organisent les fichiers dans le projet, mais ne modifient pas leur emplacement sur le disque. Les modifications effectuées dans les Bins ne déplacent, ne copient et ne renomme donc pas les fichiers sources.
-
-Vous pouvez suivre deux méthodes :
-
-| Méthode | Avantages | Inconvénients | Recommandation |
-|---|---|---|---|
-| Importer toute l’arborescence | La structure des escales reste visible immédiatement | Les dossiers peuvent devenir nombreux et mélanger les types de médias | Adaptée aux projets dont chaque escale possède une organisation complexe |
-| Importer tous les documents dans une même bibliothèque, puis créer des Bins | Une vue centrale à plat, facile à filtrer et à rechercher | La correspondance avec les dossiers physiques doit être maintenue | Recommandée pour les petits projets ou lorsque les fichiers sont nombreux |
-
-Pour une animation organisée par escales, la première option est généralement la plus claire : conservez dans le Media Pool une structure reprenant les escales, puis créez à l’intérieur des sous-Bins `Images`, `Vidéos`, `Sons` et `TTS` si nécessaire.
-
-Si vous choisissez l’import à plat, n’utilisez pas uniquement les noms de fichiers. Renommez les éléments importants avec un préfixe explicite, par exemple `02_Tromso_Panorama01`, `02_Tromso_TTS_Accueil` ou `02_Tromso_AmbianceMer`, puis créez des Bins correspondant aux escales. Cette méthode permet notamment de retrouver rapidement les documents depuis la barre de recherche du Media Pool.
-
-!!! tip "Conseil"
-
-    Pour cet tutoriel, nous recommandons de conserver les dossiers physiques par escale. Dans DaVinci Resolve, nous reproduirons ensuite cette même organisation avec des Bins afin que les chemins sur le disque et la présentation dans le projet restent faciles à comparer.
-
-### Ouvrir la bibliothèque multimédia
-
-1. Lancez le projet créé à l’étape précédente.
-2. Cliquez sur la page `Media` dans la barre de pages située en bas de l’écran.
-3. Dans le panneau supérieur gauche, vérifiez que la section `Media Storage` affiche les emplacements contenant les médias.
-4. Si le dossier racine du projet n’apparaît pas, cliquez avec le bouton droit dans `Media Storage`, puis utilisez `Add Folder` pour ajouter son dossier parent.
-
-Le panneau central affiche les documents détectés sur les disques. Le Media Pool, situé généralement à droite, représente la bibliothèque multimédia du projet DaVinci Resolve. Ce sont les éléments présents dans le Media Pool, et non tous les fichiers visibles dans `Media Storage`, qui peuvent être utilisés dans les timelines.
-
-### Importer les médias par glisser-déposer
-
-1. Dans `Media Storage`, sélectionnez le dossier racine de l’animation, par exemple `Croisiere_Norvege_2026`.
-2. Faites glisser chaque dossier d’escale vers le panneau `Media Pool`.
-3. Choisissez `Add Folders and Clips` si cette option est proposée afin d’importer également les sous-dossiers.
-
-Une autre méthode consiste à sélectionner les dossiers ou les fichiers dans `Media Storage`, puis à utiliser `Open` ou à les faire glisser directement dans le Media Pool.
-
-Les documents sont alors référencés dans DaVinci Resolve. Ils ne sont pas dupliqués automatiquement. Ne déplacez pas les fichiers sur le disque après l’importation : un média déplacé ou renommé dans l’explorateur Windows devra être lié à nouveau dans DaVinci Resolve.
-
-### Créer une structure avec des Bins
-
-Pour créer un dossier virtuel dans le Media Pool :
-
-1. Faites un clic droit dans une zone vide du Media Pool.
-2. Sélectionnez `Add Bin`.
-3. Nommez le Bin avec un nom explicite, par exemple `01 - Hambourg`.
-4. Ajoutez les sous-Bins `Images`, `Vidéos`, `Sons`, `TTS` et `Composition` si vous souhaitez séparer les types de documents.
-5. Faites glisser les clips importés depuis le Media Pool ou les sous-dossiers vers les Bins correspondants.
-
-Une structure recommandée pour l’exemple serait :
-
-```text
-Media Pool
-├── 00 - Commun
-│   ├── Images
-│   ├── Sons
-│   ├── TTS
-│   └── Compositions
-├── 01 - Hambourg
-│   ├── Images
-│   ├── Vidéos
-│   ├── Sons
-│   └── TTS
-├── 02 - Tromso
-│   ├── Images
-│   ├── Vidéos
-│   ├── Sons
-│   └── TTS
-└── 99 - Generiques
-    ├── Images
-    ├── Sons
-    └── TTS
-```
-
-Les noms doivent rester courts, identiques à ceux du dossier physique et numérotés dans l’ordre de l’animation. Cette numérotation garantit que les escales restent dans l’ordre chronologique même si elles sont triées ou affichées dans des listes différentes.
-
-### Définir les informations utiles des médias
-
-Dans le Media Pool, ouvrez au besoin la vue en liste à l’aide du bouton correspondant dans la barre d’outils. Vous pouvez afficher ou masquer des colonnes telles que `Clip Name`, `Duration`, `Frame Rate`, `Resolution`, `Audio`, `Start TC` et `Comments`.
-
-Avant de commencer le montage :
-
-- vérifiez la résolution des images et des vidéos ;
-- vérifiez la cadence des vidéos, par exemple `25 fps` ou `29.97 fps` ;
-- vérifiez que les fichiers son sont présents en stéréo ou en mono ;
-- vérifiez la durée des fichiers TTS ;
-- ajoutez les fichiers modifiés dans les formats originaux lorsque plusieurs versions d’une même voix ou d’un même son existent ;
-- utilisez une convention de nommage stable : `escale_type_numéro_description`.
-
-Exemple :
-
-```text
-02_Tromso_Image_01_Port.tiff
-02_Tromso_Video_01_BateauVersQuai.mp4
-02_Tromso_Son_01_AmbiancePort.wav
-02_Tromso_TTS_01_ArriveeAuPort.wav
-```
-
-La même convention peut être utilisée dans les noms des dossiers physiques et des Bins. Elle évite les doublons tels que `final`, `final2` ou `vraifinal`.
-
-### Utiliser les propriétés des clips
-
-Sélectionnez un clip dans le Media Pool, puis cliquez avec le bouton droit et choisissez `Clip Attributes` pour consulter ou modifier :
-
-- la cadence du clip ;
-- les pistes audio ;
-- le type d’espace colorimétrique ;
-- les informations de flux audio ;
-- les métadonnées disponibles.
-
-Pour les fichiers TTS, vérifiez notamment que les pistes et la durée sont correctes. Pour les vidéos, vérifiez que les dimensions correspondent à la résolution du projet ou que le redimensionnement du fichier est accepté.
-
-Modifiez les paramètres uniquement lorsque la source nécessite cette correction. Le format du projet UHD reste géré séparément dans `Project Settings`.
-
-### Vérifier la bibliothèque avant le montage
-
-Avant de créer les timelines, vérifiez les points suivants :
-
-- tous les fichiers nécessaires sont présents dans le Media Pool ;
-- les fichiers utilisés apparaissent dans le bon Bin ;
-- les noms de fichiers permettent de reconnaître leur escale et leur rôle ;
-- aucune erreur de lien n’est signalée ;
-- les vidéos et les sons portent des noms sans espaces ambigus lorsque cela est possible ;
-- les fichiers TTS sont enregistrés dans un format compatible, par exemple WAV ou AIFF ;
-- les modifications ultérieures sont effectuées sur une copie ou dans un dossier contrôlé, afin de ne pas perdre la source originale.
-
-Une bibliothèque bien structurée permet de retrouver les médias rapidement, sans modifier le contenu du disque. Une fois les Bins vérifiés, passez à la création des timelines et à l’import des clips dans les pistes vidéo et audio.
-
-## Creation du titre de l'animation multimédia
+## 3. Créer letitre de l'animation multimédia
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
 
 ### Contenu du titre séquentiel
@@ -1196,7 +431,7 @@ La fenêtre Nodes contient par défaut le node `MediaOut1` qui représente la so
   <figcaption>Title_FusionComposition_NodeMediaOut</figcaption>
 </figure>
 
-### Créer l'architecture des nodes pour la création de la page de titre
+### Créer l'architecture des nodes
 <figure style="margin: 1em 0; width: 100%;">
   <img src="../assets/images/Title_FusionComposition_NodesArchitecture.png" alt="Title_FusionComposition_NodesArchitecture" style="display: block; width: 100%; height: auto;">
   <figcaption>Title_FusionComposition_NodesArchitecture</figcaption>
@@ -1467,7 +702,7 @@ Objectifs:
 - La ligne entre les deux points est une droite correspondant à une interpolation linéaire dans le temps de la valeur du contrôle Blend (le texte va apparaître graduellement à l'écran)
 
 
-## Creation d'un titre de thème animé
+## 4. Créer un titre de thème animé
 Pour présenter un nouveau thème dans une animation (ex. Nouvelle escale dans une croisière), il est intéressant de trouver une image sybolisant le thème et de superposer un titre qui apparaît 2 secondes après l'apparition de l'image, puis grandit, se stabilise, puis disparaît 2 secondes avant la fin de la séquence. L'aspect dynamique du titre qui grandit attire l'attention du spectateur sur le nouveau thème qui sera visionné.
 
 ### Pistes pour créer un titre de thème
@@ -1603,7 +838,7 @@ Utiliser l'enregistreur de transition (losange) du contrôle `Blend` pour créer
 |288|8|1.0|Text full opaque at the beginning of second transition|
 |336|10|0.0|Text full transparent at the end of second transition|
 
-## Créer un trajet progressif sur une carte satellite
+## 5. Créer un trajet progressif sur une carte satellite
 Créer un trajet qui s'affiche dynamiquement sur une carte satellite et qui représente le parcours effectué par un moyen de transport tel que voiture, avion, bateau, train, vélo, moto ou à pied. Les noms et lieux de passage sont affichés dynamiquement le long du trajet. Une icône correspondant au moyen de transport est également affichée et suit le trajet sur la carte.
 
 Il existe plusieurs outils pour créer des trajets dynamiques, tels que:
@@ -2042,7 +1277,7 @@ Le Node Merge sert à superposer l'icône sur le tracé de l'animation.
 </figure>
 
 
-## Creation d'un générique de fin
+## 6. Créer le générique de fin
 Créer un texte déroulant contenant le générique de fin pour une animation.
 
 ### 1. Préparation du nœud de texte
@@ -2117,6 +1352,7 @@ Appuyez sur la touche Shift + L de votre clavier pour activer le mode Linéaire.
 
 ### 4. Text Template for End Credits
 
+
 ```console
 Titre
 Notre croisière en Norvège 2026 avec le MSC Preziosa
@@ -2171,4 +1407,91 @@ Une réalisation de Jacques Morand © 2026.
 Vidéo à usage personnel et non commercial.
 ```
 
+
+## 7. Exportation finale pour Smart TV (UHD et FHD)
+
+Ce chapitre explique comment exporter votre animation multimédia (*Titre*, *Contenu* et *Générique de fin*) depuis **DaVinci Resolve 21** en deux fichiers distincts destinés à deux types de Smart TV :
+- **UHD (3840 × 2160)** : `CroisièreNorvège2026_UHD`
+- **FHD (1920 × 1080)** : `CroisièreNorvège2026_FHD`
+
+> **Note de compatibilité :** Pour une lecture fiable sur clé USB ou lecteur multimédia de Smart TV, privilégiez le conteneur **MP4** avec **AAC (48 kHz)** côté audio, et adaptez le codec vidéo (**H.264** pour une compatibilité maximale, ou **H.265 / HEVC** si votre téléviseur UHD le gère nativement). Sur la version gratuite de DaVinci Resolve 21, l'exportation reste plafonnée en UHD (3840 × 2160) ; la version Studio est requise au-delà.
+
+---
+
+### Vue d'ensemble des paramètres cibles
+
+| Paramètre | Export UHD (`CroisièreNorvège2026_UHD`) | Export FHD (`CroisièreNorvège2026_FHD`) |
+| :--- | :--- | :--- |
+| **Format / Conteneur** | MP4 | MP4 |
+| **Codec vidéo** | H.265 (si supporté TV) ou H.264 | H.264 |
+| **Résolution** | 3840 × 2160 (Ultra HD) | 1920 × 1080 (Full HD) |
+| **Fréquence d'images** | Identique à la timeline (ex. 25 / 30 / 60 ips) | Identique à la timeline |
+| **Débit vidéo indicatif (SDR)** | ~35–45 Mb/s (24–30 ips) / ~53–68 Mb/s (50–60 ips) | ~8–16 Mb/s (24–30 ips) / ~12–24 Mb/s (50–60 ips) |
+| **Audio** | AAC, 48 kHz, stéréo (320 kb/s) | AAC, 48 kHz, stéréo (320 kb/s) |
+
+---
+
+### Opération 1 — Ouvrir la page Deliver et vérifier la timeline UHD
+
+- **Quelle est l'opération à effectuer ?** Basculer vers l'onglet **Deliver** (page d'exportation) et vérifier que la bonne séquence UHD est sélectionnée.
+- **Pourquoi ?** La page Deliver centralise le format, le codec, la résolution, l'audio et la file d'attente de rendu ; vérifier la timeline évite d'exporter un brouillon ou une version incomplète.
+- **Comment faire en détails :**
+  1. Cliquez sur l'icône **Deliver** (icône de fusée) dans la barre inférieure de DaVinci Resolve 21.
+  2. En haut au centre, ouvrez le sélecteur de timeline et confirmez que votre montage final (avec Titre, Contenu et Générique de fin) est actif.
+  3. Vérifiez visuellement le début (Titre) et la fin (Générique) sur la timeline de contrôle.
+- **Résultat final pour contrôle :** L'interface affiche les **Render Settings** à gauche, la timeline au centre et la **Render Queue** à droite, avec la durée totale attendue.
+- **Snapshot DaVinci Resolve conseillé ?** **Oui** — capture d'écran globale de la page Deliver annotant les 3 zones (Settings, Timeline, Queue).
+
+---
+
+### Opération 2 — Définir la plage de rendu (Entire Timeline vs In/Out)
+
+- **Quelle est l'opération à effectuer ?** Confirmer que l'export couvre l'intégralité de la timeline (ou une plage marquée `I` / `O` pour un test).
+- **Pourquoi ?** Un point d'entrée ou de sortie oublié coupe le générique de fin ou laisse du noir en tête.
+- **Comment faire en détails :**
+  1. Dans la zone **Render Settings**, repérez l'option de plage de rendu.
+  2. Sélectionnez **Entire Timeline** pour l'export final (ou **In/Out Range** uniquement si vous validez un extrait).
+- **Résultat final pour contrôle :** La barre de rendu couvre du premier cadre du titre jusqu'au dernier cadre du générique.
+- **Snapshot DaVinci Resolve conseillé ?** **Non** (optionnel ; un court encadré texte suffit).
+
+---
+
+### Opération 3 — Configurer et ajouter à la file l'export UHD (`CroisièreNorvège2026_UHD`)
+
+- **Quelle est l'opération à effectuer ?** Paramétrer l'export natif UHD puis l'ajouter à la **Render Queue** sans lancer le rendu immédiatement.
+- **Pourquoi ?** Conserver la résolution native 3840 × 2160 préserve la netteté des cartes, textes et transitions sur la Smart TV UHD.
+- **Comment faire en détails :**
+  1. Dans l'onglet **File**, saisissez le nom `CroisièreNorvège2026_UHD` et choisissez votre dossier de destination.
+  2. Dans l'onglet **Video** : choisissez **Single Clip**, **Format : MP4**, **Codec : H.265** (ou **H.264** si priorité absolue à la compatibilité TV), **Resolution : 3840 × 2160 Ultra HD**, fréquence identique à la timeline, et un débit adapté au SDR (ex. 35–45 Mb/s à 24–30 ips).
+  3. Dans l'onglet **Audio** : cochez **Export Audio**, choisissez **AAC**, **48 kHz**, stéréo (ex. 320 kb/s).
+  4. Cliquez sur **Add to Render Queue**.
+- **Résultat final pour contrôle :** Une première tâche `CroisièreNorvège2026_UHD` apparaît dans la **Render Queue** avec la mention 3840 × 2160.
+- **Snapshot DaVinci Resolve conseillé ?** **Oui** — capture des onglets File / Video / Audio réglés pour l'UHD.
+
+---
+
+### Opération 4 — Configurer et ajouter à la file l'export FHD (`CroisièreNorvège2026_FHD`)
+
+- **Quelle est l'opération à effectuer ?** Adapter uniquement le nom, la résolution et le débit pour créer la déclinaison Full HD, puis l'ajouter à la même file d'attente.
+- **Pourquoi ?** File d'attente unique : vous générez les deux versions pour Smart TV en un seul cycle de calcul, avec un fichier plus léger et fluide sur un téléviseur 1080p.
+- **Comment faire en détails :**
+  1. Dans **File**, remplacez le nom par `CroisièreNorvège2026_FHD` (vérifiez que le dossier cible est clair).
+  2. Dans **Video**, passez **Resolution** en **1920 × 1080 HD**, conservez la même fréquence d'images que la timeline, choisissez **H.264** (MP4) et ajustez le débit (ex. 8–16 Mb/s à 24–30 ips).
+  3. Vérifiez que **Audio** reste actif en **AAC / 48 kHz**.
+  4. Cliquez sur **Add to Render Queue**.
+- **Résultat final pour contrôle :** La **Render Queue** contient **2 tâches distinctes** (`CroisièreNorvège2026_UHD` et `CroisièreNorvège2026_FHD`) avec des chemins de sortie différents.
+- **Snapshot DaVinci Resolve conseillé ?** **Oui** — capture de la Render Queue montrant les deux jobs côte à côte.
+
+---
+
+### Opération 5 — Lancer le rendu et contrôler les deux fichiers sur Smart TV
+
+- **Quelle est l'opération à effectuer ?** Exécuter **Render All**, puis valider la lecture effective des deux fichiers générés.
+- **Pourquoi ?** Un rendu peut échouer, présenter un décalage audio ou ne pas être reconnu par le décodeur d'une Smart TV donnée.
+- **Comment faire en détails :**
+  1. Cliquez sur **Render All** dans la **Render Queue** et attendez la fin des deux encodages.
+  2. Ouvrez le dossier de sortie et vérifiez la taille des deux fichiers (`CroisièreNorvège2026_UHD.mp4` et `CroisièreNorvège2026_FHD.mp4`).
+  3. Lisez chacun sur un lecteur local (début, transition Titre → Contenu, fin du Générique, niveaux audio) puis testez-les sur les deux Smart TV.
+- **Résultat final pour contrôle :** Les deux tâches sont marquées terminées dans Resolve, les deux MP4 sont lisibles sans saccade ni coupure audio, et la typographie du titre/générique reste lisible sur les deux écrans.
+- **Snapshot DaVinci Resolve conseillé ?** **Non** (une capture d'écran de l'Explorateur de fichiers ou du dossier de sortie suffit).
 Nouveau paragraphe
