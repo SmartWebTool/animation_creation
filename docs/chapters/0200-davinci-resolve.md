@@ -1406,92 +1406,492 @@ GPX Studio
 Une réalisation de Jacques Morand © 2026.
 Vidéo à usage personnel et non commercial.
 ```
+## 6. Création des pistes audio pour la narration et le fond sonore
+Les pistes audio sont créées dans la page `Fairlight` de DaVinci Resolve 21. La piste audio de narration est créée à partir d'un fichier audio généré par un outil de synthèse vocale (*Text-to-Speech*) ClipChamp de Microsoft. La piste audio de fond sonore est créée à partir d'un fichier audio libre de droits.
+
+|Piste audio|Objectif|Outil de création|Contenu|
+|---|---|---|---|
+|A1|Narration|ClipChamp TTS|Narration du texte de l'animation|
+|A2|Fond sonore|Fichier audio libre de droits|Musique de fond|
+
+### 1. Création de la piste audio de narration
+La marche à suivre pour créer la piste audio de narration avec l'outil ClipChamp TTS est décrite dans le chapitre **ClipChamp TTS**.
+
+### 2. Création de la piste audio de fond sonore
+
+#### 2.1. Genres de musique adaptés aux animations
+
+Le choix de la musique dépend du sujet de l'animation, du rythme des images, de l'ambiance recherchée et de la présence éventuelle d'un texte parlé (voix TTS).
+
+Lorsque la musique accompagne une narration, privilégier une musique **instrumentale, discrète et peu chargée mélodiquement**. Elle doit créer une ambiance et renforcer l'émotion sans détourner l'attention du spectateur.
+
+Voici les principaux genres musicaux utilisables.
+
+- **Ambient cinématique et drone** : nappes sonores amples, piano ou cordes discrets, sans rythme marqué. Convient aux paysages, aux vues de mer, aux montagnes et aux séquences contemplatives.
+- **Musique néoclassique** : piano minimaliste, violoncelle et cordes douces. Convient aux séquences émotionnelles, aux souvenirs, aux mariages et aux moments importants.
+- **Folk acoustique et musique du monde** : guitare, mandoline ou instruments traditionnels. Évoque le voyage, les découvertes locales et les traditions culturelles.
+- **Musique celtique** : flûte, harpe, violon et instruments traditionnels. Convient aux paysages naturels, aux régions nordiques, à l'Irlande et à l'Écosse.
+- **Lofi et chillhop** : rythme doux, son moderne et décontracté. Adapté aux carnets de voyage, aux montages contemporains et aux séquences urbaines.
+- **Jazz lounge, bossa nova et swing léger** : atmosphère élégante et détendue. Convient aux paquebots, aux villes, aux restaurants et aux réceptions.
+- **Blues acoustique et country** : guitare, harmonica et rythmes modérés. Convient aux voyages sur la route, aux paysages américains et aux séquences évoquant la liberté.
+- **Musique méditative et relaxante** : nappes douces, piano lent, sons atmosphériques. Convient aux paysages naturels, aux couchers de soleil et aux séquences de détente.
+- **Musique électronique atmosphérique** : synthétiseurs, textures électroniques et rythmes légers. Adaptée aux animations modernes, urbaines, technologiques ou futuristes.
+- **Pop instrumentale, funk et disco** : rythme entraînant et ambiance positive. Convient aux anniversaires, aux fêtes et aux montages dynamiques.
+- **Orchestral cinématique et musique d'aventure** : cordes, cuivres et percussions. Donne de l'ampleur aux découvertes, aux explorations, aux arrivées et aux séquences finales.
+
+**Quelques recommandations :**
+
+- En présence d'un texte parlé, éviter les chansons avec paroles. Les voix chantées entrent en concurrence avec la narration.
+- Préférer les morceaux dont la mélodie reste relativement discrète et répétitive.
+- Éviter les musiques avec des percussions trop présentes ou des changements brutaux de rythme.
+- Adapter l'énergie musicale au rythme des images : une séquence contemplative appelle une musique calme, tandis qu'une séquence dynamique peut supporter une musique plus rythmée.
+- Ne pas hésiter à changer de musique entre les grandes parties de l'animation pour accompagner les changements d'ambiance.
+
+#### 2.2. Sources de musique et vérification des licences
+
+Les plateformes suivantes proposent des musiques gratuites ou accessibles avec une licence utilisable dans des projets vidéo.
+
+!!! warning Attention
+
+    « libre de droits » ne signifie pas nécessairement « libre de toute restriction ». Chaque morceau possède des conditions d'utilisation qu'il faut vérifier avant de l'intégrer à une animation.
 
 
-## 7. Exportation finale pour Smart TV (UHD et FHD)
 
-Ce chapitre explique comment exporter votre animation multimédia (*Titre*, *Contenu* et *Générique de fin*) depuis **DaVinci Resolve 21** en deux fichiers distincts destinés à deux types de Smart TV :
-- **UHD (3840 × 2160)** : `CroisièreNorvège2026_UHD`
-- **FHD (1920 × 1080)** : `CroisièreNorvège2026_FHD`
+**Plateformes recommandées**
 
-> **Note de compatibilité :** Pour une lecture fiable sur clé USB ou lecteur multimédia de Smart TV, privilégiez le conteneur **MP4** avec **AAC (48 kHz)** côté audio, et adaptez le codec vidéo (**H.264** pour une compatibilité maximale, ou **H.265 / HEVC** si votre téléviseur UHD le gère nativement). Sur la version gratuite de DaVinci Resolve 21, l'exportation reste plafonnée en UHD (3840 × 2160) ; la version Studio est requise au-delà.
+- [Bibliothèque audio YouTube](https://www.youtube.com/audiolibrary) — accessible depuis YouTube Studio. Catalogue de musiques et d'effets sonores. Les filtres permettent de rechercher par genre, ambiance, durée, tempo et présence de paroles. Certaines pistes nécessitent une attribution, d'autres non. Consulter [l'aide officielle de YouTube](https://support.google.com/youtube/answer/3376882?hl=fr).
+- [Pixabay Music](https://pixabay.com/music/) — catalogue de musiques téléchargeables gratuitement. L'attribution n'est généralement pas obligatoire. La licence Pixabay autorise notamment l'utilisation et la modification des contenus dans des créations, sous réserve de ses restrictions. Consulter la [licence Pixabay](https://pixabay.com/service/license-summary/).
+- [Mixkit Music](https://mixkit.co/free-stock-music/) — catalogue de musiques gratuites destinées notamment aux projets vidéo. Aucune attribution n'est normalement nécessaire pour les pistes sous licence gratuite. Certaines utilisations, notamment les jeux vidéo et la diffusion télévisée ou radiophonique, sont exclues. Consulter la [licence Mixkit](https://mixkit.co/license/).
+- [Scott Buckley](https://www.scottbuckley.com.au/library/) — bibliothèque spécialisée dans la musique cinématique, orchestrale et émotionnelle. Les morceaux sont généralement proposés sous licence Creative Commons CC BY 4.0. L'utilisation est gratuite, y compris commerciale, mais nécessite de créditer l'auteur. Consulter les [conditions d'utilisation](https://www.scottbuckley.com.au/library/using-this-music/).
+- [Incompetech](https://incompetech.com/music/) — bibliothèque de Kevin MacLeod proposant de nombreux genres : orchestral, aventure, jazz, ambiance, suspense, etc. Une partie des morceaux est disponible gratuitement sous licence Creative Commons avec attribution. Une licence payante existe également pour les utilisations sans attribution. Consulter les [conditions de licence](https://web.incompetech.com/music/royalty-free/licenses/).
+- [Free Music Archive](https://freemusicarchive.org/) — catalogue de musique indépendante avec filtres de recherche par genre, durée et licence. Les morceaux possèdent des licences différentes. Privilégier les licences autorisant explicitement l'intégration dans une vidéo. Éviter notamment les licences ND (NoDerivatives), qui interdisent l'intégration de la musique dans une œuvre vidéo dérivée, ainsi que les licences NC (NonCommercial) pour les projets commerciaux. Consulter le [guide des licences](https://freemusicarchive.org/License_Guide).
+
+**À retenir concernant les licences :**
+
+- CC BY : utilisation autorisée, y compris commerciale, avec attribution de l'auteur.
+- CC BY-SA : attribution obligatoire et partage sous les mêmes conditions de la création dérivée.
+- CC BY-NC : utilisation non commerciale uniquement.
+- CC BY-ND : pas d'adaptation ni d'intégration dans une œuvre vidéo dérivée.
+- Licence Pixabay ou Mixkit : respecter les conditions spécifiques de chaque plateforme.
+- Licence gratuite YouTube : vérifier les conditions propres à la piste et à son utilisation.
+
+Pour un débutant, les plateformes à privilégier sont **Pixabay Music, Mixkit et la Bibliothèque audio YouTube**. Elles permettent de trouver rapidement des morceaux sans devoir systématiquement rédiger une attribution.
+
+!!! tip Conseil
+
+    Conserver une copie de la fiche du morceau, de sa licence et de son éventuelle attribution dans le dossier du projet. Cela permettra de retrouver les informations nécessaires plusieurs mois après le téléchargement.
+
+
+#### 2.3. Comment rechercher et sélectionner une musique
+
+La majorité des catalogues proposent des moteurs de recherche dans lesquels on saisit des mots-clés. Il est préférable d'effectuer les recherches en anglais : les catalogues musicaux sont généralement mieux indexés avec des termes anglais.
+
+La démarche suivante permet de trouver rapidement une musique adaptée.
+
+**Étape 1 : déterminer l'ambiance recherchée**
+
+Identifier d'abord l'ambiance que l'on souhaite créer :
+
+- Calme et contemplative : `calm`, `peaceful`, `relaxing`.
+- Émotionnelle : `emotional`, `inspiring`, `romantic`.
+- Dynamique : `upbeat`, `energetic`, `motivational`.
+- Mystérieuse : `mysterious`, `suspense`, `dark`.
+- Élégante : `elegant`, `lounge`, `sophisticated`.
+- Aventureuse : `adventure`, `epic`, `exploration`.
+
+**Étape 2 : préciser le genre musical**
+
+Associer l'ambiance à un genre musical :
+
+- `ambient`, `cinematic`, `orchestral`
+- `acoustic folk`, `world music`, `celtic`
+- `lofi`, `chillhop`, `downtempo`
+- `jazz lounge`, `bossa nova`, `swing`
+- `neoclassical piano`, `romantic piano`
+- `electronic ambient`, `synthwave`
+- `country`, `acoustic blues`
+- `meditation`, `nature ambient`
+
+**Étape 3 : ajouter des précisions pour la narration**
+
+Pour obtenir des résultats mieux adaptés à une musique de fond sous un texte parlé, ajouter les termes suivants :
+
+- `instrumental` : musique sans paroles.
+- `background music` : musique de fond.
+- `soft` : musique douce.
+- `subtle` : musique discrète.
+- `minimal` : composition minimaliste.
+- `gentle` : ambiance douce.
+- `no vocals` : sans voix chantée.
+
+Exemples de recherches complètes :
+
+- `calm cinematic ambient instrumental`
+- `soft acoustic folk background music`
+- `gentle piano no vocals`
+- `peaceful nature ambient background`
+- `subtle orchestral instrumental`
+
+**Étape 4 : utiliser les filtres de recherche**
+
+Lorsque la plateforme le permet, utiliser les filtres suivants :
+
+| Filtre | Recommandation |
+| --- | --- |
+| Genre | Choisir le genre musical souhaité |
+| Mood / Ambiance | Calme, émotionnel, joyeux, épique, etc. |
+| Vocals | Instrumental ou No vocals |
+| Duration | Choisir une durée adaptée au montage |
+| Tempo / BPM | Lent ou modéré pour une narration calme |
+| License | Vérifier les conditions d'utilisation |
+
+**Étape 5 : écouter et comparer les résultats**
+
+Écouter les morceaux avant de les télécharger. Ne pas se fier uniquement au titre ou à la description.
+
+Vérifier particulièrement :
+
+- La musique correspond-elle à l'ambiance des images ?
+- La mélodie est-elle suffisamment discrète ?
+- Les percussions sont-elles trop présentes ?
+- Le morceau comporte-t-il des variations de volume importantes ?
+- Peut-on facilement l'utiliser pendant une narration ?
+
+Télécharger deux ou trois morceaux intéressants permet de les comparer directement dans DaVinci Resolve.
+
+#### 2.4. Durée des morceaux et adaptation au montage
+
+Les morceaux proposés par les bibliothèques musicales sont souvent relativement courts, généralement entre une et cinq minutes.
+
+Il n'est pas nécessaire de trouver une musique dont la durée correspond exactement à celle de l'animation.
+
+Plusieurs solutions sont possibles :
+
+- **Utiliser plusieurs morceaux** : choisir des musiques différentes pour accompagner les grandes parties de l'animation.
+- **Répéter un morceau** : placer une deuxième occurrence du même morceau à la suite de la première, en utilisant un fondu pour masquer le raccord.
+- **Prolonger une séquence musicale** : répéter une partie du morceau lorsque sa structure musicale permet une transition naturelle.
+- **Terminer progressivement** : utiliser un fondu de sortie pour terminer la musique sans coupure brutale.
+
+Dans tous les cas, vérifier que la licence autorise le montage et la modification de la piste musicale.
+
+#### 2.5. Synthèse : animation, musique et recherches
+
+| Genre d'animation | Genres musicaux recommandés | Sources de musique | Mots-clés à rechercher |
+| --- | --- | --- | --- |
+| Croisière et paysages maritimes | Ambient cinématique, drone doux, jazz lounge, bossa nova | [YouTube Audio Library](https://www.youtube.com/audiolibrary), [Pixabay](https://pixabay.com/music/), [Scott Buckley](https://www.scottbuckley.com.au/library/) | `ocean ambient instrumental`, `cinematic seascape`, `soft lounge jazz`, `bossa nova instrumental` |
+| Voyage et carnet de route | Folk acoustique, musique du monde, lofi, country | [Pixabay](https://pixabay.com/music/), [Mixkit](https://mixkit.co/free-stock-music/), [Incompetech](https://incompetech.com/music/) | `travel acoustic instrumental`, `world folk instrumental`, `lofi travel background`, `country road trip` |
+| Randonnée et nature | Folk acoustique léger, ambient, piano, musique celtique | [YouTube Audio Library](https://www.youtube.com/audiolibrary), [Pixabay](https://pixabay.com/music/), [Scott Buckley](https://www.scottbuckley.com.au/library/) | `hiking acoustic instrumental`, `nature ambient`, `mountain cinematic calm`, `celtic landscape` |
+| Découverte de villes et visites culturelles | Jazz lounge, musique du monde, bossa nova, folk local | [Pixabay](https://pixabay.com/music/), [Mixkit](https://mixkit.co/free-stock-music/), [Free Music Archive](https://freemusicarchive.org/) | `city travel background`, `world music instrumental`, `urban jazz lounge`, `cultural documentary` |
+| Anniversaire | Pop instrumentale, funk, disco, swing enjoué | [Mixkit](https://mixkit.co/free-stock-music/), [Pixabay](https://pixabay.com/music/), [YouTube Audio Library](https://www.youtube.com/audiolibrary) | `birthday upbeat instrumental`, `happy funk`, `celebration swing`, `disco instrumental` |
+| Mariage et souvenirs | Piano néoclassique, guitare acoustique, cordes romantiques | [Scott Buckley](https://www.scottbuckley.com.au/library/), [Pixabay](https://pixabay.com/music/), [Incompetech](https://incompetech.com/music/) | `wedding romantic piano`, `acoustic love instrumental`, `gentle strings`, `emotional piano` |
+| Célébration et final | Orchestral cinématique, pop-rock, musique festive | [Scott Buckley](https://www.scottbuckley.com.au/library/), [YouTube Audio Library](https://www.youtube.com/audiolibrary), [Mixkit](https://mixkit.co/free-stock-music/) | `uplifting cinematic`, `triumphant orchestral`, `celebration instrumental`, `inspiring finale` |
+| Aventure et exploration | Orchestral d'aventure, cinématique, percussions légères | [Scott Buckley](https://www.scottbuckley.com.au/library/), [Incompetech](https://incompetech.com/music/), [Pixabay](https://pixabay.com/music/) | `adventure cinematic instrumental`, `epic exploration`, `journey orchestral` |
+| Animation technologique et futuriste | Ambient électronique, synthwave, musique électronique atmosphérique | [Mixkit](https://mixkit.co/free-stock-music/), [Pixabay](https://pixabay.com/music/), [Free Music Archive](https://freemusicarchive.org/) | `futuristic ambient`, `technology background`, `electronic cinematic`, `minimal synth` |
+
+#### 2.6. Équilibrage du fond sonore avec la narration TTS
+
+La musique de fond doit accompagner la narration et l'animation sans prendre le dessus.
+
+C'est un point essentiel : une musique trop forte fatigue le spectateur et rend le texte parlé plus difficile à comprendre.
+
+**Principes de réglage :**
+
+1. La voix TTS constitue l'élément sonore principal. Elle doit rester parfaitement intelligible.
+2. La musique doit être suffisamment faible pour être perçue comme une ambiance sonore et non comme le sujet principal.
+3. Lorsque la narration commence, la musique doit être abaissée si nécessaire.
+4. Pendant les séquences sans narration, le volume musical peut être légèrement augmenté.
+5. Les changements de musique doivent être accompagnés de fondus d'entrée et de sortie pour éviter les transitions brutales.
+
+**Réglage initial conseillé :**
+
+Pour commencer le mixage dans DaVinci Resolve, on peut utiliser les niveaux suivants comme points de départ, à ajuster à l'écoute :
+
+- Voix TTS : viser des crêtes généralement comprises entre -6 et -3 dBFS.
+- Musique de fond : commencer environ 18 à 25 dB en dessous du niveau de la voix.
+- Pendant les passages sans narration : augmenter éventuellement la musique de quelques décibels, sans provoquer de rupture de volume.
+
+Ces valeurs sont indicatives. Le résultat dépend du morceau, de son intensité et du niveau d'enregistrement de la voix.
+
+**Utilisation des fondus :**
+
+- Fondu d'entrée (Fade In) : la musique apparaît progressivement au début de l'animation.
+- Fondu de sortie (Fade Out) : la musique disparaît progressivement à la fin d'une séquence.
+- Baisse du volume pendant la narration : utiliser des images clés (Keyframes) pour réduire progressivement le niveau musical lorsque la voix commence, puis le rétablir lorsque la narration se termine.
+
+Dans DaVinci Resolve, ces réglages peuvent être effectués directement sur la piste audio de la timeline ou dans la page Fairlight.
+
+**Contrôle final :**
+
+Écouter l'animation avec un casque ou des haut-parleurs, à un volume d'écoute normal.
+
+Vérifier les points suivants :
+
+- La narration reste-t-elle parfaitement compréhensible ?
+- La musique accompagne-t-elle les images sans attirer excessivement l'attention ?
+- Les transitions entre les morceaux sont-elles naturelles ?
+- Les changements de volume sont-ils progressifs ?
+- Le son reste-t-il agréable pendant toute la durée de l'animation ?
+
+Le bon équilibre est obtenu lorsque le spectateur perçoit la musique, ressent l'ambiance qu'elle crée, mais peut suivre la narration sans effort.
 
 ---
+---
+---
+## 7. Exportation finale pour Smart TV (UHD et FHD)
+
+Ce chapitre explique comment exporter une animation multimédia (*Titre*, *Contenu* et *Générique de fin*) depuis **DaVinci Resolve 21** en deux fichiers distincts destinés à deux types de Smart TV :
+- **UHD (3840 × 2160) / 35'000-45'000 kb/s** : `CroisièreNorvège2026_UHD`
+- **FHD (1920 × 1080) / 8'000-16'000 kb/s** : `CroisièreNorvège2026_FHD`
+
+> **Note de compatibilité :** Pour une lecture fiable sur clé USB ou lecteur multimédia de Smart TV, privilégier le conteneur **MP4** avec **AAC (48 kHz)** côté audio, et adapter le codec vidéo (**H.264** pour une compatibilité maximale, ou **H.265 / HEVC** si le téléviseur UHD le gère nativement). Sur la version gratuite de DaVinci Resolve 21, l'exportation reste plafonnée en UHD (3840 × 2160) ; la version Studio est requise au-delà.
 
 ### Vue d'ensemble des paramètres cibles
 
-| Paramètre | Export UHD (`CroisièreNorvège2026_UHD`) | Export FHD (`CroisièreNorvège2026_FHD`) |
-| :--- | :--- | :--- |
-| **Format / Conteneur** | MP4 | MP4 |
-| **Codec vidéo** | H.265 (si supporté TV) ou H.264 | H.264 |
-| **Résolution** | 3840 × 2160 (Ultra HD) | 1920 × 1080 (Full HD) |
-| **Fréquence d'images** | Identique à la timeline (ex. 25 / 30 / 60 ips) | Identique à la timeline |
-| **Débit vidéo indicatif (SDR)** | ~35–45 Mb/s (24–30 ips) / ~53–68 Mb/s (50–60 ips) | ~8–16 Mb/s (24–30 ips) / ~12–24 Mb/s (50–60 ips) |
-| **Audio** | AAC, 48 kHz, stéréo (320 kb/s) | AAC, 48 kHz, stéréo (320 kb/s) |
+Les valeurs ci-dessous visent une image et un son de bonne qualité, tout en restant adaptés à la lecture sur une Smart TV. Les noms de certains contrôles peuvent varier légèrement selon la version de DaVinci Resolve et l'encodeur choisi.
 
----
+<table style="width: 100%; table-layout: fixed;">
+  <colgroup>
+    <col style="width: 10%;">
+    <col style="width: 10%;">
+    <col style="width: 10%;">
+    <col style="width: 70%;">
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Paramètre</th>
+      <th>Export UHD</th>
+      <th>Export FHD</th>
+      <th>À quoi sert ce paramètre / conseil</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Export Video</strong></td>
+      <td>Activé</td>
+      <td>Activé</td>
+      <td>Inclut l'image dans le fichier. Laissez cette case cochée pour créer la vidéo.</td>
+    </tr>
+    <tr>
+      <td><strong>Format / conteneur</strong></td>
+      <td>MP4</td>
+      <td>MP4</td>
+      <td>Le conteneur rassemble la vidéo et le son dans un même fichier. MP4 est largement accepté par les téléviseurs et lecteurs multimédias.</td>
+    </tr>
+    <tr>
+      <td><strong>Codec vidéo</strong></td>
+      <td>H.265 / HEVC si la TV UHD le prend en charge ; sinon H.264</td>
+      <td>H.264</td>
+      <td>Le codec compresse l'image. H.264 est le choix le plus compatible ; H.265 produit souvent un fichier plus léger à qualité comparable, mais doit être pris en charge par le téléviseur.</td>
+    </tr>
+    <tr>
+      <td><strong>Encoder</strong></td>
+      <td><code>Native</code></td>
+      <td><code>Native</code></td>
+      <td>Choisit le moteur d'encodage. <code>Native</code> est un choix simple et fiable ; un encodeur matériel peut aller plus vite, mais sa disponibilité et ses résultats dépendent de l'ordinateur.</td>
+    </tr>
+    <tr>
+      <td><strong>Résolution</strong></td>
+      <td>3840 × 2160 (Ultra HD)</td>
+      <td>1920 × 1080 (Full HD)</td>
+      <td>Définit le nombre de pixels de l'image. Choisissez la définition visée sans dépasser celle de la timeline pour éviter un agrandissement artificiel.</td>
+    </tr>
+    <tr>
+      <td><strong>Fréquence d'images (Frame Rate)</strong></td>
+      <td>Même valeur que la timeline (ex. 24, 25 ou 30 ips)</td>
+      <td>Même valeur que la timeline</td>
+      <td>Indique le nombre d'images affichées par seconde. La conserver évite une conversion qui peut rendre les mouvements irréguliers. La capture de l'opération UHD montre 24 ips.</td>
+    </tr>
+    <tr>
+      <td><strong>Encoding Profile</strong></td>
+      <td><code>High</code> pour H.264 ; profil par défaut / <code>Main</code> pour H.265 si proposé</td>
+      <td><code>High</code> pour H.264</td>
+      <td>Le profil détermine des outils de compression et de décodage. <code>High</code> convient à une vidéo H.264 de bonne qualité ; pour H.265, choisissez le profil proposé par l'encodeur et compatible avec la TV.</td>
+    </tr>
+    <tr>
+      <td><strong>Keyframes</strong></td>
+      <td><code>Automatic</code></td>
+      <td><code>Automatic</code></td>
+      <td>Les images clés permettent au lecteur de reprendre l'image complète à intervalles réguliers. Le réglage automatique convient à un export standard.</td>
+    </tr>
+    <tr>
+      <td><strong>Frame Reordering</strong></td>
+      <td>Laisser désactivé, comme dans la capture, sauf besoin de compatibilité vérifié</td>
+      <td>Laisser désactivé, comme dans la capture, sauf besoin de compatibilité vérifié</td>
+      <td>Autorise la réorganisation de certaines images pour améliorer la compression. Ce réglage n'est pas nécessaire pour obtenir une bonne qualité ; testez la lecture avant de le modifier.</td>
+    </tr>
+    <tr>
+      <td><strong>Preset</strong></td>
+      <td><code>Balanced</code> (ou <code>Quality</code> si disponible et si le temps de rendu le permet)</td>
+      <td><code>Balanced</code> (ou <code>Quality</code> si disponible)</td>
+      <td>Équilibre la vitesse de rendu et l'efficacité de compression. Un réglage plus orienté qualité peut prendre plus de temps ; il ne remplace pas un débit adapté.</td>
+    </tr>
+    <tr>
+      <td><strong>Rate Control</strong></td>
+      <td><code>Variable Bitrate</code> (VBR)</td>
+      <td><code>Variable Bitrate</code> (VBR)</td>
+      <td>Le débit variable attribue davantage de données aux scènes complexes et moins aux scènes simples, ce qui aide à garder une bonne qualité sans gonfler inutilement le fichier.</td>
+    </tr>
+    <tr>
+      <td><strong>Bit Rate (kb/s)</strong></td>
+      <td><strong>35 000–45 000</strong> à 24–30 ips ; <strong>53 000–68 000</strong> à 50–60 ips. La capture utilise <strong>35 000 kb/s</strong> à 24 ips.</td>
+      <td><strong>8 000–16 000</strong> à 24–30 ips ; <strong>12 000–24 000</strong> à 50–60 ips.</td>
+      <td>Le débit vidéo influe sur les détails et la taille du fichier. Prenez une valeur dans la plage correspondant à la cadence ; une valeur plus élevée augmente surtout la taille et n'ajoute pas de détail absent de la source.</td>
+    </tr>
+    <tr>
+      <td><strong>Export Audio</strong></td>
+      <td>Activé</td>
+      <td>Activé</td>
+      <td>Inclut le son dans le fichier. Vérifiez que cette case est cochée, sinon le MP4 sera muet.</td>
+    </tr>
+    <tr>
+      <td><strong>Codec audio / débit</strong></td>
+      <td>AAC, <strong>320 kb/s</strong></td>
+      <td>AAC, <strong>320 kb/s</strong></td>
+      <td>AAC est courant dans les fichiers MP4. 320 kb/s en stéréo est une valeur élevée adaptée à une bonne qualité audio.</td>
+    </tr>
+    <tr>
+      <td><strong>Sample Rate</strong></td>
+      <td><strong>48 kHz</strong></td>
+      <td><strong>48 kHz</strong></td>
+      <td>Nombre d'échantillons audio par seconde. 48 kHz est la valeur standard de la vidéo ; gardez-la identique au mixage du projet.</td>
+    </tr>
+    <tr>
+      <td><strong>Output Track 1</strong></td>
+      <td><code>Bus 1 (Stereo)</code> et case activée</td>
+      <td><code>Bus 1 (Stereo)</code> et case activée</td>
+      <td>Sélectionne le mixage à exporter. <code>Stereo</code> conserve deux canaux gauche/droite ; activez la piste pour inclure le mixage principal.</td>
+    </tr>
+    <tr>
+      <td><strong>Audio Normalization</strong></td>
+      <td>Activée selon l'opération : <code>Normalize to standard</code>, <code>Sample Peak Program</code>, cible <strong>−9 dBFS</strong></td>
+      <td>Garder les mêmes réglages que pour l'UHD</td>
+      <td>La normalisation ajuste le niveau global, elle n'améliore pas le mixage. La cible −9 dBFS laisse une marge sous le niveau maximal ; contrôlez le son après export et évitez de normaliser une seconde fois un mixage déjà finalisé.</td>
+    </tr>
+    <tr>
+      <td><strong>Type de fichier / nom / dossier</strong></td>
+      <td><code>Single Clip</code> ; CroisièreNorvège2026_UHD ; dossier de destination choisi</td>
+      <td><code>Single Clip</code> ; CroisièreNorvège2026_FHD ; dossier de destination choisi</td>
+      <td><code>Single Clip</code> crée un seul fichier pour toute la timeline. Utilisez des noms et chemins différents pour ne pas écraser l'autre version ; Resolve ajoute l'extension <code>.mp4</code>.</td>
+    </tr>
+    <tr>
+      <td><strong>Plage de rendu</strong></td>
+      <td><code>Entire Timeline</code> pour le fichier final</td>
+      <td><code>Entire Timeline</code> pour le fichier final</td>
+      <td>Exporte toute la timeline, du début du titre à la fin du générique. <code>In/Out Range</code> sert seulement à tester une partie du montage.</td>
+    </tr>
+  </tbody>
+</table>
 
-### Opération 1 — Ouvrir la page Deliver et vérifier la timeline UHD
+> **À retenir :** gardez la fréquence d'images de la timeline et commencez par le débit indiqué pour votre définition et votre cadence. Les réglages de codec, de profil et de débit doivent aussi être pris en charge par la Smart TV ; en cas de doute, exportez en H.264 puis testez le fichier sur le téléviseur.
 
-- **Quelle est l'opération à effectuer ?** Basculer vers l'onglet **Deliver** (page d'exportation) et vérifier que la bonne séquence UHD est sélectionnée.
-- **Pourquoi ?** La page Deliver centralise le format, le codec, la résolution, l'audio et la file d'attente de rendu ; vérifier la timeline évite d'exporter un brouillon ou une version incomplète.
-- **Comment faire en détails :**
-  1. Cliquez sur l'icône **Deliver** (icône de fusée) dans la barre inférieure de DaVinci Resolve 21.
-  2. En haut au centre, ouvrez le sélecteur de timeline et confirmez que votre montage final (avec Titre, Contenu et Générique de fin) est actif.
-  3. Vérifiez visuellement le début (Titre) et la fin (Générique) sur la timeline de contrôle.
-- **Résultat final pour contrôle :** L'interface affiche les **Render Settings** à gauche, la timeline au centre et la **Render Queue** à droite, avec la durée totale attendue.
-- **Snapshot DaVinci Resolve conseillé ?** **Oui** — capture d'écran globale de la page Deliver annotant les 3 zones (Settings, Timeline, Queue).
+### Opération 1 — Ouvrir la page Deliver
 
----
+La page Deliver centralise le format, le codec, la résolution, l'audio et la file d'attente de rendu. Elle permet aussi de vérifier la timeline pour éviter d'exporter un brouillon ou une version incomplète.
+
+**Marche à suivre :**
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_Overview.png" alt="DeliverPage_Overview" style="display: block; width: 100%; height: auto;"><br><span>DeliverPage_Overview</span></span>
+
+1. Cliquez sur l'icône **Deliver** (icône de fusée) dans la barre inférieure de DaVinci Resolve 21.
+2. L'interface affiche les **Render Settings** à gauche
+3. La timeline est visible au centre, avec la durée totale de l'animation.
+4. La **Render Queue** est à droite avec la durée totale attendue.
+
 
 ### Opération 2 — Définir la plage de rendu (Entire Timeline vs In/Out)
 
-- **Quelle est l'opération à effectuer ?** Confirmer que l'export couvre l'intégralité de la timeline (ou une plage marquée `I` / `O` pour un test).
-- **Pourquoi ?** Un point d'entrée ou de sortie oublié coupe le générique de fin ou laisse du noir en tête.
-- **Comment faire en détails :**
+Confirmer que l'export couvre l'intégralité de la timeline (ou une plage marquée `I` / `O` pour un test).
+
+**Marche à suivre :**
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderSettings.png" alt="DeliverPage_RenderSettings" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_RenderSettings</span></span>
+
   1. Dans la zone **Render Settings**, repérez l'option de plage de rendu.
   2. Sélectionnez **Entire Timeline** pour l'export final (ou **In/Out Range** uniquement si vous validez un extrait).
-- **Résultat final pour contrôle :** La barre de rendu couvre du premier cadre du titre jusqu'au dernier cadre du générique.
-- **Snapshot DaVinci Resolve conseillé ?** **Non** (optionnel ; un court encadré texte suffit).
 
----
 
 ### Opération 3 — Configurer et ajouter à la file l'export UHD (`CroisièreNorvège2026_UHD`)
 
-- **Quelle est l'opération à effectuer ?** Paramétrer l'export natif UHD puis l'ajouter à la **Render Queue** sans lancer le rendu immédiatement.
-- **Pourquoi ?** Conserver la résolution native 3840 × 2160 préserve la netteté des cartes, textes et transitions sur la Smart TV UHD.
-- **Comment faire en détails :**
-  1. Dans l'onglet **File**, saisissez le nom `CroisièreNorvège2026_UHD` et choisissez votre dossier de destination.
-  2. Dans l'onglet **Video** : choisissez **Single Clip**, **Format : MP4**, **Codec : H.265** (ou **H.264** si priorité absolue à la compatibilité TV), **Resolution : 3840 × 2160 Ultra HD**, fréquence identique à la timeline, et un débit adapté au SDR (ex. 35–45 Mb/s à 24–30 ips).
-  3. Dans l'onglet **Audio** : cochez **Export Audio**, choisissez **AAC**, **48 kHz**, stéréo (ex. 320 kb/s).
-  4. Cliquez sur **Add to Render Queue**.
-- **Résultat final pour contrôle :** Une première tâche `CroisièreNorvège2026_UHD` apparaît dans la **Render Queue** avec la mention 3840 × 2160.
-- **Snapshot DaVinci Resolve conseillé ?** **Oui** — capture des onglets File / Video / Audio réglés pour l'UHD.
+Paramétrer l'export natif UHD puis l'ajouter à la **Render Queue** sans lancer le rendu immédiatement.
 
----
+L'export natif UHD permet de conserver la résolution native 3840 × 2160 préserve la netteté des cartes, textes et transitions sur la Smart TV UHD.
+
+**Marche à suivre :**
+ 
+1. Dans l'onglet `File Name` :
+- saisir (1a) le nom `CroisièreNorvège2026_UHD`
+- choisir / Browse (1b) le dossier de destination
+- choisir (1c) `Single Clip`
+  
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_Filename.png" alt="DeliverPage_Filename" style="display: block; width: 100%; height: auto;"><br><span>DeliverPage_Filename</span></span>
+
+
+
+2. Dans l'onglet **Video** :
+
+|
+|c)|Resolution|3840 × 2160|Résolution vidéo|
+|d)|Frame Rate|Timeline Frame Rate|Fréquence d'images|
+|e)|Encoding Profile|High|Profil d'encodage|
+|f)|Keyframes|Automatic|Images clés|
+|g)|Preset|Quality|Préréglage|
+|h)|Rate Control|Variable Bitrate (VBR)|Contrôle du débit|
+|i)|Bitrate|35–45 Mb/s à 24–30 ips|Débit vidéo|
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_VideoSettings.png" alt="DeliverPage_VideoSettings" style="display: block; width: 100%; height: auto;"><br><span>DeliverPage_VideoSettings</span></span>
+
+
+3. Dans l'onglet **Audio** :
+ 
+|Ref.|Contrôle|Valeur|Explication|
+|---|---|---|---|
+|a)|Codec|AAC|Format d'export audio|
+|b)|Track Data Rate|320 kb/s|Débit audio|
+|c)|Sampling Rate|48 kHz|Fréquence d'échantillonnage|
+|d)|Output Track 1|Bus 1 (Stereo)|Canalisation audio|
+|e)|Audio Normalization|Normalize Audio Coché / Normalize to Standard|Activer l'export audio|
+|f)|Standard|Sample Peak Program|Niveau de normalisation audio|
+|g)|Target Level|-9 dBFS|Niveau de normalisation audio|
+|h)|Output Track 1|Bus 1 (Stereo)|Canalisation audio|
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderSettings_Audio.png" alt="DeliverPage_RenderSettings_Audio" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_RenderSettings_Audio</span></span>
+
+4. Add to Render Queue
+ 
+- Cliquez sur **Add to Render Queue**.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderSettings_AddToRenderQueue.png" alt="DeliverPage_RenderSettings_AddToRenderQueue" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_RenderSettings_AddToRenderQueue</span></span>
+
+
+**Résultat final pour contrôle :**
+Une première tâche `CroisièreNorvège2026_UHD` apparaît dans la **Render Queue** avec la mention 3840 × 2160.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderSettings_JobQueue.png" alt="DeliverPage_RenderSettings_JobQueue" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_RenderSettings_JobQueue</span></span>
 
 ### Opération 4 — Configurer et ajouter à la file l'export FHD (`CroisièreNorvège2026_FHD`)
 
-- **Quelle est l'opération à effectuer ?** Adapter uniquement le nom, la résolution et le débit pour créer la déclinaison Full HD, puis l'ajouter à la même file d'attente.
-- **Pourquoi ?** File d'attente unique : vous générez les deux versions pour Smart TV en un seul cycle de calcul, avec un fichier plus léger et fluide sur un téléviseur 1080p.
-- **Comment faire en détails :**
-  1. Dans **File**, remplacez le nom par `CroisièreNorvège2026_FHD` (vérifiez que le dossier cible est clair).
-  2. Dans **Video**, passez **Resolution** en **1920 × 1080 HD**, conservez la même fréquence d'images que la timeline, choisissez **H.264** (MP4) et ajustez le débit (ex. 8–16 Mb/s à 24–30 ips).
-  3. Vérifiez que **Audio** reste actif en **AAC / 48 kHz**.
-  4. Cliquez sur **Add to Render Queue**.
-- **Résultat final pour contrôle :** La **Render Queue** contient **2 tâches distinctes** (`CroisièreNorvège2026_UHD` et `CroisièreNorvège2026_FHD`) avec des chemins de sortie différents.
-- **Snapshot DaVinci Resolve conseillé ?** **Oui** — capture de la Render Queue montrant les deux jobs côte à côte.
+Adapter uniquement le nom, la résolution et le débit pour créer la déclinaison Full HD, puis l'ajouter à la même file d'attente.
 
----
+On peut générer les deux versions pour Smart TV en un seul cycle de calcul, avec un fichier plus léger et fluide sur un téléviseur FHD de 1080p.
+
+**Marche à suivre :**
+1. Dans **File**, remplacer le nom par `CroisièreNorvège2026_FHD` (vérifiez que le dossier cible est clair).
+2. Dans **Video**, passer **Resolution** en **1920 × 1080 HD**, conserver la même fréquence d'images que la timeline, choisir **H.264** (MP4) et ajuster le débit (ex. 8–16 Mb/s à 24–30 ips).
+3. Vérifier que **Audio** reste actif en **AAC / 48 kHz**.
+4. Cliquer sur **Add to Render Queue**.
+  
+**Résultat final pour contrôle :**
+La **Render Queue** contient **2 tâches distinctes** (`CroisièreNorvège2026_UHD` et `CroisièreNorvège2026_FHD`) avec des chemins de sortie différents.
+
 
 ### Opération 5 — Lancer le rendu et contrôler les deux fichiers sur Smart TV
 
-- **Quelle est l'opération à effectuer ?** Exécuter **Render All**, puis valider la lecture effective des deux fichiers générés.
-- **Pourquoi ?** Un rendu peut échouer, présenter un décalage audio ou ne pas être reconnu par le décodeur d'une Smart TV donnée.
-- **Comment faire en détails :**
-  1. Cliquez sur **Render All** dans la **Render Queue** et attendez la fin des deux encodages.
-  2. Ouvrez le dossier de sortie et vérifiez la taille des deux fichiers (`CroisièreNorvège2026_UHD.mp4` et `CroisièreNorvège2026_FHD.mp4`).
-  3. Lisez chacun sur un lecteur local (début, transition Titre → Contenu, fin du Générique, niveaux audio) puis testez-les sur les deux Smart TV.
-- **Résultat final pour contrôle :** Les deux tâches sont marquées terminées dans Resolve, les deux MP4 sont lisibles sans saccade ni coupure audio, et la typographie du titre/générique reste lisible sur les deux écrans.
-- **Snapshot DaVinci Resolve conseillé ?** **Non** (une capture d'écran de l'Explorateur de fichiers ou du dossier de sortie suffit).
-Nouveau paragraphe
+Exécuter **Render All**, puis valider la lecture effective des deux fichiers générés.
+
+Un rendu peut échouer, présenter un décalage audio ou ne pas être reconnu par le décodeur d'une Smart TV donnée.
+
+- **Marche à suivre :**
+1. Cliquez sur **Render All** dans la **Render Queue** et attendez la fin des deux encodages.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderAllpng.png" alt="DeliverPage_RenderAllpng" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_RenderAllpng</span></span>
+
+2. Ouvrez le dossier de sortie et vérifiez la taille des deux fichiers (`CroisièreNorvège2026_UHD.mp4` et `CroisièreNorvège2026_FHD.mp4`).
+3. Lisez chacun sur un lecteur local (début, transition Titre → Contenu, fin du Générique, niveaux audio) puis testez-les sur les deux Smart TV.
