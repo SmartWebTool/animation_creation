@@ -1417,6 +1417,125 @@ Les pistes audio sont créées dans la page `Fairlight` de DaVinci Resolve 21. L
 ### 1. Création de la piste audio de narration
 La marche à suivre pour créer la piste audio de narration avec l'outil ClipChamp TTS est décrite dans le chapitre **ClipChamp TTS**.
 
+Les voix de synthèse naturelles disponibles dans ClipChamp TTS proviennent de la **Librairie Azure** de Microsoft. La voix masculine et très radiophonique de **Jorge** a été sélectionnée pour la narration de l'animation.
+
+Les fichiers audio générés par ClipChamp TTS sont au format `M4A` et peuvent ainsi directement être importés dans la page Fairlight de DaVinci Resolve 21.
+
+!!! info Fichiers audio .M4A
+
+     Les fichiers audio M4A exportés par Microsoft Clipchamp sont des fichiers audio au format **MPEG-4**. Ils sont particulièrement adaptés aux voix de synthèse vocale (Text-to-Speech), aux commentaires narratifs et aux bandes-son destinées au montage vidéo.
+
+
+La piste audio de narration est ensuite synchronisée avec la piste vidéo de l'animation.
+
+Pour transformer la voix de Jorge et lui donner ce côté chaleureux, présent et enthousiaste indispensable pour le récit d'une animation, il faut passer par la page **Fairlight** (l'onglet avec la note de musique en bas).
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Button.png" alt="FairlightPage_Button" style="display: block; width: 25%; height: auto;"><br><span>FairlightPage_Button</span></span>
+
+#### 1.1 Préparer la page Fairlight
+
+Préparer la page Fairlight pour le traitement de la piste audio de narration et du fond sonore:
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_MixerTool.png" alt="FairlightPage_MixerTool" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_MixerTool</span></span>
+
+- a) Cliquer sur le bouton `Fairlight` pour afficher la page Fairlight
+- b) Cliquer sur le bouton `Mixer` pour afficher le mélangeur audio (Mixer).
+- c) Cliquer sur le bouton `A1` pour sélectionner la piste audio de narration (A1)
+- d) Le Mixer contient par défaut l'effet `Dynamics` avec un compresseur intégré.
+- e) Le Mixer contient par défaut `Equalizer (EQ)` pour égaliser la piste audio de narration (A1)
+- f) Le Mixer contient par défaut le champ `Effects` pour sélectionner et ajouter des effets audio à la piste audio de narration (A1), par exemple un De-Esser pour réduire les consonnes sifflantes (s, t, x) de la voix de synthèse. Pour ajouter un effet audio, cliquer sur le bouton `+` pour ouvrir le menu des effets, puis sélectionner l'effet désiré.
+
+!!! warning Désactiver les autres outils de Fairlight
+
+     Pour éviter que les autres outils de Fairlight (Meters, Metadata, Inspector) ne cachent partiellementl'affichage du Mixer, il est conseillé de les désactiver en cliquant sur le bouton correspondant dans la barre d'outils de Fairlight.
+
+
+
+
+#### 1.2 Chaîne de traitement
+Voici la chaîne de traitement pas à pas à appliquer directement sur toute la piste audio des commentaires (dans l'inspecteur du mélangeur/mixer de la piste, et non sur un clip individuel, pour garder une cohérence parfaite).
+
+##### Étape 1 : Le De-Esser (Nettoyage subtil)
+Avant d'augmenter le dynamisme de la voix, il faut s'assurer que les consonnes sifflantes (s, t, x) ne deviennent pas agressives, un défaut fréquent des voix de synthèse.
+
+**Marche à suivre :**
+Aller dans le Mixer (Mélangeur) à droite. Sur la piste A1, dans le contrôle `Effects` (1), cliquer sur la `flèche vers le bas` (2) pour ouvrir le menu des effets, puis cliquer sur `Restauration` (3), puis finalementcliquer sur le bouton `De-Esser` (4).
+
+<span style="display: block; margin: 1em 0; width: 50%;"><img src="../assets/images/FairlightPage_De-esser.png" alt="FairlightPage_De-esser" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_De-esser</span></span>
+
+**Réglages :**
+Laissez le préréglage par défaut ou ajustez la fréquence autour de 5000 - 6000 Hz. Réduisez le seuil (Threshold) très légèrement pour que l'effet n'agisse que lorsque Jorge prononce un "S" un peu trop aigu.
+
+|Paramètre|	Réglage proposé|Explications|
+|---------|-----------------|------------|
+|Frequency|	6 000 Hz|Définit la fréquence centrale ciblée par le De-Esser. La plage de 5 000 à 6 000 Hz constitue un bon point de départ pour atténuer les consonnes sifflantes (« s », « z »). Ajuster si nécessaire en écoutant les sifflantes isolées.|
+|Range|	Narrow Band|Limite l'action du traitement à une bande de fréquences étroite autour de la fréquence sélectionnée. Permet de préserver davantage le timbre naturel de la voix.|
+|Amount|	25 %|Définit l'intensité de la réduction des sifflantes. Une valeur modérée permet d'atténuer les sons trop agressifs sans rendre les consonnes artificiellement ternes.|
+|Reaction Time|	Medium|Définit la rapidité de réaction du De-Esser. Le mode Medium constitue un compromis entre rapidité de détection et naturel du traitement.|
+|Listen to Ess Only|	Désactivé en utilisation normale|Permet d'écouter uniquement les composantes détectées comme sifflantes. À activer temporairement pendant le réglage pour vérifier que le traitement cible bien les sons indésirables. À désactiver ensuite pour retrouver l'écoute normale de la voix.|
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_De-esser-Jorge.png" alt="FairlightPage_De-esser-Jorge" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_De-esser-Jorge</span></span>
+
+##### Étape 2 : Equalizer (EQ)
+Corriger les fréquences indésirables et améliorer la clarté de la voix pour donner de la présence et de la chaleur.
+
+**Marche à suivre :**
+Double-cliquer sur le bouton `EQ` pour ouvrir l'égaliseur graphique. Ajuster les bandes de fréquences selon les besoins pour obtenir une voix plus naturelle et agréable à écouter.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Equalizer.png" alt="FairlightPage_Equalizer" style="display: block; width: 50%; height: auto;"><br><span>FairlightPage_Equalizer</span></span>
+
+
+
+**Réglages :**
+Privilégier une égalisation douce, sans accentuation excessive des aigus.
+
+|Bande|Fréquence|Gain|Objectif|
+|---|---|---|---|
+|Low Cut|75 Hz|—|Supprimer les très basses fréquences inutiles|
+|Low|160 Hz|+1,5 dB|Donner de la rondeur|
+|Low-Mid|300 Hz|-1 dB|Limiter une éventuelle coloration sourde|
+|High-Mid|3 kHz|+0,5 dB|Améliorer légèrement la présence|
+|High|10 kHz|0 dB|Préserver les aigus naturels|
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_EQ-Jorge.png" alt="FairlightPage_EQ-Jorge" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_EQ-Jorge</span></span>
+
+
+##### Étape 3 : Compressor
+Stabiliser la voix. L'objectif est d'obtenir environ 1 à 3 dB de réduction de gain sur les passages les plus forts.
+
+**Marche à suivre :**
+
+1. Double-cliquer sur le bouton `Dynamics` pour ouvrir le compresseur intégré.
+ 
+    <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Dynamics-Compressor.png" alt="FairlightPage_Dynamics-Compressor" style="display: block; width: 50%; height: auto;"><br><span>FairlightPage_Dynamics-Compressor</span></span>
+ 
+ 
+
+2. Ajuster les paramètres pour réduire la dynamique de la voix et obtenir un niveau sonore plus constant (voir Réglages ci-dessous).
+
+3. Enregistrer les paramètres du compresseur pour une utilisation future sur d'autres voix de synthèse en cliquant sur le bouton `Store Profile` et en donnant un nom au profil.
+ 
+    <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Compressor-StoreProfile.png" alt="FairlightPage_Compressor-StoreProfile" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_Compressor-StoreProfile</span></span> 
+
+
+
+**Réglages**
+
+|Paramètre|Valeur conseillée|Explications
+|---------|------------------|-------------|
+|Compressor|Activé||
+|Threshold|-24 dB|Niveau à partir duquel la compression commence|
+|Ratio|2:1|Intensité de la compression|
+|Knee|50|Progressivité de la compression autour du seuil|
+|Mix|100|Mélange entre signal compressé et signal original|
+|Attack|20 ms|Temps nécessaire pour appliquer la compression|
+|Hold|0 ms|Durée pendant laquelle la réduction reste maintenue avant le relâchement|
+|Release|120 ms|Temps nécessaire pour revenir au niveau normal|
+|Sidechain|Off|Active le déclenchement par un signal externe|
+|Make Up|0 dB|Compensation du niveau après compression|
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Compressor.png" alt="FairlightPage_Compressor" style="display: block; width: 100%; height: auto;"><br><span>FairlightPage_Compressor</span></span>
+
 ### 2. Création de la piste audio de fond sonore
 
 #### 2.1. Genres de musique adaptés aux animations
@@ -1637,6 +1756,18 @@ Le bon équilibre est obtenu lorsque le spectateur perçoit la musique, ressent 
 ---
 ---
 ---
+
+## 6b Création de la piste audio fond sonore avec Fairlight
+
+Le fond sonore est créé dans la page **Fairlight** de DaVinci Resolve 21. La piste audio de fond sonore est créée à partir d'un fichier audio libre de droits.
+
+Le volume de la piste audio de fond sonore est ajusté pour rester en arrière-plan et ne pas concurrencer la narration TTS. Lorsque la narration commence, le volume de la piste audio de fond sonore est abaissé pour permettre à la voix TTS d'être clairement entendue. Pendant les passages sans narration, le volume de la piste audio de fond sonore peut être légèrement augmenté pour maintenir l'ambiance sonore.
+
+Cet abaissement du volume pendant la narration est réalisé à l'aide de la fonction de contrôle du volume automatique.
+
+
+
+
 ## 7. Exportation finale pour Smart TV (UHD et FHD)
 
 Ce chapitre explique comment exporter une animation multimédia (*Titre*, *Contenu* et *Générique de fin*) depuis **DaVinci Resolve 21** en deux fichiers distincts destinés à deux types de Smart TV :
