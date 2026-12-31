@@ -1,7 +1,7 @@
 # Tutorial daVinci Resolve 21
 
 
-!!! note "Note"
+!!! note Note
 
     Ce tutoriel daVinci Resolve 21 est spécifique à la création d'animations multimédias d'événements tels que voyage, croisière, mariage, vacances, randonnées, anniversaires en utilisant le logiciel daVinci Resolve.
     Il n'a pour but de présenter toutes les fonctionalités de daVinci Resolve, mais uniquement celles nécessaires à la création d'animations vidéo pour des événements.
@@ -19,9 +19,9 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 
 ## Les 8 pages de DaVinci Resolve
 
-<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/HomePage_MenuBarBottom.png" alt="HomePage_MenuBarBottom" style="display: block; width: 75%; height: auto;"><br><span>HomePage_MenuBarBottom</span></span>
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/HomePage_MenuBarBottom.png" alt="HomePage_MenuBarBottom" style="display: block; width: 30%; height: auto;"><br><span>HomePage_MenuBarBottom</span></span>
 |Page|Use|
-|---|---|
+|:---|:---|
 |Media|Import, organize, and tag your footage|
 |Cut|Fast, simplified editing for quick turnarounds|
 |Edit|Full-featured editing for longer, complex projects|
@@ -31,9 +31,9 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 |Home|Home Page daVinci Resolve|
 |Deliver|Render and export your finished project|
 
-## Marche à suivre pour créer une animation multimédia
+## Marche à suivre pour création animation multimédia
 
-## 1. Créer un projet dans la page `Home`
+## 1. Création de projet dans page `Home`
 
 1. Lancez DaVinci Resolve 21 et vérifiez que la page `Home` est active. La page `Home` affiche les banques de projets, les projets enregistrés et la liste des projets récents.
 
@@ -53,7 +53,7 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
       <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettingsButton.png" alt="ProjectSettingsButton" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettingsButton</span></span>
    
    - ou utilisez le menu `File / Project Settings`.
-    <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettingsMenuBar.png" alt="ProjectSettingsMenuBar" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettingsMenuBar</span></span>
+    <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettingsMenuBar.png" alt="ProjectSettingsMenuBar" style="display: block; width: 50%; height: auto;"><br><span>ProjectSettingsMenuBar</span></span>
 
 
 
@@ -64,12 +64,12 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/ProjectSettings_MasterSetting_VideoFormat.png" alt="ProjectSettings_MasterSetting_VideoFormat" style="display: block; width: 75%; height: auto;"><br><span>ProjectSettings_MasterSetting_VideoFormat</span></span>
 
 
-### Paramètres UHD recommandés
+### 1.1 Paramètres UHD recommandés
 
 Configurez les paramètres de résolution et de cadence dans `Master Settings / Timeline Format`.
 
 | Paramètre | Valeur recommandée | Remarque |
-|---|---:|---|
+|:---|:---:|:---|
 | Timeline Resolution | `3840 x 2160 UHD` | Résolution UHD 16:9 |
 | Timeline Frame Rate | `25` ou `29.97` | 25 pour les standards européens, 29.97 pour les standards nord-américains |
 | Playback Frame Rate | Même valeur que la timeline | Évite les conversions à la lecture |
@@ -87,7 +87,7 @@ Si le logiciel propose les fréquences sous une dénomination différente, utili
 
 Une résolution UHD correspond à `3840 x 2160`. Ne pas la confondre avec la résolution DCI `4096 x 2160`, qui n'utilise pas exactement le même format d'image.
 
-### Paramètres optionnels du projet
+### 1.2 Paramètres optionnels du projet
 
 Dans les autres sections de `Project Settings`, vérifiez également :
 
@@ -99,7 +99,7 @@ Dans les autres sections de `Project Settings`, vérifiez également :
 
 Cliquez sur `Save` pour enregistrer les paramètres.
 
-### Vérifications avant de continuer
+### 1.3 Vérifications
 
 - Dans l'angle supérieur droit du moniteur, vérifiez que la résolution affiche `3840 x 2160`.
 - Vérifiez que la Timeline est progressive et que sa cadence correspond aux choix effectués.
@@ -108,62 +108,40 @@ Cliquez sur `Save` pour enregistrer les paramètres.
 
 La création du projet UHD est maintenant terminée. Passez à la création de la bibliothèque multimédia et des bins avant d'importer les fichiers.
 
+## 2. Création bibliothèque multimédia (*Media Pool*)
 
-
----
-subtitle: DaVinci Resolve 21 --- Tutoriel pour débutants
-title: Création de la bibliothèque multimédia
----
-
-## 2. Créer la bibliothèque multimédia (*Media Pool*)
-
-### Objectifs
+### 2.1 Objectifs
 
 À la fin de ce chapitre, vous saurez :
 
--   organiser les fichiers multimédias de votre projet dans des dossiers
-    Windows cohérents ;
+-   organiser les fichiers multimédias de votre projet dans des dossiers Windows cohérents ;
 -   retrouver ces dossiers dans DaVinci Resolve ;
--   importer automatiquement les médias en conservant la hiérarchie des
-    dossiers ;
+-   importer automatiquement les médias en conservant la hiérarchie des dossiers ;
 -   retrouver les médias dans les *Bins* du *Media Pool* ;
--   vérifier que les fichiers importés sont réellement accessibles et
-    utilisables dans le projet.
+-   vérifier que les fichiers importés sont réellement accessibles et utilisables dans le projet.
 
-**Résultat attendu :** une bibliothèque multimédia organisée par escale,
-puis par type de média, dont la structure dans DaVinci Resolve reproduit
-celle des dossiers Windows.
+**Résultat attendu :**
+Une bibliothèque multimédia organisée par escale, puis par type de média, dont la structure dans DaVinci Resolve reproduit celle des dossiers Windows.
 
-> **Principe important :** le *Media Pool* ne remplace pas les dossiers
-> Windows et ne contient pas une seconde copie des fichiers. Il conserve
-> des références vers les fichiers sources. Il faut donc conserver les
-> fichiers à leur emplacement et éviter de les déplacer ou de les
-> renommer après leur importation.
+**Principe important :**
+Le *Media Pool* ne remplace pas les dossiers Windows et ne contient pas une seconde copie des fichiers. Il conservedes références vers les fichiers sources. Il faut donc conserver les fichiers à leur emplacement et éviter de les déplacer ou de les renommer après leur importation.
 
-------------------------------------------------------------------------
+### 2.2 Présentation de labibliothèque multimédia
 
-### Présentation de la bibliothèque multimédia
+#### 2.2.1 Rôle du *Media Pool*
 
-#### Le rôle du *Media Pool*
-
-Le *Media Pool* est la bibliothèque des médias associés au projet
-DaVinci Resolve en cours. Il référence notamment :
+Le *Media Pool* est la bibliothèque des médias associés au projet DaVinci Resolve en cours. Il référence notamment :
 
 -   les photographies et autres images fixes ;
 -   les clips vidéo, avec ou sans piste audio ;
 -   les fichiers audio : musique, ambiances et effets sonores ;
--   les fichiers de narration ou de textes parlés (*Text-to-Speech*, ou
-    TTS).
+-   les fichiers de narration ou de textes parlés (*Text-to-Speech*, ou TTS).
 
-Il permet de retrouver ces éléments et de les utiliser dans les
-différentes pages de DaVinci Resolve, notamment *Edit*, *Fusion*,
-*Color* et *Fairlight*.
+Il permet de retrouver ces éléments et de les utiliser dans les différentes pages de DaVinci Resolve, notamment *Edit*, *Fusion*, *Color* et *Fairlight*.
 
-Le *Media Pool* est propre au projet : importer un fichier dans un
-projet ne signifie pas qu'il sera automatiquement disponible dans tous
-les autres projets.
+Le *Media Pool* est propre au projet : importer un fichier dans un projet ne signifie pas qu'il sera automatiquement disponible dans tous les autres projets.
 
-#### Les notions à connaître
+#### 2.2.2 Notions à connaître
 
 |Terme de l'interface|Signification|
 |:---|:---|
@@ -181,7 +159,7 @@ Un *Bin* ressemble à un dossier Windows, mais il faut distinguer les deux :
 
 La structure des *Bins* peut reproduire automatiquement la structure des dossiers Windows. C'est cette possibilité que nous allons utiliser.
 
-#### Pourquoi organiser les médias par escale et par type ?
+#### 2.2.3 Pourquoi organiser les médias par escale et par type ?
 
 Dans un projet de voyage ou de croisière, les médias sont généralement associés à des lieux ou à des étapes du parcours. Les classer d'abord par escale permet de retrouver rapidement tout ce qui concerne un lieu donné.
 
@@ -196,9 +174,9 @@ Nous retenons donc l'organisation suivante :
 Cette organisation est simple, lisible et suffisamment évolutive pour le projet.
 
 
-### Présentation de la démarche
+### 2.3 Présentation de la démarche
 
-#### Le processus général
+#### 2.3.1 Processus général
 
 Nous allons préparer les dossiers dans Windows, puis demander à DaVinci Resolve de les importer en créant automatiquement les *Bins* correspondants.
 
@@ -222,7 +200,7 @@ flowchart TD
     --> I["Bibliothèque multimédia prête à être utilisée"]
 ```
 
-#### Structure optimale (Windows & Bins DaVinci Resolve)
+#### 2.3.2 Structure optimale (Windows & Bins DaVinci Resolve)
 
 Cette structure utilise une numérotation à deux chiffres (`01_`, `02_`, etc.) pour forcer le tri chronologique et logique, aussi bien dans l'Explorateur Windows que dans le *Media Pool* de DaVinci Resolve (qui trie par défaut par ordre alphabétique).
 
@@ -274,7 +252,7 @@ NOM_DU_PROJET/ (ex: 2026_Croisiere_Norvege_UHD)
 
 
 
-#### Adaptation à différents types de projets
+#### 2.3.3 Adaptation à différents types de projets
 
 L'avantage de la section `03_CHAPITRES_SEQUENCES` est sa modularité totale :
 
@@ -285,7 +263,7 @@ L'avantage de la section `03_CHAPITRES_SEQUENCES` est sa modularité totale :
 | Randonnée / Sport | `01_Briefing_Depart`, `02_Montee_Refuge`, `03_Sommet_Panorama`, `04_Descente_Arrivee` |
 | Tutoriel / Documentaire | `01_Introduction_Problematique`, `02_Etape_1_Configuration`, `03_Etape_2_Execution`, `04_Conclusion` |
 
-#### Bonnes pratiques professionnelles
+#### 2.3.4 Bonnes pratiques professionnelles
 
 Pour tirer pleinement parti de cette arborescence une fois dans DaVinci Resolve, voici les réflexes utilisés par les monteurs :
 
@@ -358,14 +336,94 @@ Une fois que vous avez créé cette arborescence vierge sur Windows :
 1. Sauvegardez une copie de ce dossier Windows sous le nom `_MODELE_PROJET_VIDEO`. À chaque nouveau projet, il vous suffira de le copier-coller et de le renommer.
 2. Dans DaVinci Resolve 21, configurez vos pistes audio par défaut (ex: Piste 1 = Voix Off/TTS, Piste 2 = Ambiances/SFX, Piste 3 = Musique) avec leurs réglages Fairlight (compresseur, égaliseur, ducking), puis exportez ce projet vierge en tant que modèle (`.drp`) dans votre dossier `_MODELE_PROJET_VIDEO`.
 
+### 2.4 Paramétrage par défaut des images fixes et des transitions
+
+Pour une animation constituée d'une succession de photographies, il faut distinguer deux durées :
+
+- la **durée d'affichage de chaque image fixe**, saisie en secondes ;
+- la **durée du fondu enchaîné** (*Dissolve* ou *Cross Dissolve*) entre deux images.
+
+Ces valeurs ne sont pas à saisir dans `Master Settings`, `Timeline Format` ou `Video Format` de `Project Settings`. La résolution et la cadence définissent seulement la qualité et le nombre d'images par seconde de la timeline.
+
+#### 2.4.1 Définir les durées par défaut dans les préférences
+
+1. Ouvrez **DaVinci Resolve**.
+2. Utilisez le menu **DaVinci Resolve / Preferences** sous macOS ou **DaVinci Resolve / Preferences** sous Windows.
+3. Ouvrez l'onglet **User**, puis la rubrique **Editing**.
+4. Dans les champs portant sur les médias fixes ou les transitions, saisissez :
+   - durée standard d'une image fixe : **10 secondes** ;
+   - durée standard de transition : **2 secondes**.
+5. Cliquez sur **Save**.
+
+!!! note "Nom des préférences"
+
+    Selon la langue et la version installée de DaVinci Resolve 21, les champs peuvent être nommés `Standard Still Duration`, `Still Image Duration` ou `Standard Transition Duration`. Leur emplacement reste dans `Preferences / User / Editing`.
+
+Ces préférences sont des valeurs globales proposées lors de l'ajout ou du réglage de nouveaux éléments. Les durées déjà présentes sur une timeline ne sont pas toutes automatiquement recalculées après une modification des préférences. Utilisez les préférences sur un projet vierge que vous enregistrez ensuite comme modèle `.drp`.
+
+#### 2.4.2 Règle de placement sur la timeline
+
+Dans l'exemple de la croisière :
+
+| Élément | Durée |
+|:---|---:|
+| Image 1 | 10 secondes |
+| Dissolve vers l'image 2 | 2 secondes |
+| Affichage stable de l'image 1 | 8 secondes |
+| Image suivante | 10 secondes |
+| Dissolve entre deux images | 2 secondes |
+
+Le fondu chevauche les deux images : les 2 dernières secondes de l'image précédente sont remplacées progressivement par les 2 premières secondes de l'image suivante. Elles ne sont donc pas ajoutées entièrement après les 10 secondes de la première image.
+
+Pour dix images placées bout à bout avec des transitions de 2 secondes :
+
+```text
+Durée totale = (10 secondes × 10 images) - (2 secondes × 9 transitions)
+             = 100 - 18
+             = 82 secondes
+```
+
+#### 2.4.3 Appliquer une durée à une image fixe
+
+1. Importez les photographies dans un bin du *Media Pool*.
+2. Faites glisser une photographie sur la piste vidéo de la page **Edit**.
+3. Cliquez sur l'image dans la timeline.
+4. Faites glisser le bord droit de l'image pour atteindre exactement **10 secondes**.
+5. Vérifiez la durée dans l'inspecteur **Clip**.
+
+Une autre méthode consiste à sélectionner l'image dans le *Media Pool*, à ouvrir son menu contextuel puis à choisir une commande telle que `Change Clip Duration`. Nommez les images dans l'ordre souhaité pour accélérer leur placement sur la timeline.
+
+#### 2.4.4 Ajouter un Dissolve de 2 secondes
+
+1. Dans la page **Edit**, ouvrez `Effects / Toolbox / Transitions`.
+2. Sélectionnez **Cross Dissolve** ou **Dissolve**, selon le nom affiché par votre installation.
+3. Faites glisser l'effet sur le raccord entre deux images adjacentes de la timeline.
+4. Sélectionnez le Dissolve dans la timeline.
+5. Dans l'inspecteur **Effect**, saisissez une durée de **2 secondes**, ou placez exactement la poignée de la transition sur **2 secondes**.
+6. Vérifiez qu'une poignée de la transition chevauche la fin de l'image précédente et le début de l'image suivante.
+
+!!! tip "Valeurs appliquées à toutes les transitions"
+
+    Après avoir ajouté les premiers raccords, sélectionnez plusieurs transitions dans la timeline, ouvrez l'inspecteur ou le menu contextuel adapté, puis appliquez la durée de 2 secondes à l'ensemble. Cela évite de modifier chaque transition une à une.
+
+#### 2.4.5 Contrôle du résultat
+
+- Dans l'inspecteur d'une photographie, confirmez une durée de **10 secondes**.
+- Dans l'inspecteur de chaque transition, confirmez une durée de **2 secondes**.
+- Placez le curseur avant un raccord : l'image est entièrement stable.
+- Placez le curseur au milieu du raccord : les deux images sont simultanément visibles, avec une transparence progressive.
+- Placez le curseur après le raccord : la nouvelle image est entièrement visible.
+
+Les paramètres de durée ne sont pas des durées liées à `Project Settings`. Ils sont donc applicables à chaque clip ou transition, même si les préférences ont été utilisées pour définir des valeurs standard.
 
 
 
 
-## 3. Créer letitre de l'animation multimédia
+
+## 3. Création titre de l'animation multimédia
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
 
-### Contenu du titre séquentiel
+### 3.1 Contenu du titre séquentiel
 
 ```console
 Notre croisière en Norvège 2026
@@ -379,7 +437,7 @@ Honningsvag - Olden - Stavanger- Hambourg
 
 
 ```
-### Création de la Composition Fusion
+### 3.2 Création de la Composition Fusion
 
 1. Ouvrir le menu `Effects` en cliquant sur le `Bouton magique` dans la barre de menu supérieure
 <figure style="margin: 1em 0; width: 100%;">
@@ -431,34 +489,34 @@ La fenêtre Nodes contient par défaut le node `MediaOut1` qui représente la so
   <figcaption>Title_FusionComposition_NodeMediaOut</figcaption>
 </figure>
 
-### Créer l'architecture des nodes
+### 3.3 Création de l'architecture des nodes
 <figure style="margin: 1em 0; width: 100%;">
   <img src="../assets/images/Title_FusionComposition_NodesArchitecture.png" alt="Title_FusionComposition_NodesArchitecture" style="display: block; width: 100%; height: auto;">
   <figcaption>Title_FusionComposition_NodesArchitecture</figcaption>
 </figure>
 
-#### Créer un node
+#### 3.3.1 Créer un node
 1. Dans la fenêtre Nodes, placer le curseur à la position souhaitée pour le noeud, puis appuyer simultanément sur les touches `Shift + Space` du clavier pour ouvrir la fenêtre de recherche flottante des outils disponibles.
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Title_FusionComposition_NodesSearch.png" alt="Title_FusionComposition_NodesSearch" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Title_FusionComposition_NodesSearch.png" alt="Title_FusionComposition_NodesSearch" style="display: block; width: 30%; height: auto;">
   <figcaption>Title_FusionComposition_NodesSearch</figcaption>
 </figure>
 
 2.  Dans le champ de recherche (en bas de la fenêtre), 1. Saisir tout ou en partie le nom du `tool` souhaité, par exemple `Backgr` pour Background, 2. Sélectionner l'outil (ex. Background(BG)), 3. Appuyer sur le bouton  `Add` pour créer le noeud.
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Title_FusionComposition_NodesSelection.png" alt="Title_FusionComposition_NodesSelection" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Title_FusionComposition_NodesSelection.png" alt="Title_FusionComposition_NodesSelection" style="display: block; width: 30%; height: auto;">
   <figcaption>Title_FusionComposition_NodesSelection</figcaption>
 </figure>
 
-#### Signification des éléments d'un node
+#### 3.3.2 Signification des éléments d'un node
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Title_FusionComposition_NodeConnectors.png" alt="Title_FusionComposition_NodeConnectors" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Title_FusionComposition_NodeConnectors.png" alt="Title_FusionComposition_NodeConnectors" style="display: block; width: 30%; height: auto;">
   <figcaption>Title_FusionComposition_NodeConnectors</figcaption>
 </figure>
 
 Sur la page Fusion de DaVinci Resolve 21, chaque noeud (node) dispose d'éléments visuels normalisés pour gérer les flux d'images et leur affichage. Voici la signification et l'utilisation exacte de chaque connecteur et indicateur :
 
-##### Les Triangles Colorés (Les Entrées / Inputs)
+##### 3.3.2.1 Triangles Colorés (Les Entrées / Inputs)
 Généralement situés à gauche ou sur le dessus du nœud, ils servent à recevoir des flux de données ou d'images :
 
 **Le triangle JAUNE (Background / Arrière-plan)** : Il correspond au fond de votre composition ou à l'élément situé "en dessous". C'est cette entrée principale qui dicte souvent la résolution et la taille de référence du nœud (par exemple dans un nœud Merge).
@@ -467,11 +525,11 @@ Généralement situés à gauche ou sur le dessus du nœud, ils servent à recev
 
 **Le triangle BLEU (Effect Mask / Masque d'effet)** : Il sert à brancher un masque de découpe (comme une ellipse, un polygone ou une BSpline) pour restreindre l'action de l'effet ou de la fusion à une zone spécifique de l'image.
 
-##### Le Carré Gris (La Sortie / Output)**
+##### 3.3.2.2 Carré Gris (La Sortie / Output)**
 Situé sur le côté droit du nœud, ce carré (souvent gris ou blanc) représente l'unique sortie principale du nœud. 
 C'est à partir de ce carré que vous tirez une connexion pour l'envoyer vers l'entrée d'un autre nœud ou vers le nœud final MediaOut.
 
-##### Les 2 Petits Points en bas à gauche (Indicateurs de Viewer)**
+##### 3.3.2.3 Deux Petits Points en bas à gauche (Indicateurs de Viewer)**
 Ces deux points situés tout en bas à gauche de chaque nœud sont des témoins et des raccourcis d'affichage pour les deux moniteurs de prévisualisation (Viewers) situés en haut de l'écran :
 
 **Le point de gauche** : Il s'illumine en blanc lorsque le nœud est affiché dans le Viewer de gauche. Vous pouvez l'y envoyer en sélectionnant le nœud et en appuyant sur la touche 1 du clavier.
@@ -480,7 +538,7 @@ Ces deux points situés tout en bas à gauche de chaque nœud sont des témoins 
 
 **Utilisation** : Cliquer directement sur l'un de ces points ou utiliser les touches 1 et 2 permet de comparer instantanément deux étapes de votre chaîne de traitement (par exemple, voir vos rushes bruts à gauche et le résultat final du Merge à droite). Si aucun point n'est allumé, le nœud n'est visible dans aucun des deux écrans.
 
-##### Vue d'ensemble des éléments d'un node**
+##### 3.3.2.4 Vue d'ensemble des éléments d'un node
 
 | Connecteur     | Nom               | Signification                                  |
 | :------------- | :---------------- | :--------------------------------------------- |
@@ -490,16 +548,16 @@ Ces deux points situés tout en bas à gauche de chaque nœud sont des témoins 
 | Carré gris     | Output            | Unique sortie principale du noeud.             |
 | 2 points       | Viewer Indicators | Point gauche / droit = viewer gauche / droit   |
 
-#### Créer le Node Background1
+#### Création Node Background1
 1.  Dans la fenêtre Nodes, sélectionner le noeud nouvellement ajouté, par exemple `Background1`. Le noeud sélectionné devient encadré de rouge.
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Title_FusionComposition_NodeBackground.png" alt="Title_FusionComposition_NodeBackground" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Title_FusionComposition_NodeBackground.png" alt="Title_FusionComposition_NodeBackground" style="display: block; width: 50%; height: auto;">
   <figcaption>Title_FusionComposition_NodeBackground</figcaption>
 </figure>
 
 2.  Dans la barre de menu en haut de l'écran, activer l'`Inspector` en cliquant sur le bouton correspondant (voir flèche rouge)
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Title_FusionComposition_NodesInspector.png" alt="Title_FusionComposition_NodesInspector" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Title_FusionComposition_NodesInspector.png" alt="Title_FusionComposition_NodesInspector" style="display: block; width: 50%; height: auto;">
   <figcaption>Title_FusionComposition_NodesInspector</figcaption>
 </figure>
 
@@ -513,7 +571,7 @@ Le curseur `Alpha` doit être positionné au maximum (valeur `1.0`) pour que le 
 |  0.5  | Semi-transparent |
 |  1.0  |      Opaque      |
 
-#### Créer le Node Text1
+#### Création Node Text1
 1. Dans la fenêtre Nodes, placer le curseur à la position souhaitée pour le noeud, puis appuyer simultanément sur les touches `Shift + Space` du clavier pour ouvrir la fenêtre de recherche flottante des outils disponibles.
 
 2. Pour créer le node `Text+` : Entrer `Text` dans le champ de recherche, puis sélectionner l'outil `Text+`, puis appuyer sur le bouton  `Add` pour créer le noeud.
@@ -524,7 +582,7 @@ Le node est automatiquement nommé `Text1`, mais pour des compositions complexes
 Le groupe `Text` permet principalement de rédiger le texte, sa couleur et sa taille.
  
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_NodeText_Text.png" alt="Titel_FusionComposition_NodeText_Text" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_NodeText_Text.png" alt="Titel_FusionComposition_NodeText_Text" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_NodeText_Text</figcaption>
 </figure>
 
@@ -536,7 +594,7 @@ Le groupe `Text` permet principalement de rédiger le texte, sa couleur et sa ta
 Le groupe `Layout` permet principalement de positionner le texte sur l'écran.
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_Text1_Layout.png" alt="Titel_FusionComposition_Text1_Layout" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_Text1_Layout.png" alt="Titel_FusionComposition_Text1_Layout" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_Text1_Layout</figcaption>
 </figure>
 
@@ -544,7 +602,7 @@ Dans les champ `Center X / Y`, positionner le centre du texte (X: axe horizontal
 1. Paramètre X: 0.5 (centre horizontal)
 2. Paramètre Y: 0.785794 (hauteur verticale)
 
-#### Créer le Node Merge1
+#### Création Node Merge1
 
 Le node Merge permet de superposer la sortie du node `Background` (background noir) connecté sur son triangle jaune (Input couche inférieure) à la sortie du node `Text1` connecté sur son triangle vert (Input couche supérieure). Il permet également de faire apparaître le texte à un moment précis de l'animation.
 
@@ -568,7 +626,7 @@ Le principe consiste à configurer le paramètre Blend dans la Timeline pour que
 
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_Node-Merge.png" alt="Titel_FusionComposition_Node-Merge" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_Node-Merge.png" alt="Titel_FusionComposition_Node-Merge" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_Node-Merge</figcaption>
 </figure>
 
@@ -650,7 +708,7 @@ Objectifs:
 **Marche à suivre pour le setting Blend**
 1. Placer le curseur de la Timeline au début de l'animation Blend (le texte commence à apparaître après 2s correspondant à la `Frame 48.0` [2s x 24 fps = 48])
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-Beging.png" alt="Titel_FusionComposition_Merge_Blend-Increase-Beging" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-Beging.png" alt="Titel_FusionComposition_Merge_Blend-Increase-Beging" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_Merge_Blend-Increase-Beging</figcaption>
 </figure>
 
@@ -662,31 +720,31 @@ Objectifs:
 
 3. Lancer l'enregistreur du contrôle Blend en cliquant sur le losange qui devient rouge (Keyframe créé, enregistreur transition activé)
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_Merge_Blend_Increase-Register.png" alt="Titel_FusionComposition_Merge_Blend_Increase-Register" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_Merge_Blend_Increase-Register.png" alt="Titel_FusionComposition_Merge_Blend_Increase-Register" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_Merge_Blend_Increase-Register</figcaption>
 </figure>
 
 4. Déplacer le curseur de la Timeline à la fin de l'animation d'augmentation du Blend, ce qui correspond à la `Frame 96.0` (2s début + 2s animation = 4s x 24 fps = 96).
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-EndFrame.png" alt="Titel_FusionComposition_Merge_Blend-Increase-EndFrame" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-EndFrame.png" alt="Titel_FusionComposition_Merge_Blend-Increase-EndFrame" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_Merge_Blend-Increase-EndFrame</figcaption>
 </figure>
 
 5. Le losange rouge s'éteint automatiquement lorsque l'on déplace le curseur de la Timeframe et une flèche à gauche indique qu'une Keyframe précède dans la timeline
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-End-Mark.png" alt="Titel_FusionComposition_Merge_Blend-Increase-End-Mark" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-End-Mark.png" alt="Titel_FusionComposition_Merge_Blend-Increase-End-Mark" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_Merge_Blend-Increase-End-Mark</figcaption>
 </figure>
 
 6. Placer le curseur du contrôle Blend au maximum (1.0) pour que le texte apparaisse 100% opaque sur l'écran
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-Max.png" alt="Titel_FusionComposition_Merge_Blend-Increase-Max" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titel_FusionComposition_Merge_Blend-Increase-Max.png" alt="Titel_FusionComposition_Merge_Blend-Increase-Max" style="display: block; width: 50%; height: auto;">
   <figcaption>Titel_FusionComposition_Merge_Blend-Increase-Max</figcaption>
 </figure>
 
 7. Cliquer sur le bouton `Spline` du menu en haut de l'écran pour activer le `Spline Viewer`
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Titell_FusionComposition_Merge_Blend-Spline-Viewer.png" alt="Titell_FusionComposition_Merge_Blend-Spline-Viewer" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/Titell_FusionComposition_Merge_Blend-Spline-Viewer.png" alt="Titell_FusionComposition_Merge_Blend-Spline-Viewer" style="display: block; width: 50%; height: auto;">
   <figcaption>Titell_FusionComposition_Merge_Blend-Spline-Viewer</figcaption>
 </figure>
 
@@ -702,21 +760,23 @@ Objectifs:
 - La ligne entre les deux points est une droite correspondant à une interpolation linéaire dans le temps de la valeur du contrôle Blend (le texte va apparaître graduellement à l'écran)
 
 
-## 4. Créer un titre de thème animé
+## 4. Créeation titre de thème animé
 Pour présenter un nouveau thème dans une animation (ex. Nouvelle escale dans une croisière), il est intéressant de trouver une image sybolisant le thème et de superposer un titre qui apparaît 2 secondes après l'apparition de l'image, puis grandit, se stabilise, puis disparaît 2 secondes avant la fin de la séquence. L'aspect dynamique du titre qui grandit attire l'attention du spectateur sur le nouveau thème qui sera visionné.
 
-### Pistes pour créer un titre de thème
+### 4.1 Pistes pour créer un titre de thème
 La création du titre de thème requière 2 pistes:
 - Piste V1 pour l'affichage de l'image représentant le thème (Background)
 - Piste V2 pour la superposition du titre de thème (Superposition)
 
-#### Piste V1 (Image de thème)
+#### 4.1.1 Piste V1 (Image de thème)
 Dans la fenêtre d'édition (Outil `Edit` dans la barre de menu inférieure):
 
 1. Placer l'image du thème sur la piste V1.
 
-*Note:
-En règle générale, le titre de thème apparaît pendant 12 secondes, dont 2 secondes pour apparaître, 4 secondes pour le zoom, 4 secondes de stabilité, puis 2 secondes pour disparaître. L'image paraît 2 secondes avant et après la disparition du titre, soit 4 secondes de plus que le titre, à savoir 16 secondes:*
+!!! note Apparition du titre de thème
+
+    En règle générale, le titre de thème apparaît pendant 12 secondes, dont 2 secondes pour apparaître, 4 secondes pour le zoom, 4 secondes de stabilité, puis 2 secondes pour disparaître. L'image paraît 2 secondes avant et après la disparition du titre, soit 4 secondes de plus que le titre, à savoir 16 secondes.
+
 
 |01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|16|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -729,8 +789,8 @@ Sur la timeline de la fenêtre d'édition, fixer la durée de diffusion de l'ima
 4. Cliquer sur la composition Fusion et allonger sa durée à l'aide de la souris pour qu'elle corresponde à la durée de l'image de base de la piste V1
 5. Dans la barre de menu inférieure, cliquer sur l'outil `Fusion` pour faire apparaître la fenêtre de composition à l'écran.
 
-#### Piste V2 (Fusion Composition)
-##### Séquencement d'animation du titre
+#### 4.1.2 Piste V2 (Fusion Composition)
+##### 4.1.2.1 Séquencement animation du titre
 
 |Temps[s]|Frame|Contenu|Explications|
 |---:|---:|:---|:---|
@@ -743,7 +803,7 @@ Sur la timeline de la fenêtre d'édition, fixer la durée de diffusion de l'ima
 |14|336|Piste V2: Fusion composition / Merge Blend|Keyframe avec Merge = 0.0|
 |16|384|Piste V1: Image thème|Fin de l'image thème|
 
-##### Schéma des nodes
+##### 4.1.2.2 Schéma des nodes
 
 En utilisant la combinaison de touches `SHIFT+SPACE` dans la fenêtre `Nodes`, ajouter et connecter les Nodes en respectant le code couleur des triangles pour créer le schéma ci-dessous:
 
@@ -752,11 +812,11 @@ En utilisant la combinaison de touches `SHIFT+SPACE` dans la fenêtre `Nodes`, a
   <figcaption>ThemaTitle_SchemaNodes</figcaption>
 </figure>
 
-##### Node Background1
+##### 4.1.2.3 Node Background1
 Le node `Background` sert à créer un fond pour la composition Fusion. Ce fond doit être transparent pour être superposé à l'image du thème.
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/ThemaTitle_NodeBackground.png" alt="ThemaTitle_NodeBackground" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/ThemaTitle_NodeBackground.png" alt="ThemaTitle_NodeBackground" style="display: block; width: 50%; height: auto;">
   <figcaption>ThemaTitle_NodeBackground</figcaption>
 </figure>
 
@@ -767,11 +827,11 @@ Le node `Background` sert à créer un fond pour la composition Fusion. Ce fond 
 |Blue|0.0|Blue RGB value must be 0.0 for transparent color|
 |Alpha|0.0|Alpha channel value must be 0.0 for transparent color|
 
-##### Node Text1
+##### 4.1.2.4 Node Text1
 Le note `Text` sert à créer le texte du thème (ex. Escale à Molde)
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/ThemaTitle_NodeText.png" alt="ThemaTitle_NodeText" style="display: block; width: 75%; height: auto;">
+  <img src="../assets/images/ThemaTitle_NodeText.png" alt="ThemaTitle_NodeText" style="display: block; width: 50%; height: auto;">
   <figcaption>ThemaTitle_NodeText</figcaption>
 </figure>
 
@@ -783,11 +843,11 @@ Le note `Text` sert à créer le texte du thème (ex. Escale à Molde)
 |Color|White|Select the title color to be applied|
 |Size|0.12|Select the title character size|
 
-##### Node Transform1
+##### 4.1.2.5 Node Transform1
 Le node Transform sert à zoomer progressivement sur le titre du thème entre la quatrième et la huitième seconde (4 secondes de zoom).
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/ThemeTitle_NodeTransform_Size.png" alt="ThemeTitle_NodeTransform_Size" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/ThemeTitle_NodeTransform_Size.png" alt="ThemeTitle_NodeTransform_Size" style="display: block; width: 75%; height: auto;">
   <figcaption>ThemeTitle_NodeTransform_Size</figcaption>
 </figure>
 
@@ -802,7 +862,7 @@ Utiliser l'enregistreur de transition (losange) du contrôle `Size` pour créer 
 **Contrôle de la transition avec le Spline Editor**
 1. Activer la fenêtre du Spline Editor:
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/ThemaTitle_Transform_Size-MenuSpline.png" alt="ThemaTitle_Transform_Size-MenuSpline" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/ThemaTitle_Transform_Size-MenuSpline.png" alt="ThemaTitle_Transform_Size-MenuSpline" style="display: block; width: 50%; height: auto;">
   <figcaption>ThemaTitle_Transform_Size-MenuSpline</figcaption>
 </figure>
 
@@ -820,11 +880,11 @@ Utiliser l'enregistreur de transition (losange) du contrôle `Size` pour créer 
 |3|Size begin|Check Size = 0.75 at Frame 96|
 |4|Size End|Check Size = 1.00 at Frame 192|
 
-##### Node Merge1
+##### 4.1.2.6 Node Merge1
 Le node `Merge1` sert à afficher progressivement, à l'aide du contrôle `Blend`, le titre du thème, de la deuxième seconde (Titre 100% transparent) à la dixième seconde (Titre 100% opaque)
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/ThemaTitle_Node-Merge.png" alt="ThemaTitle_Node-Merge" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/ThemaTitle_Node-Merge.png" alt="ThemaTitle_Node-Merge" style="display: block; width: 75%; height: auto;">
   <figcaption>ThemaTitle_Node-Merge</figcaption>
 </figure>
 
@@ -838,7 +898,7 @@ Utiliser l'enregistreur de transition (losange) du contrôle `Blend` pour créer
 |288|8|1.0|Text full opaque at the beginning of second transition|
 |336|10|0.0|Text full transparent at the end of second transition|
 
-## 5. Créer un trajet progressif sur une carte satellite
+## 5. Création trajet progressif sur carte satellite
 Créer un trajet qui s'affiche dynamiquement sur une carte satellite et qui représente le parcours effectué par un moyen de transport tel que voiture, avion, bateau, train, vélo, moto ou à pied. Les noms et lieux de passage sont affichés dynamiquement le long du trajet. Une icône correspondant au moyen de transport est également affichée et suit le trajet sur la carte.
 
 Il existe plusieurs outils pour créer des trajets dynamiques, tels que:
@@ -849,7 +909,7 @@ Il existe plusieurs outils pour créer des trajets dynamiques, tels que:
 
 Pour ce document consacré à daVinci Resolve, seul l'outil Fusion Composition sera présenté. Les autres outils seront présentés dans des documents correspondants.
 
-### Principes de base pour la création de trajets progressifs
+### 5.1 Principes de base pour la création de trajets progressifs
 - Un trajet est décomposé en tronçons successifs correspondant aux étapes du parcours (ex: un tronçon correspond à la route entre deux lieux pour un trajet en voiture ou au trajet d'une navire entre deux escales)
 - Chaque tronçon contient 4 groupes de nodes:
   - une figure géométrique (ellipse) pour afficher le lieu de départ, de passage ou d'arrivée
@@ -868,7 +928,7 @@ Pour ce document consacré à daVinci Resolve, seul l'outil Fusion Composition s
   <figcaption>Track_SchemaNodes-Principles</figcaption>
 </figure>
 
-### Timeline standard d'un tronçon
+### 5.2 Timeline standard d'un tronçon
 |Time|Key-Frame|Node|Contrôle|Value|Explanation|
 |---:|---:|:---|:---|:---|:---|
 |01|24|Merge_Text_Molde|Blend|0.0|Text 100% transparent|
@@ -885,7 +945,7 @@ Pour ce document consacré à daVinci Resolve, seul l'outil Fusion Composition s
 ° Le temps entre 3 et 13 secondes (Keyframe 72 à 408) permet d'insérer un texte parlé TTS sur une piste audio pour décrire le lieu de départ et le tronçon parcouru
 °° Une fois les compositions Fusion placées sur leur propre Timeline, la fin de chaque tronçon est prolongée jusqu'à la fin du dernier tronçon afin que la trace du tronçon reste affichée jusqu'à la fin de l'animation (sinon, la trace du tronçon précédent disparaît à l'affichage du tronçon suivant)*
 
-### Marche à suivre pour créer un tronçon
+### 5.3 Marche à suivre pour créer un tronçon
 - Créer une `Composition Fusion` (Effect / Fusion Composition)
 - Placer une carte satellite comme Node `Loader` (MediaIn) dans la fenêtre Nodes
 - Placer un node `Background` transparent (Alpha=0)
@@ -903,7 +963,7 @@ Pour ce document consacré à daVinci Resolve, seul l'outil Fusion Composition s
   *Il est préférable de décomposer le parcours en tronçons (point de passage, nom du lieu, trajet jusqu'au prochain point de passage) et de créer une composition Fusion par tronçon. Il faut ensuite placer chaque composition Fusion à la suite sur une piste vidéo respective (ex. piste V1 pour la carte satellite de base, piste V2 pour tronçon 1, piste V3 pour tronçon 2). Ainsi une petite modification du tracé ne nécessitera que la modification du tronçon correspondant.*
 
 
-### Schéma des Nodes principaux pour la création d'un tronçon
+### 5.4 Schéma Nodes principaux pour création tronçon
 La création d'un tronçon du parcours nécessite les Nodes suivants:
 
 |Node|Contenu|Explication|
@@ -929,7 +989,7 @@ La création d'un tronçon du parcours nécessite les Nodes suivants:
 </figure>
 
 
-### Timeline pour l'apparition des éléments du tronçon
+### 5.5 Timeline pour apparition éléments du tronçon
 Chaque tronçon utilise la Timeline suivante:
 |Temps|Keyframe|Node|Contrôle|Explications|
 |---:|---:|:---|:---|:---|
@@ -948,7 +1008,7 @@ Chaque tronçon utilise la Timeline suivante:
 </figure>
 
 
-### Création du groupe de nodes pour afficher la carte satellite
+### 5.6 Création groupe de nodes pour carte satellite
 Ce groupe sert de couche de base dans la composition Fusion pour aider à dessiner la trace d'un tronçon. Une fois la trace dessinée, la carte est éteinte à l'aide du node `Switch`.
 Le groupe comprend 3 Nodes:
 - Node Loader pour charger la carte satellite
@@ -956,11 +1016,11 @@ Le groupe comprend 3 Nodes:
 - Node Switch pour commuter entre carte satellite et fond transparent
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_NodesSchema_Group-SatelliteMap.png" alt="Track_NodesSchema_Group-SatelliteMap" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_NodesSchema_Group-SatelliteMap.png" alt="Track_NodesSchema_Group-SatelliteMap" style="display: block; width: 75%; height: auto;">
   <figcaption>Track_NodesSchema_Group-SatelliteMap</figcaption>
 </figure>
 
-#### Marche à suivre pour créer le Node Loader avec carte satellite
+#### 5.6.1 Marche à suivre pour création Node Loader avec carte satellite
 1. Dans la fenêtre Nodes, cliquer sur `SHIFT+SPACE` pour lister les Nodes disponibles, puis chercher *Loader* et cliquer sur l'outil `Loader (LD)` pour créer un Node `Loader` permettant de charger le fichier image (.png) contenant la carte satellite
 2. Une fenêtre du `File Explorer Windows` s'ouvre automatiquement et permet de sélectionner le répertoire et le fichier image contenant la carte satellite (ex. `Croisière_Norvege-2026_Itineraire.png`)
 3. Cliquer le bouton `Open` pour créer le Node `Loader` qui est nommé automatiquement du nom du fichier (ex. Croisière_Norvege-2026_Itineraire)
@@ -973,13 +1033,13 @@ Le groupe comprend 3 Nodes:
 4. La fenêtre `Inspector` permet de contrôler le fichier contenant l'image chargée par le Node Loader (ex. `C:\Data\daVinciResolve\CroisiereNorvege\Croisiere_Norvege-2026.png`)
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_SchemaNodes-Inspector-Loader.png" alt="Track_SchemaNodes-Inspector-Loader" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_SchemaNodes-Inspector-Loader.png" alt="Track_SchemaNodes-Inspector-Loader" style="display: block; width: 75%; height: auto;">
   <figcaption>Track_SchemaNodes-Inspector-Loader</figcaption>
 </figure>
 
 
 
-#### Création du Node Background transparent
+#### 5.6.2 Création du Node Background transparent
 Le Node `Background` affiche un fond transparent pour n'afficher que la trace du tronçon avec le nom et la position du lieu.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Background`, puis cliquer sur `Add` pour ajouter ce Node.
@@ -992,7 +1052,7 @@ Le Node `Background` affiche un fond transparent pour n'afficher que la trace du
 |Blue|0.0|Aucun signal bleu|
 |Alpha|0.0|Fond transparent|
 
-#### Création du Node Switch pour la commutation carte ou fond transparent
+#### 5.6.3 Création du Node Switch pour commutation carte ou fond transparent
 Le node Switch permet d'afficher soit la carte satellite pour dessiner la trace, soit le fond transparent pour la production. En production, la carte satellite est affichée sur sa propre piste vidéo. Les tronçons sur fond transparent sont superposés sur la carte satellite.
 
 La commutation fonctionne selon les principes suivants:
@@ -1010,7 +1070,7 @@ La commutation fonctionne selon les principes suivants:
 1. Cliquer sur `Input1` pour afficher la carte satellite comme fond d'image pour dessiner la trace et positioner le nom de lieu et la position
 2. Cliquer sur `Input0` pour afficher un fond transparent en mode production de la vidéo
 
-### Création du groupe Nom de lieu
+### 5.7 Création du groupe Nom de lieu
 Le groupe Nom de lieu affiche dynamiquement le nom du lieu de départ, passage ou arrivée.
 
 Le groupe Texte comprend 2 Nodes:
@@ -1018,18 +1078,18 @@ Le groupe Texte comprend 2 Nodes:
 - Node `Merge` pour afficher dynamiquement le nom à l'aide du contrôle Blend
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_NodesSchema_GroupPlaceName.png" alt="Track_NodesSchema_GroupPlaceName" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_NodesSchema_GroupPlaceName.png" alt="Track_NodesSchema_GroupPlaceName" style="display: block; width: 50%; height: auto;">
   <figcaption>Track_NodesSchema_GroupPlaceName</figcaption>
 </figure>
 
 
-#### Création du Node Text+ (Hambourg)
+#### 5.7.1 Création du Node Text+ (Hambourg)
 Le Node Text+ sert à afficher le nom du lieu traversé à l'aide d'un texte qui apparaît progressivement sur la carte satellite
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Text+`, puis cliquere sur `Add` pour ajouter ce Node.
 2. Dans la fenêtre `Inspector`:
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_SchemaNodes-Text-Inspector.png" alt="Track_SchemaNodes-Text-Inspector" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_SchemaNodes-Text-Inspector.png" alt="Track_SchemaNodes-Text-Inspector" style="display: block; width: 50%; height: auto;">
   <figcaption>Track_SchemaNodes-Text-Inspector</figcaption>
 </figure>
 
@@ -1044,20 +1104,20 @@ Le Node Text+ sert à afficher le nom du lieu traversé à l'aide d'un texte qui
 3. Dans la fenêtre `Nodes`, sélectionner le Node `Text1`, cliquer le bouton droit de la souris et cliquer sur l'option `Rename` `[F2]` pour renommer le Node selon le format *NodeName_PlaceName* (ex. Text_Hambourg) pour le distinguer dans la fenêtre des Node des prochains Nodes Text+ des autres lieux de passage.
 
 
-#### Création du Node Merge (Merge_Text_Hambourg)
+#### 5.7.2 Création du Node Merge (Merge_Text_Hambourg)
 Le Node Merge sert à afficher progressivement le nom du lieu traversé à l'aide du contrôle `Blend` du Node Merge
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Merge`, puis cliquere sur `Add` pour ajouter ce Node.
 2. Dans la fenêtre `Inspector`
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_SchemaNodes-Merge-Inspector.png" alt="Track_SchemaNodes-Merge-Inspector" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_SchemaNodes-Merge-Inspector.png" alt="Track_SchemaNodes-Merge-Inspector" style="display: block; width: 50%; height: auto;">
   <figcaption>Track_SchemaNodes-Merge-Inspector</figcaption>
 </figure>
 
 3. Paramétrer le contrôle Blend pour que le texte apparaisse progressivement à l'écran (Blend dev0.0 à 1.0)
 
-### Création du groupe Position de lieu
+### 5.8 Création du groupe Position de lieu
 Le groupe Position de lieu sert à afficher dynamiquement le lieu de départ, passage ou arrivée à l'aide d'un cercle rouge.
 
 Le groupe Position de lieu comprend 3 Nodes:
@@ -1066,19 +1126,19 @@ Le groupe Position de lieu comprend 3 Nodes:
 - Node `Merge` pour afficher dynamiquement la figure géométrique à l'aide du contrôle Blend
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_NodesSchema_Group-PlacePosition.png" alt="Track_NodesSchema_Group-PlacePosition" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_NodesSchema_Group-PlacePosition.png" alt="Track_NodesSchema_Group-PlacePosition" style="display: block; width: 50%; height: auto;">
   <figcaption>Track_NodesSchema_Group-PlacePosition</figcaption>
 </figure>
 
 
-#### Création du Node Ellipse pour afficher la position d'un lieu
+#### 5.8.1 Création du Node Ellipse pour afficher position de lieu
 Le Node `Ellipse` sert à créer un cercle rouge pour indiquer la position d'un lieu en début de tronçon.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Ellipse`, puis cliquer sur `Add` pour ajouter ce Node.
 2. Dans la fenêtre `Inspector`:
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_SchemaNodes_Ellipse.png" alt="Track_SchemaNodes_Ellipse" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_SchemaNodes_Ellipse.png" alt="Track_SchemaNodes_Ellipse" style="display: block; width: 75%; height: auto;">
   <figcaption>Track_SchemaNodes_Ellipse</figcaption>
 </figure>
 
@@ -1087,7 +1147,7 @@ Le Node `Ellipse` sert à créer un cercle rouge pour indiquer la position d'un 
 3. Déplacer le curseur pour régler la hauteur du cercle (Height)
 4. Dans la fenêtre Viewer affichant la carte satellite, déplacer le pointeur sur la position du lieu à marquer sur la carte (voir ci-dessous comment positioner le pointeur sur la carte satellite)
 
-#### Comment déplacer le pointeur d'un node Ellipse ou Text+ dans le Viewer
+#### 5.8.2 Déplacement pointeur node Ellipse ou Text+ dans le Viewer
 Pour positioner un texte ou un cercle correctement, il faut utiliser une fenêtre du viewer, dans laquelle la carte satellite est affichée.
 
 <figure style="margin: 1em 0; width: 100%;">
@@ -1104,20 +1164,20 @@ Pour positioner un texte ou un cercle correctement, il faut utiliser une fenêtr
 ||Zoomer / Dézoomer|5|Menu déroulant: Fit / 25% / 50% / 100% / 200%|
 |Pointeur de l'objet|Positioner exactement le pointeur|6|Pointeur: déplacer le centre du pointeur indiqué par un cercle rouge vers la position désirée|
 
-#### Création du Node Merge (Ellipse)
+#### 5.8.3 Création du Node Merge (Ellipse)
 Le Node Merge sert à afficher progressivement la position du lieu traversé (cercle rouge) à l'aide du contrôle `Blend` du Node Merge
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Merge`, puis cliquere sur `Add` pour ajouter ce Node.
 2. Dans la fenêtre `Inspector`
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_SchemaNodes-Merge-Inspector.png" alt="Track_SchemaNodes-Merge-Inspector" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_SchemaNodes-Merge-Inspector.png" alt="Track_SchemaNodes-Merge-Inspector" style="display: block; width: 75%; height: auto;">
   <figcaption>Track_SchemaNodes-Merge-Inspector</figcaption>
 </figure>
 
 3. Paramétrer le contrôle Blend pour que le texte apparaisse progressivement à l'écran (Blend dev0.0 à 1.0)
 
-### Création du groupe Tracé
+### 5.9 Création du groupe Tracé
 Le groupe Tracé sert à afficher dynamiquement le tracé entre deux lieux de départ, passage ou arrivée à l'aide d'une courbe rouge.
 
 Le groupe Tracé comprend 3 Nodes:
@@ -1126,19 +1186,19 @@ Le groupe Tracé comprend 3 Nodes:
 - Node `Merge` pour afficher le tracé à l'aide du contrôle `Blend`
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_NodesSchema_Group-Track.png" alt="Track_NodesSchema_Group-Track" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_NodesSchema_Group-Track.png" alt="Track_NodesSchema_Group-Track" style="display: block; width: 50%; height: auto;">
   <figcaption>Track_NodesSchema_Group-Track</figcaption>
 </figure>
 
 
 
-#### Création du node BSpline
+#### 5.9.1Création du node BSpline
 Le node BSpline affiche une courbe rouge représentant le tracé d'une tronçon. La sortie du Node BSpline sert de masque d'entrée pour le Node Background qui lui sert de fond pour la couleur de la courbe.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `BSpline`, puis cliquer sur `Add` pour ajouter ce Node.
 2. Dans la fenêtre `Inspector`:
 
-<figure style="margin: 1em 0; width: 100%;">
+<figure style="margin: 1em 0; width: 50%;">
   <img src="../assets/images/Track_NodesSchema_BSpline.png" alt="Track_NodesSchema_BSpline" style="display: block; width: 100%; height: auto;">
   <figcaption>Track_NodesSchema_BSpline</figcaption>
 </figure>
@@ -1177,11 +1237,11 @@ Contrairement aux nodes `Text+` et `Ellipse` pour lesquels l'animation du nom et
 
 
 <figure style="margin: 1em 0; width: 100%;">
-  <img src="../assets/images/Track_NodesSchema_BSpline-Animation.png" alt="Track_NodesSchema_BSpline-Animation" style="display: block; width: 100%; height: auto;">
+  <img src="../assets/images/Track_NodesSchema_BSpline-Animation.png" alt="Track_NodesSchema_BSpline-Animation" style="display: block; width: 75%; height: auto;">
   <figcaption>Track_NodesSchema_BSpline-Animation</figcaption>
 </figure>
 
-#### Création du Node Merge (BSpline)
+#### 5.9.2 Création du Node Merge (BSpline)
 Le Node Merge sert à superposer le nom du lieu traversé.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Merge`, puis cliquere sur `Add` pour ajouter ce Node.
@@ -1192,7 +1252,7 @@ Le Node Merge sert à superposer le nom du lieu traversé.
 </figure>
 
 
-### Création du groupe Animation de l'icône (Shape Animation)
+### 5.10Création du groupe Animation de l'icône (Shape Animation)
 Le groupe Shape Animation sert à déplacer dynamiquement l'icône du moyen de transport le long du tronçon. Pour le tracé de l'icône, on utilise la même courbe que celle créée pour le tracé (node BSpline du tronçon)
 
 <figure style="margin: 1em 0; width: 100%;">
@@ -1200,7 +1260,7 @@ Le groupe Shape Animation sert à déplacer dynamiquement l'icône du moyen de t
   <figcaption>Track_NodesLayout_Part2</figcaption>
 </figure>
 
-#### Principe de création d'animation d'icône
+#### 5.10.1 Principe de création d'animation d'icône
 
 Le node BSpline publie la courbe (BSpline) à l'aide du contrôle `Click here for Shape Animation` et la rend accessible aux autres noeuds pouvant l'utiliser comme Path Modifier
 
@@ -1211,13 +1271,13 @@ Le node `Transform` définit à l'aide du contrôle `Center` de l'icône du node
   <figcaption>Track_NodesSchema_IconAnimationPrinciples</figcaption>
 </figure>
 
-#### Création du node Loader pour charger l'icône
+#### 5.10.2 Création du node Loader pour charger l'icône
 Le Node `Loader` sert à charger un fichier contenant une image dans le clip vidéo et qui correspond à l'entrée MediaIn.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Loader`, puis cliquer sur `Add` pour ajouter ce Node.
 2. Dans la fenêtre `Filename`, saisir le nom du fichier contenant l'image de l'icône du moyen de transport (par ex. cruise_ship_tbg.png / 512px x 512px)
 
-#### Création du node Background
+#### 5.10.3 Création du node Background
 L'icône du moyen de transport utilisée a en général une dimension de 512px x 512px. Pour pouvoir déplacer cette icône sur toute la surface de la carte satellite (3840px x 2160px), le fichier de l'icône devrait avoir la même taille. Raison pour laquelle un Background transparent de taille 3840px x 2160 px doit être créé et mergé à l'image de l'icône.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Background`, puis cliquer sur `Add` pour ajouter ce Node.
@@ -1231,7 +1291,7 @@ L'icône du moyen de transport utilisée a en général une dimension de 512px x
 |Background|Alpha|0.0|Canal Alpha transparent|
 
 
-#### Création du node Merge (Loader - Background)
+#### 5.10.4 Création du node Merge (Loader - Background)
 Ce node `Merge` sert à combiner l'image de l'icône du moyen de transport au Background transparent afin que l'icône puisse être déplacée sur toute la surface de la vidéo.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Merge`, puis cliquer sur `Add` pour ajouter ce Node.
@@ -1239,7 +1299,7 @@ Ce node `Merge` sert à combiner l'image de l'icône du moyen de transport au Ba
 3. Connecter la sortie du node `Background` sur l'entrée Background (flèche jaune) du node `Merge`.
 4. Dans la fenêtre `Inspector`, laisser les contrôles à leur valeur par défaut.
 
-#### Création du node Transform
+#### 5.10.5 Création du node Transform
 Le node `Transform` sert à 3 opérations:
 - Fixer la taille de l'icône à l'aide du contrôle `Size`
 - Définir une source pour le chemin de l'icône (Qualifier: Path) à l'aide du contrôle `Center` X/Y
@@ -1265,7 +1325,7 @@ Le paramétrage du Node Transform se fait selon la démarche suivante:
 </figure>
 
 
-#### Création du Node Merge (Transform)
+#### 5.10.6 Création du Node Merge (Transform)
 Le Node Merge sert à superposer l'icône sur le tracé de l'animation.
 
 1. Dans la fenêtre `Nodes`, cliquer `SHIFT+SPACE` pour afficher les Nodes disponibles, puis chercher le Node `Merge`, puis cliquere sur `Add` pour ajouter ce Node.
@@ -1277,10 +1337,10 @@ Le Node Merge sert à superposer l'icône sur le tracé de l'animation.
 </figure>
 
 
-## 6. Créer le générique de fin
+## 6. Création générique de fin
 Créer un texte déroulant contenant le générique de fin pour une animation.
 
-### 1. Préparation du nœud de texte
+### 6.1 Préparation du nœud de texte
 
 <figure style="margin: 1em 0; width: 100%;">
   <img src="../assets/images/FusionComposition_Generic_Nodes.png" alt="FusionComposition_Generic_Nodes" style="display: block; width: 100%; height: auto;">
@@ -1299,7 +1359,7 @@ Sélectionnez ce nœud de texte, puis allez dans l'Inspecteur (à droite) pour c
 
 Reliez la sortie du nœud de texte à l'entrée jaune de MediaOut1 (ou à la flèche verte d'un nœud Merge si vous superposez ce texte sur un arrière-plan).
 
-### 2. Animation du défilement (Scroll)
+### 6.2 Animation du défilement (Scroll)
 Pour faire défiler le texte de bas en haut, nous allons animer sa position (le centre) :
 
 Sélectionnez votre nœud Text+, appuyez sur Shift + Espace, tapez Transform et ajoutez ce nœud à la suite.
@@ -1329,7 +1389,7 @@ Avancez votre tête de lecture jusqu'à la fin de votre composition (ex: Frame 6
 
 Modifiez à nouveau la valeur Y du paramètre Center pour faire remonter tout le texte jusqu'à ce qu'il disparaisse en haut de l'écran. L'image clé de fin s'enregistrera automatiquement.
 
-### 3. Réglage de la vitesse (Vitesse constante)
+### 6.3 Réglage vitesse (Vitesse constante)
 Pour un générique de fin, il est crucial que le texte défile à une vitesse strictement constante du début à la fin.
 
 Ouvrez l'éditeur Spline situé tout en haut à droite de l'interface Fusion.
@@ -1350,7 +1410,7 @@ Appuyez sur la touche Shift + L de votre clavier pour activer le mode Linéaire.
   <figcaption>FusionComposition_Generic_NodeTransform_SplineLinearCurve</figcaption>
 </figure>
 
-### 4. Text Template for End Credits
+### 6.4 Text Template for End Credits
 
 
 ```console
@@ -1406,7 +1466,7 @@ GPX Studio
 Une réalisation de Jacques Morand © 2026.
 Vidéo à usage personnel et non commercial.
 ```
-## 6. Création des pistes audio pour la narration et le fond sonore
+## 7. Création pistes audio narration et fond sonore
 Les pistes audio sont créées dans la page `Fairlight` de DaVinci Resolve 21. La piste audio de narration est créée à partir d'un fichier audio généré par un outil de synthèse vocale (*Text-to-Speech*) ClipChamp de Microsoft. La piste audio de fond sonore est créée à partir d'un fichier audio libre de droits.
 
 |Piste audio|Objectif|Outil de création|Contenu|
@@ -1414,7 +1474,7 @@ Les pistes audio sont créées dans la page `Fairlight` de DaVinci Resolve 21. L
 |A1|Narration|ClipChamp TTS|Narration du texte de l'animation|
 |A2|Fond sonore|Fichier audio libre de droits|Musique de fond|
 
-### 1. Création de la piste audio de narration
+### 7.1 Création piste audio de narration
 La marche à suivre pour créer la piste audio de narration avec l'outil ClipChamp TTS est décrite dans le chapitre **ClipChamp TTS**.
 
 Les voix de synthèse naturelles disponibles dans ClipChamp TTS proviennent de la **Librairie Azure** de Microsoft. La voix masculine et très radiophonique de **Jorge** a été sélectionnée pour la narration de l'animation.
@@ -1432,7 +1492,7 @@ Pour transformer la voix de Jorge et lui donner ce côté chaleureux, présent e
 
 <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Button.png" alt="FairlightPage_Button" style="display: block; width: 25%; height: auto;"><br><span>FairlightPage_Button</span></span>
 
-#### 1.1 Préparer la page Fairlight
+#### 7.1.1 Préparation page Fairlight
 
 Préparer la page Fairlight pour le traitement de la piste audio de narration et du fond sonore:
 
@@ -1452,7 +1512,7 @@ Préparer la page Fairlight pour le traitement de la piste audio de narration et
 
 
 
-#### 1.2 Chaîne de traitement
+#### 7.1.2 Chaîne de traitement
 Voici la chaîne de traitement pas à pas à appliquer directement sur toute la piste audio des commentaires (dans l'inspecteur du mélangeur/mixer de la piste, et non sur un clip individuel, pour garder une cohérence parfaite).
 
 ##### Étape 1 : Le De-Esser (Nettoyage subtil)
@@ -1536,9 +1596,15 @@ Stabiliser la voix. L'objectif est d'obtenir environ 1 à 3 dB de réduction de 
 
 <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Compressor.png" alt="FairlightPage_Compressor" style="display: block; width: 100%; height: auto;"><br><span>FairlightPage_Compressor</span></span>
 
-### 2. Création de la piste audio de fond sonore
+### 7.2 Création piste audio de fond sonore
 
-#### 2.1. Genres de musique adaptés aux animations
+Le fond sonore est créé dans la page **Fairlight** de DaVinci Resolve 21. La piste audio de fond sonore est créée à partir d'un fichier audio libre de droits.
+
+Le volume de la piste audio de fond sonore est ajusté pour rester en arrière-plan et ne pas concurrencer la narration TTS. Lorsque la narration commence, le volume de la piste audio de fond sonore est abaissé pour permettre à la voix TTS d'être clairement entendue. Pendant les passages sans narration, le volume de la piste audio de fond sonore peut être légèrement augmenté pour maintenir l'ambiance sonore.
+
+Cet abaissement du volume pendant la narration est réalisé à l'aide de la fonction de contrôle du volume automatique.
+
+#### 7.2.1 Genres de musique adaptés aux animations
 
 Le choix de la musique dépend du sujet de l'animation, du rythme des images, de l'ambiance recherchée et de la présence éventuelle d'un texte parlé (voix TTS).
 
@@ -1566,7 +1632,7 @@ Voici les principaux genres musicaux utilisables.
 - Adapter l'énergie musicale au rythme des images : une séquence contemplative appelle une musique calme, tandis qu'une séquence dynamique peut supporter une musique plus rythmée.
 - Ne pas hésiter à changer de musique entre les grandes parties de l'animation pour accompagner les changements d'ambiance.
 
-#### 2.2. Sources de musique et vérification des licences
+#### 7.2.2 Sources de musique et vérification des licences
 
 Les plateformes suivantes proposent des musiques gratuites ou accessibles avec une licence utilisable dans des projets vidéo.
 
@@ -1601,7 +1667,7 @@ Pour un débutant, les plateformes à privilégier sont **Pixabay Music, Mixkit 
     Conserver une copie de la fiche du morceau, de sa licence et de son éventuelle attribution dans le dossier du projet. Cela permettra de retrouver les informations nécessaires plusieurs mois après le téléchargement.
 
 
-#### 2.3. Comment rechercher et sélectionner une musique
+#### 7.2.3 Recherche et sélection de musique
 
 La majorité des catalogues proposent des moteurs de recherche dans lesquels on saisit des mots-clés. Il est préférable d'effectuer les recherches en anglais : les catalogues musicaux sont généralement mieux indexés avec des termes anglais.
 
@@ -1678,7 +1744,7 @@ Vérifier particulièrement :
 
 Télécharger deux ou trois morceaux intéressants permet de les comparer directement dans DaVinci Resolve.
 
-#### 2.4. Durée des morceaux et adaptation au montage
+#### 7.2.4 Durée des morceaux et adaptation au montage
 
 Les morceaux proposés par les bibliothèques musicales sont souvent relativement courts, généralement entre une et cinq minutes.
 
@@ -1693,7 +1759,7 @@ Plusieurs solutions sont possibles :
 
 Dans tous les cas, vérifier que la licence autorise le montage et la modification de la piste musicale.
 
-#### 2.5. Synthèse : animation, musique et recherches
+#### 7.2.5 Synthèse : animation, musique et recherches
 
 | Genre d'animation | Genres musicaux recommandés | Sources de musique | Mots-clés à rechercher |
 | --- | --- | --- | --- |
@@ -1707,7 +1773,73 @@ Dans tous les cas, vérifier que la licence autorise le montage et la modificati
 | Aventure et exploration | Orchestral d'aventure, cinématique, percussions légères | [Scott Buckley](https://www.scottbuckley.com.au/library/), [Incompetech](https://incompetech.com/music/), [Pixabay](https://pixabay.com/music/) | `adventure cinematic instrumental`, `epic exploration`, `journey orchestral` |
 | Animation technologique et futuriste | Ambient électronique, synthwave, musique électronique atmosphérique | [Mixkit](https://mixkit.co/free-stock-music/), [Pixabay](https://pixabay.com/music/), [Free Music Archive](https://freemusicarchive.org/) | `futuristic ambient`, `technology background`, `electronic cinematic`, `minimal synth` |
 
-#### 2.6. Équilibrage du fond sonore avec la narration TTS
+
+#### 7.7.6 Activation Ducking automatique dans Fairlight
+Le Ducking (ou Audio Ducking) permet de diminuer automatiquement le volume d'une piste audio lorsqu'un signal sonore est détecté sur une autre piste.
+
+Dans le montage audio, le principe est le suivant :
+- Piste A1 – Narration TTS : voix générée avec Clipchamp (Jorge).
+- Piste A2 – Fond musical : musique d'ambiance.
+- Résultat souhaité : lorsque Jorge parle, le volume de A2 diminue automatiquement. Lorsque la narration s'arrête, la musique retrouve progressivement son niveau sonore initial.
+
+!!! tip Le plugin Ducker ne se trouve pas dans la liste habituelle des Effects
+
+    Le Ducker se trouve dans une catégorie particulière : Track FX (effets de piste). Il ne figure donc pas dans la liste habituelle des effets audio (Fairlight FX / Effects).
+
+**Etape 1 :** Ajouter le Ducker à la piste de fond sonore
+
+Marche à suivre:
+- a) Dans l'angle supérieur droit du Mixer, cliquez sur le menu représenté par les trois petits points (⋮).
+- b) Sélectionner `Visible Track FX` pour ouvrir la fenêtre des effets de piste.
+- c) Cliquer l'option `Ducker`
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Mixer_TrackFX-Ducker.png" alt="FairlightPage_Mixer_TrackFX-Ducker" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_Mixer_TrackFX-Ducker</span></span>
+
+- d) Le menu Track FX apparaît dans la liste des effets de piste.
+- e) Cliquer la piste A2 pour la sélectionner, puis cliquer sur le bouton `Ducker`.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Mixer-TrackFX-Menu.png" alt="FairlightPage_Mixer-TrackFX-Menu" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_Mixer-TrackFX-Menu</span></span>
+
+
+-f) Placer la souris sur le bouton Ducker, puis cliquer l'option `Enable` pour activer le Ducking automatique (le point devient rouge = enabled).
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Mixer_Ducer-Enable.png" alt="FairlightPage_Mixer_Ducer-Enable" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_Mixer_Ducer-Enable</span></span>
+
+- g) Cliquer sur le bouton `Controls` pour ouvrir les paramètres du Ducker.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Mixer_Ducker-Controls.png" alt="FairlightPage_Mixer_Ducker-Controls" style="display: block; width: 75%; height: auto;"><br><span>FairlightPage_Mixer_Ducker-Controls</span></span>
+
+
+**Étape 2 :** Définir la piste source
+
+Dans la fenêtre du Ducker :
+1. Repérez le paramètre Source.
+2. Ouvrez la liste déroulante.
+3. Sélectionnez la piste A1 – Narration. Vous indiquez ainsi à DaVinci Resolve que le niveau sonore de A1 doit commander l'atténuation de A2.
+
+!!! tip Narrations sur plusieurs pistes
+
+    Si plusieurs pistes contiennent des narrations, il est également possible de sélectionner plusieurs sources.
+
+
+
+**Étape 5 :** – Régler l'atténuation de la musique
+Le Ducker propose plusieurs paramètres permettant de contrôler son comportement.
+
+Pour une animation documentaire, il est recommandé de commencer avec les réglages suivants, puis de les affiner à l'écoute.
+
+|Paramètre|Valeur de départ|Fonction|
+|---------|---------|---------|
+|Duck Level|-12 dB	|Réduction du niveau de la musique pendant la narration|
+|Recovery|500 ms	|Temps de retour progressif de la musique|
+|Attack|50 ms environ	|Rapidité de réaction à l'arrivée de la voix|
+|Release|500 ms environ	|Progressivité de la remontée du volume|
+
+Les noms et la disponibilité des commandes peuvent varier selon le plug-in et son interface. Les valeurs ci-dessus sont des points de départ, pas des valeurs universelles.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/FairlightPage_Mixer_Ducker_ControlParameters.png" alt="FairlightPage_Mixer_Ducker_ControlParameters" style="display: block; width: 100%; height: auto;"><br><span>FairlightPage_Mixer_Ducker_ControlParameters</span></span>
+
+#### 7.2.7 Équilibrage fond sonore avec narration TTS
 
 La musique de fond doit accompagner la narration et l'animation sans prendre le dessus.
 
@@ -1753,30 +1885,19 @@ Vérifier les points suivants :
 
 Le bon équilibre est obtenu lorsque le spectateur perçoit la musique, ressent l'ambiance qu'elle crée, mais peut suivre la narration sans effort.
 
----
----
----
 
-## 6b Création de la piste audio fond sonore avec Fairlight
-
-Le fond sonore est créé dans la page **Fairlight** de DaVinci Resolve 21. La piste audio de fond sonore est créée à partir d'un fichier audio libre de droits.
-
-Le volume de la piste audio de fond sonore est ajusté pour rester en arrière-plan et ne pas concurrencer la narration TTS. Lorsque la narration commence, le volume de la piste audio de fond sonore est abaissé pour permettre à la voix TTS d'être clairement entendue. Pendant les passages sans narration, le volume de la piste audio de fond sonore peut être légèrement augmenté pour maintenir l'ambiance sonore.
-
-Cet abaissement du volume pendant la narration est réalisé à l'aide de la fonction de contrôle du volume automatique.
-
-
-
-
-## 7. Exportation finale pour Smart TV (UHD et FHD)
+## 8. Exportation finale pour Smart TV (UHD et FHD)
 
 Ce chapitre explique comment exporter une animation multimédia (*Titre*, *Contenu* et *Générique de fin*) depuis **DaVinci Resolve 21** en deux fichiers distincts destinés à deux types de Smart TV :
 - **UHD (3840 × 2160) / 35'000-45'000 kb/s** : `CroisièreNorvège2026_UHD`
 - **FHD (1920 × 1080) / 8'000-16'000 kb/s** : `CroisièreNorvège2026_FHD`
 
-> **Note de compatibilité :** Pour une lecture fiable sur clé USB ou lecteur multimédia de Smart TV, privilégier le conteneur **MP4** avec **AAC (48 kHz)** côté audio, et adapter le codec vidéo (**H.264** pour une compatibilité maximale, ou **H.265 / HEVC** si le téléviseur UHD le gère nativement). Sur la version gratuite de DaVinci Resolve 21, l'exportation reste plafonnée en UHD (3840 × 2160) ; la version Studio est requise au-delà.
+!!! note Note de compatibilité
 
-### Vue d'ensemble des paramètres cibles
+    Pour une lecture fiable sur clé USB ou lecteur multimédia de Smart TV, privilégier le conteneur **MP4** avec **AAC (48 kHz)** côté audio, et adapter le codec vidéo (**H.264** pour une compatibilité maximale, ou **H.265 / HEVC** si le téléviseur UHD le gère nativement). Sur la version gratuite de DaVinci Resolve 21, l'exportation reste plafonnée en UHD (3840 × 2160) ; la version Studio est requise au-delà.
+
+
+### 8.1 Vue d'ensemble des paramètres cibles
 
 Les valeurs ci-dessous visent une image et un son de bonne qualité, tout en restant adaptés à la lecture sur une Smart TV. Les noms de certains contrôles peuvent varier légèrement selon la version de DaVinci Resolve et l'encodeur choisi.
 
@@ -1913,9 +2034,13 @@ Les valeurs ci-dessous visent une image et un son de bonne qualité, tout en res
   </tbody>
 </table>
 
-> **À retenir :** gardez la fréquence d'images de la timeline et commencez par le débit indiqué pour votre définition et votre cadence. Les réglages de codec, de profil et de débit doivent aussi être pris en charge par la Smart TV ; en cas de doute, exportez en H.264 puis testez le fichier sur le téléviseur.
 
-### Opération 1 — Ouvrir la page Deliver
+!!! tip À retenir
+
+    Garder la fréquence d'images de la timeline et commencer par le débit indiqué pour la définition et votre cadence. Les réglages de codec, de profil et de débit doivent aussi être pris en charge par la Smart TV ; en cas de doute, exportez en H.264 puis testez le fichier sur le téléviseur.
+
+
+### 8.2 Opération 1 — Ouvrir la page Deliver
 
 La page Deliver centralise le format, le codec, la résolution, l'audio et la file d'attente de rendu. Elle permet aussi de vérifier la timeline pour éviter d'exporter un brouillon ou une version incomplète.
 
@@ -1928,7 +2053,7 @@ La page Deliver centralise le format, le codec, la résolution, l'audio et la fi
 4. La **Render Queue** est à droite avec la durée totale attendue.
 
 
-### Opération 2 — Définir la plage de rendu (Entire Timeline vs In/Out)
+### 8.3 Opération 2 — Définir la plage de rendu (Entire Timeline vs In/Out)
 
 Confirmer que l'export couvre l'intégralité de la timeline (ou une plage marquée `I` / `O` pour un test).
 
@@ -1939,7 +2064,7 @@ Confirmer que l'export couvre l'intégralité de la timeline (ou une plage marqu
   2. Sélectionnez **Entire Timeline** pour l'export final (ou **In/Out Range** uniquement si vous validez un extrait).
 
 
-### Opération 3 — Configurer et ajouter à la file l'export UHD (`CroisièreNorvège2026_UHD`)
+### 8.4 Opération 3 — Configurer et ajouter à la file l'export UHD (`CroisièreNorvège2026_UHD`)
 
 Paramétrer l'export natif UHD puis l'ajouter à la **Render Queue** sans lancer le rendu immédiatement.
 
@@ -1952,13 +2077,14 @@ L'export natif UHD permet de conserver la résolution native 3840 × 2160 prése
 - choisir / Browse (1b) le dossier de destination
 - choisir (1c) `Single Clip`
   
-<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_Filename.png" alt="DeliverPage_Filename" style="display: block; width: 100%; height: auto;"><br><span>DeliverPage_Filename</span></span>
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_Filename.png" alt="DeliverPage_Filename" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_Filename</span></span>
 
 
 
 2. Dans l'onglet **Video** :
 
-|
+|Ref.|Contrôle|Valeur|Explication|
+|:---:|:---|:---|:---|
 |c)|Resolution|3840 × 2160|Résolution vidéo|
 |d)|Frame Rate|Timeline Frame Rate|Fréquence d'images|
 |e)|Encoding Profile|High|Profil d'encodage|
@@ -1967,7 +2093,7 @@ L'export natif UHD permet de conserver la résolution native 3840 × 2160 prése
 |h)|Rate Control|Variable Bitrate (VBR)|Contrôle du débit|
 |i)|Bitrate|35–45 Mb/s à 24–30 ips|Débit vidéo|
 
-<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_VideoSettings.png" alt="DeliverPage_VideoSettings" style="display: block; width: 100%; height: auto;"><br><span>DeliverPage_VideoSettings</span></span>
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_VideoSettings.png" alt="DeliverPage_VideoSettings" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_VideoSettings</span></span>
 
 
 3. Dans l'onglet **Audio** :
@@ -1997,7 +2123,7 @@ Une première tâche `CroisièreNorvège2026_UHD` apparaît dans la **Render Que
 
 <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderSettings_JobQueue.png" alt="DeliverPage_RenderSettings_JobQueue" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_RenderSettings_JobQueue</span></span>
 
-### Opération 4 — Configurer et ajouter à la file l'export FHD (`CroisièreNorvège2026_FHD`)
+### 8.5 Opération 4 — Configurer et ajouter à la file l'export FHD (`CroisièreNorvège2026_FHD`)
 
 Adapter uniquement le nom, la résolution et le débit pour créer la déclinaison Full HD, puis l'ajouter à la même file d'attente.
 
@@ -2013,7 +2139,7 @@ On peut générer les deux versions pour Smart TV en un seul cycle de calcul, av
 La **Render Queue** contient **2 tâches distinctes** (`CroisièreNorvège2026_UHD` et `CroisièreNorvège2026_FHD`) avec des chemins de sortie différents.
 
 
-### Opération 5 — Lancer le rendu et contrôler les deux fichiers sur Smart TV
+### 8.6 Opération 5 — Lancer le rendu et contrôler les deux fichiers sur Smart TV
 
 Exécuter **Render All**, puis valider la lecture effective des deux fichiers générés.
 
@@ -2022,7 +2148,7 @@ Un rendu peut échouer, présenter un décalage audio ou ne pas être reconnu pa
 - **Marche à suivre :**
 1. Cliquez sur **Render All** dans la **Render Queue** et attendez la fin des deux encodages.
 
-<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderAllpng.png" alt="DeliverPage_RenderAllpng" style="display: block; width: 75%; height: auto;"><br><span>DeliverPage_RenderAllpng</span></span>
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DeliverPage_RenderAllpng.png" alt="DeliverPage_RenderAllpng" style="display: block; width: 50%; height: auto;"><br><span>DeliverPage_RenderAllpng</span></span>
 
 2. Ouvrez le dossier de sortie et vérifiez la taille des deux fichiers (`CroisièreNorvège2026_UHD.mp4` et `CroisièreNorvège2026_FHD.mp4`).
 3. Lisez chacun sur un lecteur local (début, transition Titre → Contenu, fin du Générique, niveaux audio) puis testez-les sur les deux Smart TV.
