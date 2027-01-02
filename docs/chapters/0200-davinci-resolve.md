@@ -31,7 +31,12 @@ Pour les trajets, chaque tronçon est traité comme une composition Fusion indé
 |Home|Home Page daVinci Resolve|
 |Deliver|Render and export your finished project|
 
+
+---
+
 ## Marche à suivre pour création animation multimédia
+
+---
 
 ## 1. Création de projet dans page `Home`
 
@@ -107,6 +112,8 @@ Cliquez sur `Save` pour enregistrer les paramètres.
 - Conservez le même FrameRate pour tout le projet, notamment pour les rushes, les compositions Fusion et le rendu final.
 
 La création du projet UHD est maintenant terminée. Passez à la création de la bibliothèque multimédia et des bins avant d'importer les fichiers.
+
+---
 
 ## 2. Création bibliothèque multimédia (*Media Pool*)
 
@@ -347,43 +354,48 @@ Ces valeurs ne sont pas à saisir dans `Master Settings`, `Timeline Format` ou `
 
 #### 2.4.1 Définir les durées par défaut dans les préférences
 
-1. Ouvrez **DaVinci Resolve**.
-2. Utilisez le menu **DaVinci Resolve / Preferences** sous macOS ou **DaVinci Resolve / Preferences** sous Windows.
-3. Ouvrez l'onglet **User**, puis la rubrique **Editing**.
-4. Dans les champs portant sur les médias fixes ou les transitions, saisissez :
-   - durée standard d'une image fixe : **10 secondes** ;
-   - durée standard de transition : **2 secondes**.
+1. Utiliser le menu `DaVinci Resolve / Preferences`.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/daVinciResolve_Preferences.png" alt="daVinciResolve_Preferences" style="display: block; width: 75%; height: auto;"><br><span>daVinciResolve_Preferences</span></span>
+
+2. Ouvrir l'onglet `User`, puis la rubrique `Editing`, puis la fenêtre `General Settings`.
+
+<span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/MenuBar_DaVinciResolve_Editing-User.png" alt="MenuBar_DaVinciResolve_Editing-User" style="display: block; width: 100%; height: auto;"><br><span>MenuBar_DaVinciResolve_Editing-User</span></span>
+
+3. Dans les contrôles portant sur les médias fixes ou les transitions, saisir :
+ 
+    | Paramètre | Valeur |
+    |:---|:---|
+    Durée standard d'une image fixe (Standard Still Duration) | 10 secondes |
+    Durée standard de transition (Standard Transition Duration) | 2 secondes |
+
+ 
+
+!!! warning Durée des images fixes et des transitions
+
+    Sur le timeline pour la piste vidéo, la durée standard d'une image fixe (Standard Still Duration) est représentée entre deux points de montage (double barres vertes).
+    
+    Par contre, la durée de l'image nécessaire à la création du fondu enchaîné (Cross Dissolve) doit être plus longue d'une demi-durée de transition (Transition Duration) en début et en fin d'image.
+    
+    Par exemple pour une durée d'image fixe de **10 secondes** et des transitions de **2 secondes**, la durée de l'image nécessaire à la création du fondu enchaîné sera de:
+
+    Demi-durée de transition début (2s/2) : 1s
+    \+ Durée image fixe : 10s
+    \+ Demi-durée de transition fin (2s/2) : 1s
+    **Total: 12 secondes**
+    <span style="display: block; margin: 1em 0; width: 100%;"><img src="../assets/images/DaVinciResolve_Preferences-Editing-User.png" alt="DaVinciResolve_Preferences-Editing-User" style="display: block; width: 100%; height: auto;"><br><span>DaVinciResolve_Preferences-Editing-User</span></span>
+
+
 5. Cliquez sur **Save**.
 
 !!! note "Nom des préférences"
 
-    Selon la langue et la version installée de DaVinci Resolve 21, les champs peuvent être nommés `Standard Still Duration`, `Still Image Duration` ou `Standard Transition Duration`. Leur emplacement reste dans `Preferences / User / Editing`.
+    Selon la langue et la version installée de DaVinci Resolve 21, les champs peuvent être nommés `Standard Still Duration`, `Still Image Duration` ou `Standard Transition Duration`. Leur emplacement reste dans `Preferences / User / Editing / General Settings`.
 
 Ces préférences sont des valeurs globales proposées lors de l'ajout ou du réglage de nouveaux éléments. Les durées déjà présentes sur une timeline ne sont pas toutes automatiquement recalculées après une modification des préférences. Utilisez les préférences sur un projet vierge que vous enregistrez ensuite comme modèle `.drp`.
 
-#### 2.4.2 Règle de placement sur la timeline
 
-Dans l'exemple de la croisière :
-
-| Élément | Durée |
-|:---|---:|
-| Image 1 | 10 secondes |
-| Dissolve vers l'image 2 | 2 secondes |
-| Affichage stable de l'image 1 | 8 secondes |
-| Image suivante | 10 secondes |
-| Dissolve entre deux images | 2 secondes |
-
-Le fondu chevauche les deux images : les 2 dernières secondes de l'image précédente sont remplacées progressivement par les 2 premières secondes de l'image suivante. Elles ne sont donc pas ajoutées entièrement après les 10 secondes de la première image.
-
-Pour dix images placées bout à bout avec des transitions de 2 secondes :
-
-```text
-Durée totale = (10 secondes × 10 images) - (2 secondes × 9 transitions)
-             = 100 - 18
-             = 82 secondes
-```
-
-#### 2.4.3 Appliquer une durée à une image fixe
+#### 2.4.2 Appliquer une durée à une image fixe
 
 1. Importez les photographies dans un bin du *Media Pool*.
 2. Faites glisser une photographie sur la piste vidéo de la page **Edit**.
@@ -393,7 +405,7 @@ Durée totale = (10 secondes × 10 images) - (2 secondes × 9 transitions)
 
 Une autre méthode consiste à sélectionner l'image dans le *Media Pool*, à ouvrir son menu contextuel puis à choisir une commande telle que `Change Clip Duration`. Nommez les images dans l'ordre souhaité pour accélérer leur placement sur la timeline.
 
-#### 2.4.4 Ajouter un Dissolve de 2 secondes
+#### 2.4.3 Ajouter un Dissolve de 2 secondes
 
 1. Dans la page **Edit**, ouvrez `Effects / Toolbox / Transitions`.
 2. Sélectionnez **Cross Dissolve** ou **Dissolve**, selon le nom affiché par votre installation.
@@ -406,7 +418,7 @@ Une autre méthode consiste à sélectionner l'image dans le *Media Pool*, à ou
 
     Après avoir ajouté les premiers raccords, sélectionnez plusieurs transitions dans la timeline, ouvrez l'inspecteur ou le menu contextuel adapté, puis appliquez la durée de 2 secondes à l'ensemble. Cela évite de modifier chaque transition une à une.
 
-#### 2.4.5 Contrôle du résultat
+#### 2.4.4 Contrôle du résultat
 
 - Dans l'inspecteur d'une photographie, confirmez une durée de **10 secondes**.
 - Dans l'inspecteur de chaque transition, confirmez une durée de **2 secondes**.
@@ -414,11 +426,11 @@ Une autre méthode consiste à sélectionner l'image dans le *Media Pool*, à ou
 - Placez le curseur au milieu du raccord : les deux images sont simultanément visibles, avec une transparence progressive.
 - Placez le curseur après le raccord : la nouvelle image est entièrement visible.
 
-Les paramètres de durée ne sont pas des durées liées à `Project Settings`. Ils sont donc applicables à chaque clip ou transition, même si les préférences ont été utilisées pour définir des valeurs standard.
+!!! warning Project Settings vs Preferences
 
+    Les paramètres de durée ne sont pas des durées liées à `Project Settings`. Ils sont donc applicables à chaque clip ou transition, même si les préférences ont été utilisées pour définir des valeurs standard.
 
-
-
+---
 
 ## 3. Création titre de l'animation multimédia
 Créer le titre de l'animation vidéo apparaissant séquentiellement sur l'écran
